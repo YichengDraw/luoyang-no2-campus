@@ -8,6 +8,7 @@ dest.mkdir(parents=True,exist_ok=True)
 release='https://github.com/YichengDraw/luoyang-no2-campus/releases/download/v1.0/'
 def scale(f):
     rel=f.relative_to(root)
+    if f.name=='建模依据.html' or '实景对位' in rel.parts or '水景' in rel.parts:return
     out=dest/rel
     if out.exists() or rel.parts[0]=='工程' or f.suffix=='.mp4':return
     out.parent.mkdir(parents=True,exist_ok=True)
@@ -31,7 +32,6 @@ def scale(f):
         if f.name.startswith('打开'):
             s=s.replace('4K','720p').replace('打开原片','下载 4K 原片').replace('支持切换音轨的播放器可选第二轨','下载 4K 原片后，可在播放器里选第二轨')
             s=s.replace('建模依据与实景出处','建模依据与实景出处').replace('<div class="downloads">','<div class="downloads"><a href="https://github.com/YichengDraw/luoyang-no2-campus">GitHub 开源仓库 ↗</a>')
-            s=s.replace('丰李校区</small>','丰李校区 · 非官方</small>')
             (dest/'index.html').write_text(s)
         out.write_text(s)
     else:shutil.copyfile(f,out)
@@ -47,3 +47,5 @@ from loading import prepare
 prepare(dest)
 atlas=dest/'全景校园/全景校园.html'
 atlas.write_text(atlas.read_text().replace("script-src 'unsafe-inline' file:;", "script-src 'unsafe-inline' 'self' file:;"))
+from visit import edit
+edit(dest)

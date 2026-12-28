@@ -1,5 +1,7 @@
 # 公开资料与工程依赖
 
+原创程序代码采用 [MIT](LICENSE)。第三方库与字体见[许可文件](licenses/)。影像、模型、声音及校名标识的权利归原权利人。© OpenStreetMap contributors，ODbL 1.0。Contains modified Copernicus Sentinel data 2026.
+
 - 学校、建筑与设备的依据收录于 `src/portal/credits.json`，机位说明位于 `dist/views.json`。对位锚点在 `src/portal/markers.json`。照片与清单能支持的范围分别写在各条目的使用说明和限制中。
 - 天空与环境材质来自 [Poly Haven](https://polyhaven.com/) 的 CC0 素材。文件名保存了原始资产编号，包括 Kloofendal、Qwantani、White Maple Veneer、Clean Asphalt、Terrazzo Tiles、Chinese Hackberry Bark、Concrete Floor、White Plaster 和 Wood Textured Concrete。草面贴图取自 [ambientCG Grass004](https://ambientcg.com/view?id=Grass004)，CC0。处理脚本在 `src/bake/materials.py`。
 - 远景起伏参考 Mapzen / AWS Terrain Tiles 的 Terrarium 切片。原始数据包括 SRTM，详细署名规则见 [Mapzen 地形数据说明](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)。地形按校园视距做了压缩和简化。
