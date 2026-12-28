@@ -1,0 +1,45 @@
+<div id="natureSwitch" hidden aria-label="选择体验">
+ <button type="button" id="rainPage" aria-controls="weatherDesk" aria-pressed="true">天气与风</button>
+ <button type="button" id="sunPage" aria-controls="daylight" aria-pressed="false">冬夏日照</button>
+ <button type="button" id="airPage" aria-controls="winds" aria-pressed="false" hidden>风向地图</button>
+</div>
+<section id="weatherDesk" aria-label="天气与风">
+ <div id="weatherLens">
+  <img id="weatherImage" alt="" decoding="async">
+  <div id="wxRead"><b id="wxPlace"></b><span id="wxText"></span></div>
+ </div>
+ <div class="wxPanel">
+  <div class="wxTop"><strong>选一种天气出发</strong><button id="restoreWx" type="button">恢复预设</button></div>
+  <div class="wxScenarios" id="wxScenarios"></div>
+  <div class="wxWind">
+    <label for="wxSpeed">风力</label><input id="wxSpeed" type="range" min="0" max="17" step="1" value="3">
+    <output id="wxReading" for="wxSpeed">3 级</output>
+    <select id="wxFrom" aria-label="来风方向"><option value="0">北风</option><option value="45">东北风</option><option value="90">东风</option><option value="135">东南风</option><option value="180">南风</option><option value="225">西南风</option><option value="270">西风</option><option value="315">西北风</option></select>
+  </div>
+  <div class="wxGo"><span>画面为预览，进场后按所选风力模拟。</span><a id="wxEnter" class="pill light">进入场景 <span data-icon="out"></span></a></div>
+ </div>
+</section>
+<section id="daylight" aria-label="冬夏日照" hidden>
+ <div class="seasonsTop">
+  <strong>同一时刻的校园</strong>
+  <div id="sunViews">
+   <button type="button" data-slot="class_teacher" aria-pressed="true">讲台</button>
+   <button type="button" data-slot="class_window" aria-pressed="false">窗边</button>
+   <button type="button" data-slot="teach_match" aria-pressed="false">教学楼</button>
+  </div>
+ </div>
+ <div id="seasonsGrid">
+  <a id="toSummer"><img id="seasonSummer" alt="夏季光影"><span>6 月 21 日</span><b>走进夏天 ↗</b></a>
+  <a id="toWinter"><img id="seasonWinter" alt="冬季光影"><span>12 月 22 日</span><b>走进冬天 ↗</b></a>
+ </div>
+ <div class="seasonsBar">
+  <button type="button" id="sunAnim" aria-pressed="false">播放</button>
+  <output id="hourMark" for="civilMinute">14:45</output>
+  <span>08:00</span>
+  <input aria-label="两张图的北京时间" id="civilMinute" type="range" min="480" max="1020" step="15" value="885">
+  <span>17:00</span>
+ </div>
+ <p>拖动时间，看看窗框的影子落在哪一排。两侧用同一台相机，按 2026 年洛阳的太阳位置模拟。点画面进入漫游，按 U 可改日期。</p>
+</section>
+
+<!--AIRHTML-->

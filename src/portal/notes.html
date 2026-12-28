@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>从照片到模型 · 丰李校区</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='3' fill='%23AD432E'/%3E%3Cpath stroke='%23fff4df' stroke-width='2' d='M8 11h24M6 28h28'/%3E%3C/svg%3E">
+<style><!--STYLE-->
+<!--FLOWCSS-->
+<!--SECTIONCSS--></style></head>
+<body class="notes">
+<header class="bar" id="top"><a class="identity" href="打开校园.html"><!--STAMP--><span><b>洛阳二高</b><small>丰李校区</small></span></a>
+<nav><a href="打开校园.html">首页</a><a href="打开校园.html#album">图集</a><a href="自由漫游.html">漫游</a><a href="全景校园/全景校园.html">全景</a></nav></header>
+<main class="folio">
+ <div class="leader">
+  <div><div class="over"><span>丰李</span> 建模依据</div><h1>从照片到模型</h1></div>
+  <p>这座校园综合了 2023 年启用以来的公开照片、总图、采购文件和地形资料。走近校门，能看到按近照勾出的校名。走进寝室，床的长宽来自新生须知，床的摆放则是按房间大小估算的。</p>
+ </div>
+ <div class="noteNav"><a href="#find">按地点查依据</a><a href="#align">看照片对位</a><!--WATERBEGIN--><a href="#water">看喷泉慢镜</a><!--WATEREND--><!--DROPBEGIN--><a href="#impact">看水滴入池</a><!--DROPEND--><a href="#compare">看建筑细节</a><a href="#references">全部出处</a><a href="#limits">模型与交互范围</a></div>
+ <section class="noteSection" id="find">
+  <h2>这处细节从哪来</h2>
+  <div class="byPlace">
+   <div><select id="pick" aria-label="选择机位"></select><small>@@NCAM@@ 个视角　/　选择地点看资料</small></div>
+   <div><h3 id="pName"></h3><p class="noteText" id="pText"></p><div class="references" id="pLinks"></div></div>
+  </div>
+ </section>
+ <section class="noteSection fitted" id="align">
+  <h2>把相机放回拍照的位置</h2>
+  <p class="noteText">先在实拍里标出容易找到的点，例如屋檐转角。再调整模型里的相机位置、朝向和视角，让相同位置尽量对齐。下图用连线表示每对点之间的偏差，线越长，画面上的位置相差越大。</p>
+  <div id="fitTabs" class="chips"></div>
+  <div class="projection" id="projection"><img alt="" id="fitImg"><img alt="从本机选择的对照图" id="referencePhoto" hidden><div id="splitLine" hidden></div><svg id="dots" aria-label="实拍和模型对应点的位置"></svg></div>
+  <div class="metricLine"><button id="markers" aria-pressed="true">隐藏标记</button><span><i class="redDot"></i>实拍标注</span><span><i class="blueDot"></i>模型投影</span><a class="anchor" target="_blank" rel="noopener" id="paper">对照原始出处 ↗</a></div>
+  <div class="fitActions">
+   <a class="anchor" target="_blank" rel="noopener" id="fitLarge">看高清原图 ↗</a>
+   <input hidden type="file" id="localFile" accept="image/jpeg,image/png,image/webp,image/avif">
+   <button id="loadPhoto" type="button">选本机照片对照</button>
+   <span class="fitSlide" id="fitSlide" hidden><span>实拍</span><input id="split" type="range" min="0" max="100" step=".1" value="50" aria-label="左右拖动对照实拍与渲染"><span>渲染</span><button id="removePhoto">移除</button></span>
+   <span id="refInfo" role="status">可把对应的实拍图拖到画面上。照片仅在本机显示。</span>
+  </div>
+  <p class="noteText" id="stat"></p>
+  <p class="noteText">上图按参考照片的宽高比单独渲染，偏差按原照片的像素计算。这些点也参与了相机调整，数值只反映这个角度的贴合程度。北门远处的楼角偏差较大，实际楼间距需要测绘资料才能定准。</p>
+ </section>
+ <!--WATERBEGIN--><!--FLOW--><!--WATEREND-->
+ <!--DROPBEGIN--><!--SECTION--><!--DROPEND-->
+ <section class="noteSection" id="compare">
+  <h2>哪些细节有实景可查</h2><div id="samples"></div>
+ </section>
+ <section class="noteSection" id="references">
+  <h2>资料目录</h2><p class="noteText">共整理 @@NSRC@@ 条公开资料与素材说明。图集和全景均为三维渲染，实拍、示意图、规格表和素材许可通过链接查阅。外部网站可能要求验证，加载这些网页需要联网。</p>
+  <div class="manual" id="list"></div>
+ </section>
+ <section class="noteSection" id="limits">
+  <h2>模型与交互范围</h2>
+  <div class="noteText bodyText">
+   <p><strong>校园尺度</strong>　校方资料列出占地 163 亩，约 10.87 万平方米。模型按公开地图围合约 10.64 万平方米，差约 2%。以北门围栏中点为原点，朝校内为正 Y 轴，右手为正 X 轴。单位为米，建筑开间、标高、连桥与实际校园存在误差。</p>
+   <p><strong>时间与环境</strong>　门前保留早期照片里的红车，校训立体字和花带参考投入使用后的照片。周边高楼、田地和村落综合了开学航拍及 2026 年的两期卫星影像。山体压缩了距离，季节、天色、灯光、积水及植物生长状态由场景设定。</p>
+   <p><strong>室内范围</strong>　教室、展厅、阅览区、活动场地和餐厅有局部照片可供对照。模型按采购清单设四间物理、四间化学和两间生物实验室，房间的具体楼层、朝向和桌椅排列按空间推测。缺少影像的部分根据开间、设备规格和用途布置，重复房间复用构件。寝室开放一个六人样板间及盥洗区。其他寝室和部分配套用房展示外观。没有加入师生个人形象及私人用品信息。</p>
+   <p><strong>互动范围</strong>　门、球和可拿起的物件使用刚体模拟，每秒推进 90 步。球网会随碰撞变形。重力加速度取 9.80665 米每二次方秒，摩擦、弹性、刹车和阻尼按典型材料设定。对准可操作物件时，画面会出现提示。</p>
+   <p><strong>日光与室内灯</strong>　日照按洛阳位置、所选日期和北京时间求太阳方向。以窗户、灯具和建筑遮挡为依据，预先计算多次漫反射，漫游时再叠加直射光、阴影和局部反射。灯光颜色、玻璃透光率和点亮时段取自场景设定，现场照度仍待测量。</p>
+   <p><strong>风与天气</strong>　把建筑周围的空气分成约 0.8 米宽的网格，用格子玻尔兹曼法求 16 个来风方向，保留九层高度。转动风向盘时，程序在邻近方向之间插值，叠加阵风，改变雨雪落向、树叶和水面。风级按开阔地 10 米高处的参考风速换算。强风用于观察偏转，建筑和树木保持完好。</p>
+   <p><strong>喷泉与雨滴</strong>　把低、中、高三种喷头的水分成粒子，在 DualSPHysics 里按 2.5 毫米初始间距求解，再从各组挑出 4,096 条完整轨迹。漫游中按风和开关状态回放轨迹，叠加池面波动、落水冲击和飞沫。雨滴入水的形状取自 Basilisk 中水与空气的局部两相计算。池形、流量、喷口尺寸和开关位置均按画面推定。</p>
+   <p><strong>喷泉近景</strong>　低、中、高三档喷头独立求解，从水粒子重建连续水面与飞滴。池面根据落水位置计算波纹、池边反射和白沫。短片将每秒 96 帧的喷泉模拟以每秒 24 帧播放。Blender 工程保留其中一个瞬间的可编辑网格和飞滴。</p>
+   <p><strong>图像与声音</strong>　短片结合 Cycles 光线追踪和实时引擎画面，逐帧渲染并调色。成片尺寸为 3840 × 2160。部分航拍和近景以 1920 × 1080 或 2560 × 1440 渲染后放大。@@NALL@@ 幅全景中，@@CYC@@ 幅用 Cycles 渲染，@@WGL@@ 幅从实时场景的六个方向取样拼合。音乐与环境声由原创合成素材和程序拟音制作。</p>
+  </div>
+ </section>
+</main>
+<footer><div class="folio">
+ <div class="attribution">
+  <p>地块与部分道路数据来自 <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>，按 ODbL 1.0 使用。Contains modified Copernicus Sentinel data 2026.</p>
+  <p>地形来自 <a href="https://registry.opendata.aws/terrain-tiles/">Mapzen Terrain Tiles</a> 和美国地质调查局 SRTM。地球仪陆地轮廓来自 Natural Earth。材质、植被和天空使用 Poly Haven 与 ambientCG 的 CC0 素材。</p>
+  <p>离线漫游使用 Three.js、Rapier 和 fflate。第三方许可及工程构建说明随 <a href="工程/校园源码.zip" download>校园源码</a> 保存。</p>
+ </div>
+ <div class="foot"><a href="打开校园.html">← 返回丰李校区</a><a href="#top">回到顶部 ↑</a></div>
+</div></footer>
+<script>const C=/*CATALOG*/;
+<!--NOTES-->
+<!--FLOWJS-->
+<!--SECTIONJS--></script>
+</body></html>

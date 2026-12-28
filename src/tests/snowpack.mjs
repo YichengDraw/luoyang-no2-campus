@@ -1,0 +1,48 @@
+// Pure Node, no GPU. Snow-covered pedestrian paving, trees, turns and drying.
+import assert from 'node:assert/strict';
+import {WaterBalance,Tracks,CELL,N} from '../client/snowpack.mjs';
+const near=(a,b,t=1e-6)=>assert.ok(Math.abs(a-b)<t,a+' vs '+b);
+const w={time:0,id:'snow',snow:.73,cloud:.985,temp:-4,ref:4.4,flakes:3.2};
+const b=new WaterBalance();
+assert.ok(b.advance(w,.55,.66));const first=b.depth;
+w.time+=3600;b.advance(w,.55,.66);
+near(b.depth-first,3.2);near(b.storm,3.2);near(b.sun,0);
+w.flakes=0;w.time+=600;b.advance(w,.51,.64);
+near(b.storm,3.2);
+const t=new Tracks([['ash',0,0,0,8.4,0,0,1,0]]);
+const shade=t.sample(0,0,2);
+assert.ok(shade>.46&&shade<.77);near(t.sample(10,0,2),0);
+t.move(0,0,0);
+function field(x,y){
+    const i=Math.floor((x-t.x)/CELL),j=Math.floor((y-t.y)/CELL);
+    return t.data[4*(i+j*N)]-48;
+}
+t.foot(0,0,.04,0,-.14,0,2.7);
+const height=field(.01,.09),count=t.touched.length;
+assert.ok(height>=86&&count>=125&&count<399);
+assert.ok(t.touched.some(i=>t.data[i]<48));
+assert.ok(field(0,-.08)>95);near(field(.22,0),0);
+t.move(1.19,-.95,0);near(field(.01,.09),height);
+t.move(34,5,0);near(t.touched.length,0);
+t.move(0,0,.5);assert.ok(field(.01,.09)<height&&field(.01,.09)>0);
+t.move(0,0,2.5);near(t.touched.length,0);near(t.marks.length,0);
+near(t.sample(0,0,2),shade);
+for(let k=0;k<6;k++)t.wheel(.25,k*.29,.036,0,1,.543,2.5,2.84);
+for(let y=0;y<1.43;y+=.012)assert.ok(field(.25,y)>100);
+near(field(.33,.58),0);
+t.breakTrail();t.wheel(.25,1.88,.036,0,1,.543,2.5,2.84);
+near(field(.25,1.63),0);
+t.reset();near(t.marks.length,0);near(t.touched.length,0);
+const a={id:'after',snow:0,cloud:.28,temp:20,ref:2.4,time:w.time};
+b.advance(a,.66,.92);
+const wet=b.film(0,.44,1);
+a.time+=580;b.advance(a,.66,.92);
+const sun=b.film(0,.44,1),under=b.film(0,.44,0);
+assert.ok(sun<wet&&sun<under&&b.film(0,.72,1)>sun);
+assert.ok(b.advance({...a,id:'clear'},.51,.92));
+assert.equal(b.mode,0);
+const test=new WaterBalance();
+test.advance({...w,time:0,id:'flurry',snow:.24,temp:-1,cloud:.87,ref:1.4},.66,.90);
+test.advance({...w,time:600,id:'flurry',snow:.24,temp:-1,cloud:.87,ref:1.4},.66,.90);
+assert.ok(test.sun>.02&&test.sun+test.ambient<test.depth);
+console.log('PASS',JSON.stringify({first,shade,count,height,wet,sun,under,flurryMelt:test.sun+test.ambient}));

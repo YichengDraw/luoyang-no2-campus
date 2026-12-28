@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#212c28"><title>洛阳二高 · 丰李校区</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='3' fill='%23AD432E'/%3E%3Cpath stroke='%23fff4df' stroke-width='2' d='M8 11h24M6 28h28'/%3E%3C/svg%3E">
+<style><!--STYLE-->
+<!--WSTYLE-->
+<!--AIRCSS--></style></head>
+<body>
+<div id="top" class="hero">
+ <div class="landscape" id="scenery" aria-hidden="true"></div>
+ <div class="frost"></div>
+ <header class="bar">
+  <a class="identity" href="#top"><!--STAMP--><span><b>洛阳二高</b><small>丰李校区</small></span></a>
+  <nav><a href="#film">短片</a><a href="#try">互动</a><a href="#album">图集</a><a href="建模依据.html">建模依据</a></nav>
+ </header>
+ <div class="front">
+  <div class="titleBox">
+   <p class="eyebrow">洛阳市第二高级中学　 /　 三维重建</p>
+   <h1>丰李校区</h1>
+   <div class="actions"><a class="pill solid" href="自由漫游.html"><span data-icon="walk"></span>自由漫游</a><a class="pill glass" id="enter360" href="全景校园/全景校园.html"><span data-icon="pano"></span>看全景</a><a class="watch" href="#film"><span data-icon="play"></span>看短片</a></div>
+  </div>
+  <div class="lightpick"><div class="facing">丰北路　/　北门上空</div><div id="period" class="lights" aria-label="切换封面光线"></div></div>
+ </div>
+ <div class="down"><a href="#film" aria-label="向下浏览"><span data-icon="down"></span></a></div>
+</div>
+<main>
+ <section class="folio" id="film">
+  <div class="leader">
+   <div><div class="over"><span>01</span> 校园短片</div><h2>风过丰李</h2></div>
+   <p>从清晨的楼顶俯冲到喷泉，穿过连桥，听一页书翻过。雨后去球馆和田径场，再看教学楼一层层亮起。支持切换音轨的播放器可选第二轨，只听环境声。<!--WATERBEGIN--><a href="建模依据.html#water" class="anchor" style="color:var(--rust);display:inline-block;border-bottom:1px solid currentColor">逐帧看喷泉与水波 ↗</a><!--WATEREND--></p>
+  </div>
+  <div class="movie">
+   <video id="movie" controls preload="none" playsinline aria-label="风过丰李，@@FILMW@@ 三维短片" src="<!--FILM-->"></video>
+   <button id="start" aria-label="播放短片"><span data-icon="play"></span></button>
+   <i id="clock">04:00　 /　 @@FILMW@@　 /　 24 fps</i>
+  </div>
+  <div id="onLocation" hidden>
+   <div id="placeLine"><span id="inFrame"></span><strong id="placeTitle"></strong><small id="filmLight"></small></div>
+   <div id="placeLinks"><a id="panHere"><span data-icon="pano"></span>环看四周</a><a id="walkHere"><span data-icon="walk"></span>从这里漫游</a></div>
+  </div>
+  <div class="cutline"><div id="cuts" aria-label="短片章节"></div><a href="丰李校园.mp4" class="plainLink" target="_blank" rel="noopener">打开原片 <span data-icon="out"></span></a></div>
+ </section>
+ <div class="experience" id="try"><section class="folio">
+  <div class="leader">
+   <div><div class="over"><span>02</span> 自由漫游</div><h2>走进校园</h2></div>
+   <p>共 @@NCAM@@ 个视角。按 <kbd>Y</kbd> 调风向和天气，<kbd>U</kbd> 改日照，<kbd>M</kbd> 看地图，<kbd>E</kbd> 操作物件。点击下图即可到达，触屏可用左下角摇杆和动作按钮。</p>
+  </div>
+  <!--WEATHER-->
+  <div class="choices" id="activities"></div>
+  <div class="below"><div class="shortlinks"><a class="pill light" href="自由漫游.html?go=arrival"><span data-icon="walk"></span>从北门出发</a><a class="pill hair" href="自由漫游.html?go=tour"><span data-icon="tour"></span>自动导览</a></div><span>直接跳转时默认静音，点右上角的声音图标开启。</span></div>
+  <!--GUIDE-->
+ </section></div>
+ <section class="folio archive" id="album">
+  <div class="leader">
+   <div><div class="over"><span>03</span> 校园图集</div><h2>光线与空间</h2></div>
+   <p>@@NPRINT@@ 个取景位置，@@NP@@ 张 5760 × 3840 渲染图。点开照片放大细节，有多种天色的地方可以切换对照。</p>
+  </div>
+  <div class="filters">
+   <div id="areas" class="chips" aria-label="按区域查看"></div>
+   <div class="rightFilter">
+    <label><span data-icon="search"></span><input type="search" id="search" placeholder="找一个地方" aria-label="按地点或细节查找"></label>
+    <select id="selectLight" aria-label="筛选光线"><option value="all">全部天色</option></select>
+   </div>
+  </div>
+  <div class="filecount"><span id="matches" aria-live="polite"></span><span class="hint">点击图片放大</span></div>
+  <div id="photos"></div>
+  <div class="tail"><a class="pill dark" href="全景校园/全景校园.html"><span data-icon="pano"></span>浏览 @@NALL@@ 幅 8K 全景</a><a class="plainLink" href="#album">返回筛选 <span data-icon="up"></span></a></div>
+ </section>
+</main>
+<footer><div class="folio">
+ <div class="leader">
+  <div><div class="over"><span>04</span> 资料与工程</div><h2>从照片到模型</h2></div>
+  <p>校区轮廓依据公开总图和航拍，建筑按多角度照片调整。缺少实拍的房间、家具和设备参考采购规格或作示意。人物从略，操作与声景均为模拟。</p>
+ </div>
+ <div class="downloads"><a href="建模依据.html">建模依据与实景出处 <span data-icon="next"></span></a><a href="工程/丰李校区.blend" download>可编辑 Blender 场景 <span data-icon="save"></span></a><a href="工程/校园源码.zip" download>源码、素材与运镜脚本 <span data-icon="save"></span></a><a href="工程/喷泉慢镜.zip" download>喷泉慢镜 · 84 帧三维水景 <span data-icon="save"></span></a></div>
+ <div class="foot"><span>洛阳市第二高级中学　·　丰李校区　 /　 2026.12</span><a href="#top">回到顶部 ↑</a></div>
+</div></footer>
+<dialog id="viewer" aria-label="查看大图">
+ <div class="vTop"><div id="num"></div><div id="vLights" class="lights"></div><button title="放大或还原" id="zoom" aria-label="放大或还原"><span data-icon="zoom"></span></button><a id="raw" target="_blank" rel="noopener" title="查看原图" aria-label="查看原图"><span data-icon="out"></span></a><button title="关闭" id="close" aria-label="关闭"><span data-icon="close"></span></button></div>
+ <div id="stage"><img id="full" alt="" draggable="false"></div>
+ <button id="prev" class="edge" title="上一张" aria-label="上一张"><span data-icon="prev"></span></button><button id="next" class="edge" title="下一张" aria-label="下一张"><span data-icon="next"></span></button>
+ <div class="vBottom"><div><h3 id="name"></h3><p id="note"></p></div>
+  <div class="shortlinks"><a id="vSource" class="plainLink">依据</a><a id="vGo" class="plainLink">漫游</a><a id="vSphere" class="pill glass"><span data-icon="pano"></span>全景</a></div>
+ </div>
+</dialog>
+<script>const C=/*CATALOG*/;
+<!--MAIN-->
+<!--WEATHERJS-->
+<!--AIRUI--></script>
+</body></html>

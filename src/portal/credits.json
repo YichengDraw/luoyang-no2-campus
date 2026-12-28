@@ -1,0 +1,1400 @@
+[
+ {
+  "key": "gov",
+  "section": "校园与总图",
+  "title": "洛阳市教育局 · 直属学校名录",
+  "url": "https://www.ly.gov.cn/2024/07-04/221807.html",
+  "used": "核对学校全称与伊洛西路、龙山大道附近的校址。",
+  "limit": "模型从丰北路一侧的北门进入。",
+  "ids": [
+   "gate",
+   "gate_wide",
+   "gate_drone",
+   "overall"
+  ]
+ },
+ {
+  "key": "area",
+  "section": "校园与总图",
+  "title": "洛阳市人民政府 · 2024 年市直各高中招生简章",
+  "url": "https://www.ly.gov.cn/2024/05-29/181558.html",
+  "used": "2024 年招生简章记载洛阳市第二高级中学占地 163 亩。",
+  "limit": "地图地块约 10.64 万平方米，校方公布的面积折合约 10.87 万平方米。两种口径相差约 2%。",
+  "ids": [
+   "roofs",
+   "overall",
+   "returning",
+   "computer"
+  ]
+ },
+ {
+  "key": "p0",
+  "section": "校园与总图",
+  "title": "洛阳市教育局 · 丰李校区考场平面图",
+  "url": "https://ly.bendibao.com/edu/20261218/37251.shtm",
+  "used": "核对校门、教学楼、宿舍、食堂、场馆和连廊的位置。",
+  "limit": "考点图为示意图，楼间距和小路宽度按比例估算。",
+  "ids": [
+   "arrival",
+   "overall",
+   "roofs",
+   "returning",
+   "axis",
+   "bridge",
+   "teach_ground",
+   "teach_bridge",
+   "houde",
+   "museum",
+   "dorm",
+   "yaxian",
+   "dining",
+   "gym",
+   "track",
+   "lecture",
+   "lecture_one",
+   "staff_room",
+   "teach_steps",
+   "teach_corridor",
+   "teach_loggia",
+   "teach_open",
+   "teach_terrace",
+   "teach_court",
+   "teach_oblique",
+   "class_south",
+   "classcard"
+  ]
+ },
+ {
+  "key": "p1",
+  "section": "校园与总图",
+  "title": "洛阳市规划建筑设计研究院 · 丰李学校方案",
+  "url": "https://www.lyua.com.cn/nd.jsp?id=1270",
+  "used": "参考设计鸟瞰中的楼群、庭院、屋顶、看台和球场排布。",
+  "limit": "方案与建成实景有差异，跑道采用实景中的蓝色。",
+  "ids": [
+   "overall",
+   "roofs",
+   "returning",
+   "aerial_axis",
+   "teach_match",
+   "teach_oblique",
+   "teach_court",
+   "dorm",
+   "yaxian",
+   "field_wide",
+   "basket",
+   "track",
+   "gym",
+   "dining",
+   "staff_room",
+   "stand_match",
+   "art_court",
+   "atelier",
+   "music",
+   "laboratory",
+   "stacks",
+   "lab_entry"
+  ],
+  "more": [
+   {
+    "used": "鸟瞰图用于核对资源中心的建筑组合、内院、连续天窗和与教学楼之间的连桥。",
+    "limit": "方案图和实景有差异。画室、琴房、实验教室和书库的具体位置按建筑体量推测。"
+   }
+  ]
+ },
+ {
+  "key": "i16",
+  "section": "校园与总图",
+  "title": "洛阳市规划建筑设计研究院 · 丰李学校建设工程进入竣工验收程序",
+  "url": "http://www.lyua.com.cn/nd.jsp?fromColId=2&id=1060",
+  "used": "竣工照片用于核对体育馆混凝土柱梁、成排门窗、木质护墙与橙色运动地面。",
+  "limit": "场地中央按较晚的毕业典礼照片铺蓝色面层。高窗厅内部和四张乒乓球台按空间补建。",
+  "ids": [
+   "gym",
+   "gym_door",
+   "gym_high",
+   "pingpong",
+   "arena",
+   "hoops"
+  ]
+ },
+ {
+  "key": "m2",
+  "section": "校园与总图",
+  "title": "洛阳市城市管理局 · 丰李学校主入口审批记录",
+  "url": "https://oss.ly.gov.cn/lyscgj/uploads/ueditor/file/20221222/1671673227525231.pdf#page=1",
+  "used": "2022 年的审批记录把学校主入口标在丰北路与东坡路交叉口东侧。",
+  "limit": "该记录确认主入口所在路段，门廊造型、路面铺装和树木位置另按实景估计。",
+  "ids": [
+   "gate",
+   "name",
+   "wall",
+   "gate_drone",
+   "gate_wide",
+   "arrival"
+  ]
+ },
+ {
+  "key": "jyt",
+  "section": "校园与总图",
+  "title": "河南省教育厅 · 洛阳新建高中建设回顾",
+  "url": "https://jyt.henan.gov.cn/2023/12-27/2874268.html",
+  "used": "核对教师发展中心、学生成长中心与陈冬航天馆的设计关系。",
+  "limit": "报道提到三者同组团。模型把成长中心安排在南侧配套楼，实际位置待考。",
+  "ids": [
+   "growth",
+   "museum",
+   "prep",
+   "lab_entry"
+  ]
+ },
+ {
+  "key": "p5",
+  "section": "校园与总图",
+  "title": "洛阳市教育局 · 首批七所新建高中交付",
+  "url": "https://gaokao.haedu.cn/145/370/373/2023/0901/132599.html",
+  "used": "参考七校共用的连廊、宿舍空调和热水洗浴设施配置。",
+  "limit": "报道概述七所学校，具体设备和管线位置由模型补足。",
+  "ids": [
+   "bridge",
+   "teach_loggia",
+   "dorm",
+   "dorm_room",
+   "dorm_wash"
+  ]
+ },
+ {
+  "key": "m3",
+  "section": "校园与总图",
+  "title": "洛阳市第二高级中学 · 2025 级新生报到须知",
+  "url": "https://ly.bendibao.com/edu/2025814/33887.shtm",
+  "used": "报到须知把丰北路一侧的入口称为北门，确认了画面中的正门朝向。",
+  "limit": "文中的车辆通行安排针对报到日。车位和日常停放情况按场景补充。",
+  "ids": [
+   "gate",
+   "arrival",
+   "gate_drone",
+   "gate_wide",
+   "dorm",
+   "dorm_room",
+   "dorm_wash"
+  ],
+  "more": [
+   {
+    "used": "核对床面长 1.90 米、宽 0.90 米，以及个人衣柜、鞋柜、毛巾钩和盆架数量。",
+    "limit": "家具样式、间距和朝向按寝室空间推定。"
+   }
+  ]
+ },
+ {
+  "key": "hou0",
+  "section": "建成实景",
+  "title": "洛阳市第二高级中学校园图集 · 厚德楼前实拍",
+  "url": "https://bkimg.cdn.bcebos.com/pic/5fdf8db1cb1349540923407fbc148558d109b3dedc2f",
+  "used": "照片中的厚德楼立字、楼角和连桥确认了位置。按同一画面提取红色折板、金色字轮廓、五颗星、银色卷纹及左侧白石书的形状。",
+  "limit": "相机、距离、厚度及背面构造按单张透视图估计。石书上的红字只看得出排列，原文待核。",
+  "ids": [
+   "houde_plaza",
+   "houde"
+  ]
+ },
+ {
+  "key": "i30",
+  "section": "建成实景",
+  "title": "济源市教育体育局 · 济源五中亮相洛阳二高校园文化艺术节",
+  "url": "https://jyj.jiyuan.gov.cn/news/sdjj/t1001276.html",
+  "used": "2026 年 4 月 29 日在洛阳二高排练的照片可见浅色拼木地面、红色分幕、黑色侧墙与金属竖边，供核对体育馆舞台。",
+  "limit": "木条尺寸、幕轨和屏幕后支架按画面估计。台前沿用 2025 届毕业典礼布置，艺术节当晚另搭的红毯和灯架只作参考。",
+  "ids": [
+   "arena",
+   "assembly",
+   "commencement"
+  ]
+ },
+ {
+  "key": "i31",
+  "section": "建成实景",
+  "title": "中国教师报 · 在青少年心田播种一个春天",
+  "url": "http://chinateacher.jyb.cn/zgjsb/html/2025-12/10/content_647321.htm",
+  "used": "2025 年 12 月 10 日的头版报道列出洛阳二高的沙盘室、放松室和心理自助阅读区，写明《情绪管理》《睡眠管理》两本手册的书名。",
+  "limit": "手册封面为重新设计。阅览区的书架、二层两间活动室的位置和沙盘里的村落由模型补建。",
+  "ids": [
+   "growth",
+   "sandplay",
+   "relax"
+  ]
+ },
+ {
+  "key": "i32",
+  "section": "建成实景",
+  "title": "洛阳信息港 · 《中国基础教育》杂志社到洛阳二高调研采访",
+  "url": "https://www.lyshangdu.com/archiver/tid-255765.html",
+  "used": "2023 年 10 月 21 日的校访记录提到博雅艺术中心和学生成长中心的音乐放松室。",
+  "limit": "这篇校访提供了场所名称。艺术楼廊柱上的题名位置、放松室楼层和陈设依据场地推测。",
+  "ids": [
+   "atelier",
+   "music",
+   "piano",
+   "growth",
+   "relax"
+  ]
+ },
+ {
+  "key": "m0",
+  "section": "建成实景",
+  "title": "百度百科 · 洛阳市第二高级中学校园图集",
+  "url": "https://baike.baidu.com/item/洛阳市第二高级中学/61958052",
+  "used": "两张高位照片可见长挑檐、门房、方形喷泉、两列绿带和三组双层连桥。近照用于描摹校名九字，核对斜撑、檐底圆灯、石球和校训立体字。",
+  "limit": "照片来自不同时期。挑檐跨度、校训字厚度、喷头数量和喷水高度按画面估计，移门和喷泉的操作为模拟。",
+  "ids": [
+   "gate",
+   "name",
+   "wall",
+   "gate_drone",
+   "gate_wide",
+   "arrival",
+   "spring",
+   "motto",
+   "purpose",
+   "axis",
+   "bridge",
+   "aerial_axis",
+   "teach_ground",
+   "bike",
+   "dorm",
+   "yaxian",
+   "track",
+   "field_wide",
+   "field_match",
+   "football",
+   "stand_match",
+   "teach_steps",
+   "teach_terrace",
+   "vitrines",
+   "gallery",
+   "lab_entry",
+   "houde",
+   "art_court",
+   "love",
+   "gym"
+  ],
+  "more": [
+   {
+    "used": "核对北门石墙、红色小车、电动车、宿舍题字石、蓝跑道、草皮分色和看台。",
+    "limit": "图集跨越多个时期。车辆型号、车位、自行车和塔吊位置按场景补建。"
+   },
+   {
+    "used": "图集拍到科技馆玻璃展柜和六角图组、厚德楼窗带及外楼梯、体育馆旁的红色爱心和“洛阳二高”立体字。",
+    "limit": "展柜里的小物件和文字重新绘制。纪念字的朝向与位置根据照片背景估计。"
+   }
+  ]
+ },
+ {
+  "key": "m1",
+  "section": "建成实景",
+  "title": "洛阳网 · 洛阳市第二高级中学 2024 年招生政策",
+  "url": "https://finance.sina.com.cn/tjhz/2024-05-27/doc-inawrsqu7100856.shtml",
+  "used": "带“洛阳二高”水印的照片可见校门内的白色校训字、墙前花带、双层连桥和中轴树列。门外看向校内，左侧是教学楼，右侧是厚德楼。",
+  "limit": "稿件发布于 2024 年 5 月。门廊挡住了部分广场，喷泉与校训之间的距离按其他角度的照片估计。",
+  "ids": [
+   "gate",
+   "gate_drone",
+   "gate_wide",
+   "arrival",
+   "motto",
+   "spring",
+   "axis",
+   "aerial_axis",
+   "bridge",
+   "teach_steps",
+   "houde",
+   "overall",
+   "roofs",
+   "teach_match",
+   "dorm",
+   "dorm_room",
+   "dorm_wash",
+   "name",
+   "wall",
+   "teach_bridge",
+   "teach_oblique",
+   "teach_open",
+   "teach_court",
+   "affairs",
+   "dining",
+   "upstairs",
+   "gym",
+   "gym_door",
+   "gym_high",
+   "pingpong"
+  ],
+  "more": [
+   {
+    "used": "学校介绍记载校区占地 163 亩，宿舍统一六人间，设独立卫生间。照片用于核对中轴和教学楼。",
+    "limit": "宿舍开间、床位方向和样板间楼层按展示需要安排。"
+   },
+   {
+    "used": "照片可见校名墙、门廊、校训、三组双层连桥和教学楼的横窗、百叶、架空层与退台。文末给出 2024 年招生接待时间和新校区咨询点，位于臻美楼一楼教务处。",
+    "limit": "开间、层高和连桥宽度按照片估计。教务处的具体门位和室内陈设按空间推测。桌上的接待时间取自当年公告。"
+   },
+   {
+    "used": "餐厅外廊和体育馆照片用于核对两层玻璃立面、入口平台、悬挑窗厅和外墙馆名。",
+    "limit": "玻璃后的空间进深、楼梯位置和上层使用方式按建筑轮廓估计。"
+   }
+  ]
+ },
+ {
+  "key": "m4",
+  "section": "建成实景",
+  "title": "洛阳日报社 · 2023 年开学航拍与连廊近照",
+  "url": "https://news.qq.com/rain/a/20230828A0A0AB00",
+  "used": "航拍显示教学楼、双层连桥和跑道外的田地、林带与村落。地面照片可见桥侧栏杆、柱梁和行道树。",
+  "limit": "照片中部分场地仍在施工。树冠、远处民房和田块随时间变化，模型保留大致分布。",
+  "ids": [
+   "roofs",
+   "overall",
+   "returning",
+   "aerial_axis",
+   "axis",
+   "bridge",
+   "teach_bridge",
+   "teach_oblique",
+   "field_wide",
+   "gate_drone",
+   "teach_match",
+   "dorm",
+   "dorm_room",
+   "dorm_wash",
+   "field_match",
+   "class_front",
+   "class_teacher",
+   "class_window",
+   "class_south",
+   "sash",
+   "class_desk",
+   "class_podium",
+   "class_review",
+   "lesson",
+   "lesson_book",
+   "lesson_light",
+   "houde",
+   "lab_entry",
+   "art_court",
+   "dining",
+   "gym",
+   "chalk"
+  ],
+  "more": [
+   {
+    "used": "用屋顶、校门和运动场校准总图。盥洗区按照片搭建双台盆、镜面、浴帘和置物架。",
+    "limit": "拍摄时运动场仍在施工。航拍能约束相对位置，局部仍可能相差数米。"
+   },
+   {
+    "used": "前墙照片可见讲台、中央大屏、两侧黑板、方钟、音箱和吊灯。侧面可见升降桌、空调、三组高窗、上方小窗和浅灰墙裙。",
+    "limit": "三栋楼沿用同一组教室照片。每班按 50 张单人桌摆放，课表、教案和书页为示例。中间窗扇的推拉方式按窗框分格推定。"
+   }
+  ]
+ },
+ {
+  "key": "e0",
+  "section": "建成实景",
+  "title": "洛阳二高政治组大教研活动（2026 年第 152 期，转载）",
+  "url": "https://www.yeyulingfeng.com/a/1646496.html",
+  "used": "简报写明活动在教师发展中心第三备课室举行。五张照片可见大屏、黑板、“备课三思”墙饰、拼色长桌和网背椅。",
+  "limit": "房间暂放在厚德楼二层。后墙书架、桌面笔记及演示内容按教研场景补绘。",
+  "ids": [
+   "prep"
+  ]
+ },
+ {
+  "key": "e2",
+  "section": "建成实景",
+  "title": "洛阳市科协｜英雄航天员陈冬走进洛阳市第二高级中学开展科普活动",
+  "url": "https://www.hnkxsz.org.cn/countywork/9726.html",
+  "used": "活动近照能看清浅木纹桌面、灰色包边和圆角，便于核对课桌的材质与轮廓。",
+  "limit": "近照拍于科技馆。普通教室的桌腿和桌斗另按开学照片制作，尺寸按比例估计。",
+  "ids": [
+   "class_desk",
+   "class_notes",
+   "lesson_book",
+   "museum",
+   "orbit",
+   "gallery",
+   "maker",
+   "globe",
+   "satellite"
+  ]
+ },
+ {
+  "key": "i0",
+  "section": "建成实景",
+  "title": "人民法治网 · 走进陈冬科技馆，点亮少年航天梦",
+  "url": "https://www.rmfzw.org.cn/article/0/267718",
+  "used": "照片能看清入口台阶、蓝白柱、六角灯、木尾翼火箭、卫星天线、橙色齿轮、蓝色轨迹和半球罩里的钢球。报道还介绍了学生成长中心。",
+  "limit": "齿轮按 90 齿内圈与 30 齿小轮演示，磁铁位置和强度为估计。牛顿摆按力学实验补建，二层科学教室的位置和套件布置为推测。",
+  "ids": [
+   "lab_entry",
+   "maker",
+   "museum",
+   "vitrines",
+   "gallery",
+   "cradle",
+   "laboratory",
+   "growth",
+   "workshop",
+   "gear",
+   "magnet",
+   "satellite"
+  ]
+ },
+ {
+  "key": "i2",
+  "section": "建成实景",
+  "title": "洛阳市研学旅行公共服务平台 · 洛阳市“十四五”教育事业成绩单",
+  "url": "https://www.orgcc.cn/news/2775.html",
+  "used": "照片能看清陈冬科技馆中庭的活动桌、悬吊展品，以及桌面上的小蓝屏、红色转轮和透明桌牌。",
+  "limit": "卫星课堂把几次活动拍到的设备摆在同一组桌上。屏幕内容和桌牌文字重新绘制。",
+  "ids": [
+   "museum",
+   "orbit",
+   "gallery",
+   "satellite"
+  ]
+ },
+ {
+  "key": "i7",
+  "section": "建成实景",
+  "title": "济源教育网 · 济源五中赴洛阳二高交流研讨",
+  "url": "http://jyj.jiyuan.gov.cn/news/xygj/t995491.html",
+  "used": "两张实拍分别用于核对会议桌、旁听席、顶灯、麦克风，以及“四有好老师”蓝字墙、门帘和转角高窗。报道也提到三彩陶艺社团。",
+  "limit": "模型将会议室和门厅放在厚德楼三层及首层。具体楼栋、房间朝向和相邻通道按活动与建筑布局推测。",
+  "ids": [
+   "meeting",
+   "houde",
+   "sancai"
+  ]
+ },
+ {
+  "key": "i8",
+  "section": "建成实景",
+  "title": "洛阳市第二高级中学 · 校方账号读书会活动封面",
+  "url": "https://www.douyin.com/user/MS4wLjABAAAAyvj1-zyU9av00dAgx4Owo_Mc9X7PYY1MXDOhoRvsAFY",
+  "used": "校方活动照能看清藤编椅、木格屏风、银色圆柱、上悬窗、书架上的团扇和紫花，以及窗边分层木架和小盆栽。",
+  "limit": "校方主页封面顺序会变。读书会的房间位置、装饰图案和书名为推定，邻近书库家具另据丰李学校清单布置。",
+  "ids": [
+   "reading",
+   "stacks"
+  ]
+ },
+ {
+  "key": "pc",
+  "section": "建成实景",
+  "title": "洛阳网 · 洛阳二高秋季学生测评",
+  "url": "https://finance.sina.com.cn/tjhz/2025-10-13/doc-infttsyh8290995.shtml",
+  "used": "活动照片提供计算机教室的灯具、讲台、长桌、显示器、窗帘及方凳样式。",
+  "limit": "报道没有房间号。模拟教室设在资源中心二层，屏幕内容另行设计。",
+  "ids": [
+   "computer",
+   "workshop"
+  ]
+ },
+ {
+  "key": "i11",
+  "section": "建成实景",
+  "title": "洛阳二高 · 2026 年第 144 期“河洛名师说”生物教学研讨会（转载）",
+  "url": "https://www.yeyulingfeng.com/a/1812473.html",
+  "used": "二号报告厅实拍可见黑框蓝屏、两侧挂图、左侧讲台、深红长桌、六把黑椅和灰色阶梯桌。投影按 8 月 28 日活动画面重绘。",
+  "limit": "两侧人物画用匿名插图表现。座位排数、层高和楼层按外部体量估计，一号厅室内借用二号厅的风格。",
+  "ids": [
+   "lecture",
+   "lectern",
+   "lecture_one"
+  ]
+ },
+ {
+  "key": "lecture",
+  "section": "建成实景",
+  "title": "中国新闻网 · 师生观看神舟二十号发射直播",
+  "url": "https://www.chinanews.com.cn/gn/2025/04-24/10405333.shtml",
+  "used": "后排照片可见舞台、屏幕、两侧挂图、空调和木门。",
+  "limit": "结合校内教研照片判断为二号报告厅。座位数量与建筑位置按空间估计。",
+  "ids": [
+   "lecture",
+   "lectern"
+  ]
+ },
+ {
+  "key": "i12",
+  "section": "建成实景",
+  "title": "中国城市报 · 校家社协同联动，构建育人共同体",
+  "url": "https://paper.people.com.cn/zgcsbwap/html/2024-04/08/content_26051284.htm",
+  "used": "报道说明学校设有学生成长中心，承担生涯指导、志愿填报、心理咨询和家庭教育指导等工作。",
+  "limit": "中心在校园内的位置、挑空中庭和咨询空间按用途补建。",
+  "ids": [
+   "growth"
+  ]
+ },
+ {
+  "key": "i13",
+  "section": "建成实景",
+  "title": "中国教育报 · 强化生涯指导，引领逐梦人生",
+  "url": "http://www.jyb.cn/rmtzgjyb/202407/t20240710_2111220428.html",
+  "used": "报道列举了学校走廊和教室里的生涯彩虹图、梦想地图和家族职业树，作为成长中心展板主题。",
+  "limit": "图表、色彩以及展板在楼内的分布为重新设计。",
+  "ids": [
+   "growth"
+  ]
+ },
+ {
+  "key": "e3",
+  "section": "建成实景",
+  "title": "中国教育报｜强化生涯指导 引领逐梦人生",
+  "url": "https://m.163.com/dy/article/J6NM8FDH0550CBNY.html",
+  "used": "报道列出了二高走廊和教室里的生涯彩虹图、梦想地图、家族职业树和学业规划书。",
+  "limit": "展示主题取自报道，墙报的文字、版式和张贴位置由模型补绘。",
+  "ids": [
+   "class_teacher",
+   "class_front",
+   "class_review",
+   "teach_corridor",
+   "classcard",
+   "chalk"
+  ]
+ },
+ {
+  "key": "i14",
+  "section": "建成实景",
+  "title": "人民网河南频道 · 学生宿舍有热水、餐厅就餐没烦恼",
+  "url": "http://henan.people.com.cn/n2/2023/1130/c351638-40660089.html",
+  "used": "按图注为“洛阳市第二高中学生餐厅”的照片定位白圆柱、深灰吊顶、条形灯、吊扇、蓝白编号档口、长桌和黄橙色连排凳。",
+  "limit": "原图只覆盖部分用餐区。窗口数量、二层桌位、餐盘内容和菜单文字按场景补全，菜名为示例。",
+  "ids": [
+   "dine",
+   "food",
+   "upstairs"
+  ]
+ },
+ {
+  "key": "i15",
+  "section": "建成实景",
+  "title": "河南日报 · 感恩相伴，梦想随行，洛阳二高 2025 届毕业典礼",
+  "url": "https://www.sohu.com/a/896056559_121375869",
+  "used": "现场照片可辨弧形木讲台、校名、双话筒、台边小屏、红幕和大屏、蓝色场地、黄白标线、蓝橙看台、灰蓝窗帘、柱顶音箱和侧篮架。",
+  "limit": "屏幕保留 2025 年 5 月 16 日的活动主题，讲台校徽按照片重绘。看台按展开状态建模，舞台间距和篮架支撑按空间估计。",
+  "ids": [
+   "arena",
+   "hoops",
+   "assembly",
+   "commencement"
+  ]
+ },
+ {
+  "key": "i4",
+  "section": "展品与课程",
+  "title": "中国载人航天工程办公室 · 神舟十四号飞行乘组简介",
+  "url": "https://www.cmse.gov.cn/xwzx/202206/t20220604_49951.html",
+  "used": "核对陈冬首次执行神舟十一号任务和担任神舟十四号指令长的履历。",
+  "limit": "展墙文字和飞船示意图由本项目重新编排。",
+  "ids": [
+   "vitrines",
+   "museum"
+  ]
+ },
+ {
+  "key": "i5",
+  "section": "展品与课程",
+  "title": "中国载人航天工程办公室 · 神舟二十号乘组第三次出舱活动",
+  "url": "https://www.cmse.gov.cn/xwzx/202508/t20250818_56833.html",
+  "used": "核对展墙上陈冬在 2025 年参加神舟二十号出舱活动的记录。",
+  "limit": "报道用于校对事件。馆内展板的具体版式按现场照片估计。",
+  "ids": [
+   "vitrines",
+   "museum"
+  ]
+ },
+ {
+  "key": "i6",
+  "section": "展品与课程",
+  "title": "Natural Earth · 1∶1.1 亿陆地轮廓",
+  "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+  "used": "把公共领域的陆地轮廓按经纬度投到地球仪球面，绘制各大洲和海岸线。",
+  "limit": "细小岛屿与海岸转折做了简化。地轴支架和洛阳标点按展具用途设计。",
+  "ids": [
+   "globe"
+  ]
+ },
+ {
+  "key": "i9",
+  "section": "展品与课程",
+  "title": "河南省教育厅 · 第三批普通高中学生社团优秀案例拟认定名单",
+  "url": "https://xcoss.henan.gov.cn/typtfile/20250827/5e19b87b9b3c437b90b3638b8bc92317.pdf#page=10",
+  "used": "第 10 页列有洛阳二高三彩陶艺社团及其活动案例，据此在画室设置陶艺展台。",
+  "limit": "画室位置、展柜、器物造型和摆放方式按社团活动推测。",
+  "ids": [
+   "sancai",
+   "atelier"
+  ]
+ },
+ {
+  "key": "i10",
+  "section": "展品与课程",
+  "title": "故宫博物院 · 唐三彩",
+  "url": "https://www.dpm.org.cn/lemmas/239403.html",
+  "used": "参考黄、绿、白等釉色和釉料流淌的效果，制作小口瓶、花纹罐和花口盘。",
+  "limit": "器物是原创造型，尺寸和拿取时的重量为估计值。",
+  "ids": [
+   "sancai"
+  ]
+ },
+ {
+  "key": "stand",
+  "section": "场地与运动",
+  "title": "校园图集 · 田径场主看台",
+  "url": "https://bkimg.cdn.bcebos.com/pic/7af40ad162d9f2d3572c327543b69d13632763d066ac",
+  "used": "用显示屏四角、旗杆基座和顶棚边缘估计摄影位置，校准看台前檐和柱列。",
+  "limit": "远端斜墙、柱子序号及台阶高度依据照片估算。",
+  "ids": [
+   "stand_match",
+   "track",
+   "field_wide"
+  ]
+ },
+ {
+  "key": "p15",
+  "section": "场地与运动",
+  "title": "世界田联 · 田径场设施手册",
+  "url": "https://worldathletics.org/responsive/download/downloaddirect?filename=7d39b677-8043-45f4-89f4-6c8814023057.pdf&urlslug=Track%2Band%2BField%2BFacilities%2BManual%2B2019%2BEdition%2B-%2BChapters%2B1-3#page=28",
+  "used": "参考 400 米跑道的弯道、直道、分道线和起跑线画法。",
+  "limit": "模型按八道设置，实际道宽和曲率有待测量。",
+  "ids": [
+   "track",
+   "field_wide",
+   "field_match",
+   "football",
+   "overall"
+  ]
+ },
+ {
+  "key": "p16",
+  "section": "场地与运动",
+  "title": "国际足联 · 场地尺寸指南",
+  "url": "https://publications.fifa.com/de/football-stadiums-guidelines/technical-guideline/stadium-guidelines/pitch-dimensions-and-surrounding-areas",
+  "used": "按 105 × 68 米布置足球场，用实景核对近角球区、罚球区和中圈。",
+  "limit": "球场尺寸采用标准值，草皮分色按照片推算。",
+  "ids": [
+   "football",
+   "field_wide",
+   "field_match",
+   "track"
+  ]
+ },
+ {
+  "key": "p17",
+  "section": "场地与运动",
+  "title": "国际足球协会理事会 · 球门和场地标线",
+  "url": "https://www.theifab.com/laws/latest/the-field-of-play/",
+  "used": "正式球门按宽 7.32 米、高 2.44 米建模，标出罚球区和球门区。",
+  "limit": "练习小球门的移动位置和网格密度按实景估计。",
+  "ids": [
+   "football",
+   "field_wide",
+   "field_match"
+  ]
+ },
+ {
+  "key": "p18",
+  "section": "场地与运动",
+  "title": "国际篮联 · 篮球场地规则",
+  "url": "https://assets.fiba.basketball/image/upload/documents-corporate-fiba-official-rules-2024-v10a.pdf#page=6",
+  "used": "参照场地尺寸、三分弧、罚球区和篮球架位置绘制室外球场。",
+  "limit": "球场分色、设施样式及现场间距按公开图片估算。",
+  "ids": [
+   "basket",
+   "overall"
+  ]
+ },
+ {
+  "key": "p19",
+  "section": "场地与运动",
+  "title": "国际排联 · 排球场地规则",
+  "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf#page=14",
+  "used": "参考排球场边线、中线和进攻线的尺寸。",
+  "limit": "室外场地数量、球网样式和配色按设计鸟瞰推定。",
+  "ids": [
+   "basket",
+   "overall",
+   "roofs"
+  ]
+ },
+ {
+  "key": "p7",
+  "section": "道路与远景",
+  "title": "© OpenStreetMap contributors · 校园地块和周边道路",
+  "url": "https://www.openstreetmap.org/way/1284161731",
+  "used": "用地块轮廓和道路中心线绘制校园地图，估算面积约 159.6 亩。",
+  "limit": "地图面积与公布面积相差约 2.1%。底图数据采用 ODbL 1.0。",
+  "ids": [
+   "gate_drone",
+   "overall",
+   "roofs",
+   "returning",
+   "gate",
+   "arrival",
+   "aerial_axis"
+  ]
+ },
+ {
+  "key": "p8",
+  "section": "道路与远景",
+  "title": "OpenStreetMap · 数据许可与署名",
+  "url": "https://www.openstreetmap.org/copyright",
+  "used": "地图和地块轮廓取自 © OpenStreetMap contributors。",
+  "limit": "转用地图时请保留署名和 ODbL 1.0 许可链接。",
+  "ids": [
+   "overall",
+   "roofs",
+   "returning"
+  ]
+ },
+ {
+  "key": "p9",
+  "section": "道路与远景",
+  "title": "洛龙区市政道路养护采购文件 · 第 26 页",
+  "url": "https://gongyi.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/lysllq/rootfiles/2024/09/02/2d648ea2902f44c2bd83e70a5fc2d15c.pdf#page=26",
+  "used": "丰北路和东坡路的车行道按 25 米建模，龙山大道按 21 米建模。",
+  "limit": "人行道两侧的分配、车道数量、路口和标线按总宽度估算。",
+  "ids": [
+   "gate",
+   "gate_drone",
+   "gate_wide",
+   "name",
+   "wall",
+   "arrival",
+   "roofs",
+   "returning",
+   "overall"
+  ]
+ },
+ {
+  "key": "p11",
+  "section": "道路与远景",
+  "title": "中建二局 · 龙山大道附近住宅工程",
+  "url": "https://2bur.cscec.com/zgjzdej/xwzx6/qykw6/202312/P020231222748258074241.pdf#page=1",
+  "used": "结合北门高位照片，判断校园东侧高层住宅和商业建筑的大致分布。",
+  "limit": "楼群数量、高度、外墙和底层商铺按远景推定。",
+  "ids": [
+   "gate_drone",
+   "gate_wide",
+   "overall",
+   "roofs",
+   "returning"
+  ]
+ },
+ {
+  "key": "m5",
+  "section": "道路与远景",
+  "title": "Copernicus Sentinel-2 · 2026 年 7 月 3 日",
+  "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_49SFU_20260703_0_L2A",
+  "used": "夏季影像显示校园周边成片屋顶、楼影和林带的位置，供远景分区使用。",
+  "limit": "地面分辨率约为 10 米，楼高和门窗样式另作估计。Contains modified Copernicus Sentinel data 2026.",
+  "ids": [
+   "gate_drone",
+   "gate_wide",
+   "roofs",
+   "returning",
+   "overall",
+   "field_match",
+   "field_wide"
+  ]
+ },
+ {
+  "key": "m6",
+  "section": "道路与远景",
+  "title": "Copernicus Sentinel-2 · 2026 年 10 月 6 日",
+  "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_49SFU_20261006_0_L2A",
+  "used": "与 7 月图像对照，核对操场外的田块边界和校外住宅区的大致范围。",
+  "limit": "两期田块颜色差异明显，模型结合夏秋两季的色彩。Contains modified Copernicus Sentinel data 2026.",
+  "ids": [
+   "gate_drone",
+   "gate_wide",
+   "roofs",
+   "returning",
+   "overall",
+   "field_wide",
+   "field_match"
+  ]
+ },
+ {
+  "key": "m7",
+  "section": "道路与远景",
+  "title": "Mapzen Terrain Tiles · 远山轮廓",
+  "url": "https://registry.opendata.aws/terrain-tiles/",
+  "used": "从校园中心向外取约 28 公里内的地形高程，分四段计算各方向可见的山脊高度。",
+  "limit": "模型把远山向校园拉近以保留天际线。山坡距离和地表细节只作远景示意。SRTM data courtesy of the U.S. Geological Survey.",
+  "ids": [
+   "gate_drone",
+   "gate_wide",
+   "aerial_axis",
+   "roofs",
+   "returning",
+   "overall",
+   "field_wide",
+   "field_match"
+  ]
+ },
+ {
+  "key": "geo",
+  "section": "道路与远景",
+  "title": "Mapzen 地形瓦片 · 数据组成和署名",
+  "url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+  "used": "远景用到美国地质调查局提供的航天飞机雷达地形测绘数据。",
+  "limit": "在约 28 公里范围内采样，以校园为中心压缩到约 3.3 公里。地平线与真实地形存在差别。",
+  "ids": [
+   "gate_drone",
+   "aerial_axis",
+   "returning",
+   "overall",
+   "roofs"
+  ]
+ },
+ {
+  "key": "cc",
+  "section": "材质与字形",
+  "title": "Poly Haven · 开放材质、植被与天空",
+  "url": "https://polyhaven.com/license",
+  "used": "路面、树皮、石材、混凝土等表面纹理及天空环境光使用 CC0 资源。",
+  "limit": "光照、天气和季节是表现设定。",
+  "ids": [
+   "wall",
+   "axis",
+   "returning",
+   "teach_match"
+  ]
+ },
+ {
+  "key": "acg",
+  "section": "材质与字形",
+  "title": "ambientCG · Grass004",
+  "url": "https://ambientcg.com/view?id=Grass004",
+  "used": "草坪纹理采用该站 CC0 素材。",
+  "limit": "草丛、树冠和绿化密度根据公开照片布置。",
+  "ids": [
+   "gate_wide",
+   "track"
+  ]
+ },
+ {
+  "key": "ft",
+  "section": "材质与字形",
+  "title": "Ma Shan Zheng · 字体与许可",
+  "url": "https://github.com/google/fonts/tree/main/ofl/mashanzheng",
+  "used": "部分室内外题字采用马善政毛笔楷体。",
+  "limit": "北门主墙的校名字形以实拍为准。",
+  "ids": [
+   "wall",
+   "motto"
+  ]
+ },
+ {
+  "key": "solar",
+  "section": "材质与字形",
+  "title": "美国国家海洋和大气管理局 · 太阳位置计算",
+  "url": "https://gml.noaa.gov/grad/solcalc/solareqns.PDF",
+  "used": "日照面板按洛阳经纬度、北京时间和校区轴线计算太阳方位与高度。",
+  "limit": "天气预设按画面调光。天空云量、空气透明度和室内亮度没有历史气象记录校正。",
+  "ids": [
+   "axis",
+   "gate_drone",
+   "teach_match",
+   "class_window",
+   "field_match"
+  ]
+ },
+ {
+  "key": "p20",
+  "section": "设备与家具",
+  "title": "洛阳市教育局 · 7 所新建高中计算机教室采购文件",
+  "url": "https://oss.ly.gov.cn/ueditor/upload/file/20230302/1677745145266069286.pdf#page=41",
+  "used": "第 32、36、41 页列出七校共 28 间计算机教室和 1,568 个学生位，平均每间 56 席。机位桌、方凳和教师桌线槽参照清单绘制。",
+  "limit": "二层机房的桌椅排法参考校内实拍。其他两间机房与科技馆上机区沿用相同设备，楼层、位置和课件为推定或创作。",
+  "ids": [
+   "computer",
+   "workshop"
+  ]
+ },
+ {
+  "key": "p21",
+  "section": "设备与家具",
+  "title": "洛阳市教育局 · 智慧校园建设项目丰李学校采购清单",
+  "url": "https://zfcg.henan.gov.cn/cmsweb81e27e/luoyang/rootfiles/2023/03/10/a0364275f6ff4426b20312bd5841267d.pdf#page=124",
+  "used": "丰李学校清单从第 115 页开始。第 124 至 129 页列出智慧黑板、智能讲台、数字班牌各 120 件，另列阶梯教室投影、报告厅大屏、3 套录播设备、6 台观摩屏和 3 台 86 英寸会议平板。",
+  "limit": "清单给出拟购数量与规格。教室位置、设备摆法、观摩隔窗和屏幕上的内容按空间与授课用途设计。",
+  "ids": [
+   "class_teacher",
+   "lesson",
+   "chalk",
+   "lecture",
+   "lecture_one",
+   "meeting",
+   "seminar",
+   "recording",
+   "director",
+   "class_front",
+   "lesson_light",
+   "class_podium",
+   "teach_corridor",
+   "classcard"
+  ]
+ },
+ {
+  "key": "p22",
+  "section": "设备与家具",
+  "title": "洛阳市教育局 · 7 所新建高中厨房设备采购文件",
+  "url": "https://oss.ly.gov.cn/ueditor/upload/file/20230414/1681442655669041854.pdf#page=42",
+  "used": "第 41、42 页列出不锈钢保温售饭台和四人连体餐桌椅，供核对窗口与桌椅结构。",
+  "limit": "采购书写的是原木色桌凳，实景照片里是白桌和彩色长凳。模型采用照片里的配色，桌长和间距按照片估算。",
+  "ids": [
+   "food",
+   "dine",
+   "upstairs"
+  ]
+ },
+ {
+  "key": "p23",
+  "section": "设备与家具",
+  "title": "洛阳市教育局 · 7 所新建高中分体空调采购文件",
+  "url": "https://oss.ly.gov.cn/ueditor/upload/file/20230308/1678253843675037520.pdf#page=32",
+  "used": "丰李学校计划采购 1,022 台分体空调。第 36 页单列学生宿舍 1.5 匹壁挂机的配管要求，供核对样板间的机型。",
+  "limit": "每间宿舍空调的安装位置、外壳和管线走向按空间估算。",
+  "ids": [
+   "dorm_room",
+   "dorm"
+  ]
+ },
+ {
+  "key": "p24",
+  "section": "设备与家具",
+  "title": "洛阳市教育局 · 新建高中窗帘采购要求",
+  "url": "https://oss.ly.gov.cn/ueditor/upload/file/20230823/1692774695592098097.pdf#page=103",
+  "used": "七校共用的窗帘采购要求包含棉麻遮光布、褶皱比例和轨道尺寸，供核对布料与悬挂方式。",
+  "limit": "窗帘颜色以现场照片为主，各房间的款式和开合程度按画面推测。",
+  "ids": [
+   "dorm_wash",
+   "class_teacher",
+   "lesson"
+  ]
+ },
+ {
+  "key": "p25",
+  "section": "设备与家具",
+  "title": "洛阳市教育局 · 七校定制家具验收报告公示",
+  "url": "http://ccgp-henan.gov.cn/luoyang/content?infoId=1715607",
+  "used": "公示记录了这批定制家具的抽验、复验及最终合格结果。",
+  "limit": "验收按批次记录。阅览室与会议室的摆放位置仍依照片和房间尺寸推定。",
+  "ids": [
+   "stacks",
+   "meeting",
+   "houde",
+   "seminar"
+  ]
+ },
+ {
+  "key": "p26",
+  "section": "设备与家具",
+  "title": "洛阳市教育局 · 四所新建高中宿舍家具采购文件",
+  "url": "https://zfcg.henan.gov.cn/cmsweb81e27e/luoyang/rootfiles/2023/06/02/bce8a0f9b2984ad3bd12a7df558424f1.pdf#page=40",
+  "used": "第 32 页将丰李学校列在第一标段。第 40 至 47 页提供双连床、步梯柜、两层鞋架及淡青色柜门的参考图和尺寸。",
+  "limit": "按四校采购总量和学校六人寝说明，每间推定一组四人连床、一组两人上下铺和两座三层柜。",
+  "ids": [
+   "dorm_room"
+  ]
+ },
+ {
+  "key": "p27",
+  "section": "设备与家具",
+  "title": "洛阳市教育局 · 宿舍家具第一标段验收报告公示",
+  "url": "https://zfcg.henan.gov.cn/luoyang/content?infoId=1715617&channelCode=H641402",
+  "used": "公示记录了 2023 年 11 月底至 12 月初抽验，四校这一批宿舍家具验收合格。",
+  "limit": "具体床型、柜子落位和房间排列仍按公开规格推定。",
+  "ids": [
+   "dorm_room",
+   "staff_room"
+  ]
+ },
+ {
+  "key": "p28",
+  "section": "设备与家具",
+  "title": "洛阳市教育局 · 丰李学校开放阅览区家具清单",
+  "url": "https://oss.ly.gov.cn/ueditor/upload/file/20230823/1692774695592098097.pdf#page=88",
+  "used": "第 88 至 91 页列出 8 张白橡木阅读桌、黑白椅各 16 把、6 个双面矮书架和 8 组高书柜。桌椅外形和书架高度参考清单配图与尺寸。",
+  "limit": "阅览区推定位于厚德楼一层门厅旁。书架朝向、桌灯和书籍陈列按房间尺度设计。",
+  "ids": [
+   "houde",
+   "commons"
+  ]
+ },
+ {
+  "key": "p29",
+  "section": "设备与家具",
+  "title": "洛阳市教育局 · 丰李等四校教工公寓家具清单",
+  "url": "https://zfcg.henan.gov.cn/cmsweb81e27e/luoyang/rootfiles/2023/06/02/bce8a0f9b2984ad3bd12a7df558424f1.pdf#page=32",
+  "used": "第 32 至 37 页给出两种单床的宽度、床头柜和衣柜尺寸。双床并排、床头挂画、侧窗和浅色家具参考同页配图。",
+  "limit": "配图是采购示意图。三间双人房在公寓里的位置、走廊、楼梯和室内配色按建筑尺度推测。",
+  "ids": [
+   "staff_room"
+  ]
+ },
+ {
+  "key": "p30",
+  "section": "设备与家具",
+  "title": "洛阳市教育局 · 丰李等四校教师办公家具清单",
+  "url": "https://zfcg.henan.gov.cn/cmsweb81e27e/luoyang/rootfiles/2023/06/02/22f91e101c67414aa20215a28faa84c7.pdf#page=33",
+  "used": "第 32 至 34 页列出教研室双人桌、单人办公桌、两种黑色扶手椅和白色钢制文件柜。厚德楼办公区按清单的规格和参考图绘制。",
+  "limit": "数量为四校合计。办公室位置、座位数和桌面用品按房间尺度推测。",
+  "ids": [
+   "houde",
+   "faculty",
+   "admin"
+  ]
+ },
+ {
+  "key": "e5",
+  "section": "设备与家具",
+  "title": "洛阳本地宝｜洛阳二高 2024 年招生咨询",
+  "url": "https://m.ly.bendibao.com/edu/28295.shtm",
+  "used": "2024 年咨询说明把新校区教务处列为接待点，访客可领取招生简章、签字笔和笔记本。三样物品放在入口附近的两张桌上。",
+  "limit": "简章封面、文具样式和桌面摆法为场景设计。",
+  "ids": [
+   "affairs"
+  ]
+ },
+ {
+  "key": "e8",
+  "section": "设备与家具",
+  "title": "洛阳市教育局｜7 所新建高中家具项目第五标段教学家具",
+  "url": "https://zfcg.henan.gov.cn/cmsweb81e27e/luoyang/rootfiles/2023/06/02/f0a286e6091b4caf99c7822e14a8bf9c.pdf#page=32",
+  "used": "第 32 页规定课桌宽 65 厘米、深 45 厘米，高度从 64 到 76 厘米分五档调节。模型采用最高档，桌面颜色按开学照片选取。",
+  "limit": "丰李等四校共采购 8328 套。每间教室的桌高和实有套数仍待核实。",
+  "ids": [
+   "class_desk",
+   "class_front",
+   "class_notes",
+   "class_review",
+   "lesson_book",
+   "chalk"
+  ]
+ },
+ {
+  "key": "e9",
+  "section": "设备与家具",
+  "title": "洛阳市教育局｜7 所新建高中家具项目第三标段办公家具",
+  "url": "https://zfcg.henan.gov.cn/cmsweb81e27e/luoyang/rootfiles/2023/06/02/22f91e101c67414aa20215a28faa84c7.pdf#page=32",
+  "used": "教务处参考第 33、34 页的行政办公桌、高背椅和钢制文件柜。桌宽 1.4 米、深 60 厘米、高 77 厘米。其后列有宽 52 厘米的阶梯教室座椅和宽 58 厘米的礼堂椅。",
+  "limit": "清单供丰李等四校共用。教务处布置为推测，备课室长桌和网背椅、二号报告厅的灰桌和黑椅按实拍布置。红色礼堂椅所在房间待核实。",
+  "ids": [
+   "prep",
+   "lecture",
+   "lectern",
+   "affairs"
+  ]
+ },
+ {
+  "key": "e11",
+  "section": "设备与家具",
+  "title": "洛阳市教育局｜智慧校园建设项目中标公告（安防在线转载）",
+  "url": "https://www.anfang.cn/hangqing/160775.html",
+  "used": "丰李学校所在的第二标段列有浙江大华 DH-LU86-HT400 智慧黑板。用该型号核对教室中央屏幕的大小。",
+  "limit": "同一标段包含四所学校。具体教室的设备型号仍待逐间核实。",
+  "ids": [
+   "class_front",
+   "lesson",
+   "class_teacher",
+   "chalk"
+  ]
+ },
+ {
+  "key": "e12",
+  "section": "设备与家具",
+  "title": "中国质量认证中心｜浙江大华显示器认证信息",
+  "url": "https://www.cqc.com.cn/www/upload/files/upload/resources/file/2021/11/08/41221.pdf#page=22",
+  "used": "证书 CQC21701319097 列出 DH-LU86-HT400，标称屏幕对角线为 86 英寸。",
+  "limit": "模型可见画面对角线约 85 英寸。两侧书写板、压条和粉笔槽按教室照片估算。",
+  "ids": [
+   "class_front",
+   "lesson",
+   "chalk"
+  ]
+ },
+ {
+  "key": "e13",
+  "section": "设备与家具",
+  "title": "洛阳市教育局｜7 所新建高中护眼灯项目",
+  "url": "https://zfcg.henan.gov.cn/cmsweb81e27e/luoyang/rootfiles/2023/03/30/0011c1e58c8d4ad48a740a8e4c31996a.pdf#page=32",
+  "used": "PDF 第 32、33 页列出七校共用的采购规格。教室灯的长和宽至少为 1195、295 毫米，黑板灯至少为 1195、50 毫米。",
+  "limit": "模型中的教室灯为 1200 × 301 毫米，黑板灯为 1200 × 99 毫米。两种灯具的悬挂位置和亮度按照片估计。",
+  "ids": [
+   "class_front",
+   "lesson_light",
+   "class_teacher",
+   "lesson",
+   "chalk"
+  ]
+ },
+ {
+  "key": "i23",
+  "section": "设备与家具",
+  "title": "河南日报 · 洛阳市首批迁建高中建成投用",
+  "url": "https://www.sohu.com/a/718293700_121375869",
+  "used": "报道记录了洛阳二高原联盟、景华两处校区改作初中的安排，用于核对迁校后的活动照片。",
+  "limit": "迁校记录只用于核对校区，无法定位活动教室。",
+  "ids": [
+   "computer"
+  ]
+ },
+ {
+  "key": "i25",
+  "section": "设备与家具",
+  "title": "洛阳市教育局 · 丰李学校会议室家具清单，第 86–97 页",
+  "url": "https://oss.ly.gov.cn/ueditor/upload/file/20230823/1692774695592098097.pdf#page=86",
+  "used": "第 86–92 页列出 3 张 5 米白橡木色会议桌、54 把黑椅。大会议室另有 9 米长桌、14 张旁听条桌、56 把黑椅和茶水柜。",
+  "limit": "大会议室的灯带、麦克风和桌面颜色参考实拍。小会议室按每间 18 把椅子分配，楼层和排布为推测。",
+  "ids": [
+   "meeting",
+   "seminar"
+  ]
+ },
+ {
+  "key": "i26",
+  "section": "设备与家具",
+  "title": "洛阳市教育局 · 丰李学校图书阅览室家具清单，第 97–102 页",
+  "url": "https://oss.ly.gov.cn/ueditor/upload/file/20230823/1692774695592098097.pdf#page=97",
+  "used": "8 张白橡木长桌、9 张白圆桌、84 把黑白椅、19 个高低柜与期刊架按清单配齐。木阶前沿的书格和绿坐垫参考采购图。",
+  "limit": "采购图用于辨认款式。柜子位置、木阶尺寸、书籍和坐垫排布为推测。",
+  "ids": [
+   "stacks",
+   "stackstair",
+   "stackcafe"
+  ]
+ },
+ {
+  "key": "i27",
+  "section": "设备与家具",
+  "title": "洛阳市教育局 · 七所新高中理化生吊装实验室采购文件，第 32–75 页",
+  "url": "https://oss.ly.gov.cn/ueditor/upload/file/20230317/1679045300203036219.pdf#page=32",
+  "used": "丰李学校列有 4 间物理、4 间化学、2 间生物实验室。黑陶瓷台面、吸风罩、水槽和标本柜按分科清单制作。第 39 页写明直流电压可在 1.5 至 24 伏之间调节。",
+  "limit": "楼层与摆法按空间推测。串联电路是原创演示，采用 6 伏电源，两盏灯各按 10 欧固定电阻计算。",
+  "ids": [
+   "laboratory",
+   "circuit",
+   "chemistry",
+   "biology",
+   "scope"
+  ]
+ },
+ {
+  "key": "i28",
+  "section": "设备与家具",
+  "title": "麦克奥迪 · F‑1110 单目教学显微镜",
+  "url": "https://www.motic.com/Am_Edu_Edu_F11/product_504.html",
+  "used": "单目镜筒倾角、三种物镜、带压片夹的载物台和下方 LED 光源参考教学仪器产品图和规格。",
+  "limit": "学校实际使用的机型和摆放位置待核实。目镜中“二高”印刷字与织物纤维由程序模拟。",
+  "ids": [
+   "biology",
+   "scope"
+  ]
+ },
+ {
+  "key": "i29",
+  "section": "设备与家具",
+  "title": "洛阳市教育局 · 七校厨房设备清单，第 41–43 页",
+  "url": "https://oss.ly.gov.cn/ueditor/upload/file/20230414/1681442655669041854.pdf#page=43",
+  "used": "售饭台、四门碗柜、四层货架和双孔收残台按清单尺寸制作，窗口旁另有筷子消毒车和带盖保温车。",
+  "limit": "采购数为七校合计，单校设备数量和位置按空间推测。连体餐桌以现场白桌和彩色长凳为准。",
+  "ids": [
+   "food",
+   "dine",
+   "upstairs"
+  ]
+ },
+ {
+  "key": "i33",
+  "section": "设备与家具",
+  "title": "河南省政府采购网 · 周口市第二高级中学新校区教学装备清单",
+  "url": "https://puyang.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/zhoukou/rootfiles/2024/08/16/48d4c829a8bf4e02b531ab75f65e19b3.pdf#page=85",
+  "used": "借用同省另一所高中的器材规格，制作内蓝外木的 72 × 57 厘米沙盘、五层九阶沙具柜和配 15 英寸小屏的米白躺椅。",
+  "limit": "清单属于周口二高。洛阳二高的实际器材型号与摆放方式仍待实拍核对。",
+  "ids": [
+   "sandplay",
+   "relax"
+  ]
+ },
+ {
+  "key": "vinyl0",
+  "section": "设备与家具",
+  "title": "洛阳市教育局 · 2、3 号教学楼高层走廊地板维修成交结果",
+  "url": "https://lyjyj.ly.gov.cn/2025/07-21/624976.html",
+  "used": "公告覆盖 2、3 号教学楼四、五层走廊与公共区。原水磨石地面加铺 2 毫米厚、2 米宽的 PVC 卷材，拼缝热焊，门口用 4 厘米宽不锈钢条压边。",
+  "limit": "本模型按采购方案表现向善楼和臻美楼的四、五层走廊，浅灰绿色与铺展方向由场景推测。工程实际验收状态和楼梯间范围待核。",
+  "ids": [
+   "vinyl"
+  ]
+ },
+ {
+  "key": "fac0",
+  "section": "设备与家具",
+  "title": "洛阳市教育局 · 洛阳市第二高级中学教师发展中心建设项目",
+  "url": "https://lyjyj.ly.gov.cn/2025/03-12/530223.html",
+  "used": "2025 年 3 月 12 日采购公告第 5.1 项列出首层木地板、木台阶、电视背景墙、水吧台和挂柜。",
+  "limit": "按采购方案建模。厚德楼一层这一选址、尺寸、朝向、配色、小件和电视课件属推测，实际竣工状态待核。",
+  "ids": [
+   "tea"
+  ]
+ },
+ {
+  "key": "art0",
+  "section": "设备与家具",
+  "title": "河南城发工程管理有限公司 · 洛阳市第二高级中学校园室外环境文化建设项目成交结果",
+  "url": "https://www.chengfazb.com/gongshi/view/125.html",
+  "used": "2023 年 8 月 28 日成交项目同时提到校门水池前的立体校训和艺术中心大厅的钢琴地台、背景墙。",
+  "limit": "公告写的是涧西区，和新校区地名有出入。丰李实拍可核对校门立体字。音乐教室借用公告的琴台构想，位置、琴型和声学装饰均按用途推测。",
+  "ids": [
+   "piano",
+   "music",
+   "houde_plaza",
+   "houde"
+  ]
+ },
+ {
+  "key": "art1",
+  "section": "设备与家具",
+  "title": "河南日报 · 让优质教育“触手可及”",
+  "url": "https://dzb.henandaily.cn/html5/2023-09/07/content_17_16155.htm",
+  "used": "2023 年 9 月 7 日的报道提及涧西区接收洛二高联盟、景华两个校区改建初中，供核对搬迁时间。",
+  "limit": "这条报道用于区分旧址与新校区，琴台的落地地点和实际样式仍待实景核对。",
+  "ids": [
+   "piano"
+  ]
+ },
+ {
+  "key": "earlyfloor0",
+  "section": "设备与家具",
+  "title": "河南城发工程管理有限公司 · 洛阳市第二高级中学教学楼铺设 PVC 地板项目成交结果",
+  "url": "https://www.chengfazb.com/gongshi/view/197.html",
+  "used": "2024 年成交公示将三栋教学楼的走廊和公共区都列入施工范围。PVC 面层厚 2 毫米，卷幅 2 米，接缝热焊，门口用 4 厘米宽的不锈钢条收边。",
+  "limit": "公示列出楼栋，具体楼层和面积待核。模型按三栋楼三至五层的教学内廊推测铺设，露天连廊、楼梯和教室沿用各自地面。颜色与铺设方向按场景估计。",
+  "ids": [
+   "teach_corridor",
+   "vinyl"
+  ]
+ },
+ {
+  "key": "fund",
+  "title": "洛阳市教育局 · 2025 年项目支出预算表，第 44 页",
+  "url": "https://oss.ly.gov.cn/upload-file/files/20250313/e06d781f7b91491388d3a420fd9dfb4b.pdf#page=44",
+  "used": "教师发展中心项目归属洛阳市第二高级中学，结合采购公告分配大厅和交流设施。",
+  "limit": "预算列支可核实立项。位置和装修完成情况沿用推定。",
+  "ids": [
+   "tea",
+   "faculty"
+  ],
+  "section": "设备与家具"
+ },
+ {
+  "key": "cfgwind",
+  "title": "中国气象局 · 风力等级 GB/T 28591—2012",
+  "url": "https://www.cma.gov.cn/zfxxgk/gknr/flfgbz/bz/202209/P020220921551843068981.pdf#page=4",
+  "used": "把 0 至 17 级风换算成开阔地的代表风速。",
+  "limit": "取档内代表值，静风设为零。极端风况只演示流动变化。",
+  "ids": [
+   "spring",
+   "track",
+   "gate_drone"
+  ],
+  "section": "风、水和光"
+ },
+ {
+  "key": "basin",
+  "title": "DualSPHysics · 自由表面粒子流体求解器",
+  "url": "https://github.com/DualSPHysics/DualSPHysics",
+  "used": "用 CUDA 计算三档喷头水流，提取水粒子完整路径和喷流表面。",
+  "limit": "离线模型采用简化喷嘴和局部回水域，空气阻力在飞沫阶段单独处理。",
+  "ids": [
+   "spring",
+   "arrival",
+   "motto"
+  ],
+  "section": "风、水和光"
+ },
+ {
+  "key": "drops",
+  "title": "Basilisk · 两相流界面追踪",
+  "url": "https://basilisk.fr/src/two-phase.h",
+  "used": "在单次撞击附近计算气液界面，再取水冠的剖面。",
+  "limit": "局部计算近似轴对称，在水池上合成多次撞击。",
+  "ids": [
+   "spring"
+  ],
+  "section": "风、水和光"
+ },
+ {
+  "key": "vfs",
+  "title": "Basilisk · 表面张力",
+  "url": "https://basilisk.fr/src/tension.h",
+  "used": "小尺度撞击计算加入水与空气界面处的表面张力。",
+  "limit": "水的物性取代表值，残留洗涤剂与池水浑浊度没有实测。",
+  "ids": [
+   "spring"
+  ],
+  "section": "风、水和光"
+ },
+ {
+  "key": "rainfall",
+  "title": "美国气象学会 · Marshall–Palmer 雨滴谱",
+  "url": "https://glossary.ametsoc.org/wiki/marshall-palmer-relation/",
+  "used": "从降雨强度估计不同大小的雨滴比例。",
+  "limit": "雨滴按可见度抽样。降雨参数来自用户设定的情境。",
+  "ids": [
+   "sash",
+   "spring",
+   "teach_open"
+  ],
+  "section": "风、水和光"
+ },
+ {
+  "key": "wavelength",
+  "title": "麻省理工学院 · 表面波与色散",
+  "url": "https://web.mit.edu/fluids-modules/waves/www/material/chap-3.pdf#page=9",
+  "used": "分别计算长波和细小毛细波在池面上的传播。",
+  "limit": "池壁、耗散和水深做了简化。",
+  "ids": [
+   "spring"
+  ],
+  "section": "风、水和光"
+ },
+ {
+  "key": "aperture",
+  "title": "麻省理工学院 · 界面物理与射流失稳",
+  "url": "https://ocw.mit.edu/courses/18-357-interfacial-phenomena-fall-2010/04759cfc15c79928ca9f72a18b3864dd_MIT18_357F10_lec_all.pdf#page=44",
+  "used": "水龙头下的收缩水柱及末端破裂过程参照毛细失稳模型。",
+  "limit": "以局部水柱和独立滴团近似，管道压力随阀门开度变化。",
+  "ids": [
+   "lab_taps",
+   "dorm_wash",
+   "tea"
+  ],
+  "section": "风、水和光"
+ },
+ {
+  "key": "lighttransport",
+  "title": "Intel Embree · 光线求交内核",
+  "url": "https://github.com/RenderKit/embree/tree/v4.4.0",
+  "used": "预计算漫游场景内的天空遮挡、光照传递和灯具可见性。",
+  "limit": "对漫反射做采样与压缩，镜面和动态遮挡另按实时画质计算。",
+  "ids": [
+   "class_front",
+   "class_window",
+   "lecture"
+  ],
+  "section": "风、水和光"
+ }
+]

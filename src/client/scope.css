@@ -1,0 +1,130 @@
+/* The eyepiece uses the room renderer. The round opening in the right
+   panel exposes its optical pass without an extra WebGL context. */
+.scope-active #hud{display:none!important}
+.scope-work{
+    --edge:clamp(16px,3vmin,40px);--control:44px;--paper:#faf4e2;--well:#122824;
+    position:absolute;inset:0;display:grid;grid-template-columns:47% minmax(0,1fr);
+    color:var(--paper);z-index:6;touch-action:none;-webkit-touch-callout:none;
+    font-size:15px;letter-spacing:.022em;overflow:hidden;line-height:1.4
+}
+.scope-work button{border-radius:28px;min-height:var(--control);min-width:var(--control);letter-spacing:.045em}
+.scope-instrument{
+    position:relative;min-height:0;display:grid;grid-template-rows:auto minmax(0,1fr) auto;
+    background:linear-gradient(180deg,#091b1b93,transparent 21%,transparent 73%,#0f2927bb);
+    padding:max(var(--edge),env(safe-area-inset-top)) var(--edge)
+      max(var(--edge),env(safe-area-inset-bottom)) max(var(--edge),env(safe-area-inset-left))
+}
+.scope-instrument header,.scope-head,.scope-slips,.scope-row,.scope-objectives{
+    display:flex;align-items:center;gap:12px
+}
+.scope-instrument header,.scope-head{justify-content:space-between}
+.scope-instrument header>div,.scope-head>div{display:flex;flex-direction:column;gap:3px}
+.scope-instrument header>div{text-shadow:0 2px 9px #000b}
+.scope-instrument h2,.scope-head strong{
+    font:500 clamp(22px,3.1vmin,36px)/1.25 var(--serif);letter-spacing:.11em
+}
+.scope-work small,.scope-keys,.scope-caption{font-size:13px;letter-spacing:.08em;color:#d6d7c8}
+.scope-instrument small{color:#fffbe9}
+.scope-instrument header button,.scope-slips,.scope-head button{
+    background:#122b27e8;box-shadow:0 4px 18px #071e1a39;
+    border:1px solid #f4e2c341;border-radius:40px
+}
+.scope-instrument header button{padding:0 17px;gap:6px}
+.scope-stage,.scope-lens{cursor:grab;touch-action:none}
+.scope-stage:active,.scope-lens:active{cursor:grabbing}
+.scope-slips{gap:4px;padding:5px;place-self:center}
+.scope-slips button{padding:0 18px;white-space:nowrap}
+.scope-slips span{
+    width:35px;height:23px;display:inline-grid;place-content:center;box-shadow:inset 0 0 0 1px #1a20183d;
+    border-radius:2px;transform:rotate(-4deg)
+}
+.scope-paper{font:700 12px/1 var(--serif);background:#efe7d2;color:#1d2b28}
+.scope-cloth{
+    background:repeating-linear-gradient(80deg,#16627263 0 1px,transparent 1px 4px),
+        conic-gradient(#287081 25%,#d6aa6b 0 50%,#287081 0 75%,#d6aa6b 0) center/7px 7px
+}
+.scope-slips button[aria-pressed=true],.scope-objectives button[aria-pressed=true]{
+    background:var(--paper);color:#183f37
+}
+.scope-panel{
+    min-height:0;position:relative;isolation:isolate;overflow:hidden;
+    display:grid;grid-template-rows:auto minmax(0,1fr) auto auto auto;justify-items:center;
+    gap:clamp(9px,1.9vh,24px);border-left:1px solid #f4ebc835;
+    padding:max(var(--edge),env(safe-area-inset-top)) max(var(--edge),env(safe-area-inset-right))
+        max(var(--edge),env(safe-area-inset-bottom)) var(--edge)
+}
+.scope-panel>*:not(.scope-fit){position:relative;z-index:1}
+.scope-head{width:min(100%,640px)}
+.scope-head strong{letter-spacing:.054em;font-variant-numeric:tabular-nums}
+.scope-head button{color:var(--paper);background:#f2e7cc0a}
+.scope-fit{min-height:0;min-width:0;position:relative;width:95%;display:grid;place-items:center}
+.scope-lens{
+    position:absolute;inset:0;margin:auto;border-radius:50%;overflow:hidden;
+    box-shadow:inset 0 0 0 3px #091313,0 0 0 3px #091313,0 0 0 4px #91836b,0 0 0 7px #0b1c1a,0 0 0 8px #f7edc933,
+        0 0 0 180vmax var(--well)
+}
+.scope-caption{color:#e5d3b6;letter-spacing:.035em;text-align:center;min-height:1.4em}
+.scope-controls{display:grid;width:min(100%,490px);gap:9px}
+.scope-row>span,.scope-row>label{letter-spacing:.12em;flex:none}
+.scope-row>button{background:#ffffff0d;border:1px solid #e6dcbb41}
+.scope-row button[data-scope=reset]{font-size:14px;padding:0 17px}
+.scope-objectives{flex:1;gap:3px;border-radius:40px;padding:3px;background:#040e0d66}
+.scope-objectives button{flex:1;line-height:1;min-height:calc(var(--control) - 2px);gap:7px;font-variant-numeric:tabular-nums}
+.scope-objectives button:before{content:"";width:5px;height:18px;display:block;border-radius:2px;background:var(--stripe)}
+.scope-wheel button{font-size:22px}
+.scope-wheel input{
+    min-width:0;width:0;flex:1;height:var(--control);margin:0;cursor:ew-resize;accent-color:#eaca96;touch-action:none;
+    background:transparent
+}
+.scope-keys{color:#a5bcb4;font-size:12px;letter-spacing:.05em;text-align:center}
+@media(hover:hover){
+    .scope-work button:hover:not([aria-pressed=true]){background:#41635a}
+}
+@media(max-width:970px){
+    .scope-work{--edge:14px;--control:41px;font-size:14px}
+    .scope-row{gap:8px}
+    .scope-slips button{padding:0 12px}
+    .scope-objectives button{gap:5px}
+}
+@media(max-aspect-ratio:1/1){
+    .scope-work{grid-template-columns:1fr;grid-template-rows:minmax(0,32%) minmax(0,1fr);--edge:15px}
+    .scope-instrument{grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto minmax(0,1fr);gap:4px;
+        padding: max(10px,env(safe-area-inset-top)) var(--edge) 6px;
+        background:linear-gradient(#091b1b96,transparent 42%,#14292530)}
+    .scope-instrument header{grid-column:1/-1}
+    .scope-stage{width:100%;height:100%}
+    .scope-slips{flex-direction:column;align-items:stretch;border-radius:24px}
+    .scope-slips button{padding:0 11px;justify-content:flex-start}
+    .scope-instrument h2{font-size:21px}
+    .scope-instrument header small{display:none}
+    .scope-instrument button{min-height:39px}
+    .scope-panel{padding-top:13px;gap:11px;border-left:0;border-top:1px solid #ffebc433}
+    .scope-head{width:min(100%,490px)}
+    .scope-head>div{gap:0}
+    .scope-head strong{font-size:21px}
+    .scope-head small,.scope-keys,.scope-caption{font-size:12px}
+    .scope-controls{gap:5px}
+    .scope-fit{width:96%}
+    .scope-keys{display:none}
+}
+@media(max-height:600px) and (min-aspect-ratio:1/1){
+    .scope-work{--edge:10px;--control:36px;font-size:13px;grid-template-columns:45% minmax(0,1fr)}
+    .scope-instrument h2,.scope-head strong{font-size:19px}
+    .scope-instrument small,.scope-keys{display:none}
+    .scope-caption,.scope-head small{font-size:11px}
+    .scope-slips{gap:2px;padding:3px}
+    .scope-slips button{padding:0 10px}
+    .scope-panel{gap:8px}
+    .scope-controls{gap:1px}
+    .scope-head>div{flex-direction:row;align-items:center;gap:12px}
+    .scope-head button{min-height:32px;min-width:32px}
+    .scope-objectives button{min-width:32px}
+    .scope-row button[data-scope=reset]{padding:0 10px;font-size:13px}
+}
+@media(max-width:365px){
+    .scope-work{--edge:10px;--control:38px;font-size:13px}
+    .scope-row button[data-scope=reset]{padding:0 10px}
+    .scope-objectives button{min-width:31px}
+    .scope-slips span{width:28px}
+    .scope-instrument button{min-height:36px}
+}

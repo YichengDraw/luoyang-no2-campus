@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#142f2b">
+<title>洛阳二高 · 校园漫游</title>
+<style>/*THEME*/</style>
+</head>
+<body class="pending">
+<svg aria-hidden="true" width="0" height="0" style="position:absolute">
+  <symbol id="ic-crest" viewBox="0 0 44 44"><g stroke-width="1.6"><path d="M3 35h38M3 28h38M3 20h38M8 35V17m5 18V17m18 18V17m5 18V17M3 16h38M18 31v4m8-4v4M17 24h10M12 12a11 11 0 0 1 20 0"/></g></symbol>
+  <symbol id="ic-arrow" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></symbol>
+  <symbol id="ic-map" viewBox="0 0 24 24"><path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2ZM9 3v16m6-14v16"/></symbol>
+  <symbol id="ic-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  <symbol id="ic-volume" viewBox="0 0 24 24"><path d="m3 9 4-.01 5-4v14l-5-4H3zM15 9a4 4 0 0 1 0 6m3-9a8 8 0 0 1 0 12"/></symbol>
+  <symbol id="ic-mute" viewBox="0 0 24 24"><path d="m3 9 4-.01 5-4v14l-5-4H3zM16 9l6 6m0-6-6 6"/></symbol>
+  <symbol id="ic-settings" viewBox="0 0 24 24"><path d="M3 5h3m5 0h10M3 12h10m5 0h3M3 19h5m5 0h8"/><circle cx="8.5" cy="5" r="2.2"/><circle cx="15.5" cy="12" r="2.2"/><circle cx="10.5" cy="19" r="2.2"/></symbol>
+  <symbol id="ic-camera" viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="4"/></symbol>
+  <symbol id="ic-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="ic-sun" viewBox="0 0 24 24"><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.3 1.3m11.4 11.4L19 19M5 19l1.3-1.3M19 5l-1.3 1.3"/><circle cx="12" cy="12" r="4.5"/></symbol>
+  <symbol id="ic-gold" viewBox="0 0 24 24"><path d="M2 16h20M5 20h14M12 3v3m-9 2 2 2m16-2-2 2M7 16a5 5 0 0 1 10 0"/></symbol>
+  <symbol id="ic-blue" viewBox="0 0 24 24"><path d="M14 3a9 9 0 1 0 7 11 8 8 0 0 1-7-11ZM19 4v5m-2.5-2.5h5"/></symbol>
+  <symbol id="ic-rain" viewBox="0 0 24 24"><path d="M5 14c-5 0-4-8 1-8 2-6 11-4 11 2 6-1 7 6 2 6H5ZM8 17l-1 3m6-3-1 4m6-4-1 3"/></symbol>
+  <symbol id="ic-plane" viewBox="0 0 24 24"><path d="m3 10 18-7-7 18-3-8-8-3Zm8 3L21 3"/></symbol>
+  <symbol id="ic-shoe" viewBox="0 0 24 24"><path d="M6 4h6l1 8 6 3q3 0 3 5H4c-2-2 1-10 2-16ZM4 17h16M5 10h8"/></symbol>
+  <symbol id="ic-full" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+  <symbol id="ic-more" viewBox="0 0 24 24"><path d="m6 10 6 6 6-6"/></symbol>
+  <symbol id="ic-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.3 9a2.76 2.76 0 1 1 4.1 2.4C12 12.1 12 12.6 12 14m0 2.7v.3"/></symbol>
+  <symbol id="ic-compass" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z"/><path d="m16 8-2.6 5.4L8 16l2.6-5.4Z"/></symbol>
+  <symbol id="ic-tour" viewBox="0 0 24 24"><path d="M5 4v16l15-8z"/></symbol>
+  <symbol id="ic-done" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+  <symbol id="ic-up" viewBox="0 0 24 24"><path d="M12 20V4m-6 6 6-6 6 6"/></symbol>
+</svg>
+<main id="world">
+  <canvas id="view" tabindex="0" aria-label="三维校园，W A S D 行走，拖动转向，E 互动，M 地图"></canvas>
+  <section id="hud" class="layer" hidden>
+    <div class="shade"></div>
+    <header class="toolbar">
+      <button id="areaLabel" data-click="map" title="打开校园地图 · M"><svg class="crest"><use href="#ic-crest"/></svg><span><small>洛阳二高</small><strong id="area">丰北路 · 北门</strong></span></button>
+      <nav class="controlbar">
+        <button class="with-label" data-click="map" aria-label="校园地图" title="地点与地图 · M"><svg><use href="#ic-map"/></svg><span>地图</span></button>
+        <button class="with-label" id="periodBtn" data-click="weather" title="切换天色 · V"><svg><use href="#ic-sun"/></svg><span>晴昼</span></button>
+        <button class="with-label" data-click="climate" id="climateButton" aria-label="天气与风" aria-controls="climatePanel" aria-expanded="false" title="天气与风 · Y"><svg viewBox="0 0 24 24"><path d="M2 8h10a3 3 0 1 0-3-3M2 12h17a3 3 0 1 0-3-3M5 16h9a3 3 0 1 1-3 3"/></svg><span>天气</span></button>
+        <button data-click="sound" class="sound" aria-label="环境音" title="环境音"><svg><use href="#ic-mute"/></svg></button>
+        <button data-click="shot" aria-label="拍照" class="noSmall" title="保存当前画面 · K"><svg><use href="#ic-camera"/></svg></button>
+        <button data-click="settings" title="设置与操作 · H" aria-label="设置与操作"><svg><use href="#ic-settings"/></svg></button>
+      </nav>
+    </header>
+    <div id="directions" hidden>
+      <div class="compass"><svg id="heading" viewBox="0 0 26 26"><path d="m13 2 10 21-10-4.5L3 23z" fill="currentColor"/></svg></div>
+      <div><strong id="dest"></strong><small id="toTurn"></small></div>
+      <button id="endRoute" aria-label="结束引路" title="结束引路 · N"><svg><use href="#ic-close"/></svg></button>
+    </div>
+    <div id="reticle"></div><button id="interact" data-click="use" hidden><kbd>E</kbd><span>互动</span></button>
+    <button id="sport" data-click="sport" hidden><kbd>J</kbd><span>射门</span></button>
+    <div id="power" hidden><span></span></div><div id="bend" hidden></div>
+    <div id="narrate"><div id="stamp">01</div><div><small id="chapter"></small><h2 id="landmark"></h2><p id="description"></p><div id="touchHint" hidden>推摇杆移动 · 滑动画面转向 · 点提示互动</div></div></div>
+    <button id="minimap" title="校园平面 · M" data-click="map"><div><img alt="" id="minimapImg"><svg id="miniRoute" class="trail" viewBox="0 0 360 428" hidden><path/><path/><circle r="4.2"/></svg><span id="me"></span></div></button>
+    <div id="movement"><button id="travel" data-click="fly" title="切换步行与飞行 · F"><svg><use href="#ic-shoe"/></svg><span>步行</span></button><small id="speed"></small></div>
+    <div id="notice" role="status"></div>
+    <div id="quick"><span>拖动转向</span><span><kbd>W A S D</kbd> 移动</span><span><kbd>E</kbd> 互动</span><span><kbd>F</kbd> 飞行</span><span><kbd>H</kbd> 帮助</span></div>
+    <div id="tennis" hidden></div>
+    <div id="route" hidden><small id="routeN"></small><strong id="routeName"></strong><button data-click="next" title="下一站"><svg><use href="#ic-arrow"/></svg></button><button data-click="tour" title="退出导览"><svg><use href="#ic-close"/></svg></button></div>
+    <section id="mobile">
+      <div id="stick"><span></span></div>
+      <button id="mobUp" aria-label="跳跃"><svg><use href="#ic-up"/></svg><span>刹车</span></button>
+      <button id="mobDown" aria-label="下降"><svg><use href="#ic-more"/></svg></button>
+      <button id="mobThrow" aria-label="按住蓄力，松开投出">投</button>
+      <button id="mobBell" data-click="bell">车铃</button>
+    </section>
+  </section>
+</main>
+<section class="cover layer" id="cover">
+  <div class="wallpaper"><img src="data:image/webp;base64,<!--COVER-->" alt="正门、两侧校舍和三组双层连桥的三维复原图"></div>
+  <div class="coverTop"><div class="logo"><svg class="crest"><use href="#ic-crest"/></svg><span>丰李校区</span><i></i><span>三维漫游</span></div>
+     <button class="sound iconbutton" data-click="sound" aria-label="环境音"><svg><use href="#ic-mute"/></svg></button></div>
+  <div class="entry">
+     <div class="eyebrow">LUOYANG <span></span> NO. 2 HIGH SCHOOL</div>
+     <h1>洛阳二高</h1>
+     <p>洛阳市第二高级中学<span> · </span>新校区</p>
+     <div class="begin">
+       <button class="primary" data-click="start">从北门出发 <svg><use href="#ic-arrow"/></svg></button>
+       <button class="seeMap" data-click="map"><svg><use href="#ic-map"/></svg>选择地点</button>
+       <button class="seeMap" data-click="tour"><svg><use href="#ic-tour"/></svg>自动导览</button>
+     </div>
+     <div id="progress" hidden><div><span></span></div><p><span>准备场景</span><small>0%</small></p></div>
+     <div id="failure" role="alert" hidden></div>
+  </div>
+  <footer><div>据公开影像与校园图重建<span class="dot">·</span>尺寸与部分陈设为估计</div><button data-click="settings"><svg><use href="#ic-settings"/></svg><span id="qualityTag">画质</span>　操作说明</button></footer>
+</section>
+<div id="veil"></div>
+<section id="popup" class="layer" hidden>
+  <div class="dimmer" data-click="close"></div>
+  <section class="paper" id="atlas" hidden aria-label="选择地点">
+    <div class="mapcol">
+      <div class="mapSquare" id="master">
+        <img id="atlasImg" src="data:image/svg+xml;base64,<!--MAPSVG-->" alt="校园平面示意图">
+        <svg id="routeLine" class="trail" viewBox="0 0 360 428" hidden><path/><path/><circle r="4.2"/></svg>
+        <div id="markers"></div>
+        <div id="mapMe" hidden></div>
+      </div>
+      <p>示意图按入校方向摆放。外部道路及轮廓据 © OpenStreetMap 贡献者，ODbL。</p>
+    </div>
+    <div class="indexcol">
+      <div class="row"><div class="subtle" id="count">校园导览</div><button data-click="close" class="iconbutton" aria-label="关闭"><svg><use href="#ic-close"/></svg></button></div>
+      <div class="row"><h2>选择地点</h2><button class="ghost" data-click="tour"><svg><use href="#ic-tour"/></svg>自动导览</button></div>
+      <div id="categories"></div>
+      <div id="mapTip">点地名直接前往，点「步行」沿路引导</div>
+      <div id="directory"></div>
+    </div>
+  </section>
+  <section id="settings" class="paper small" hidden>
+    <div class="row"><h2>漫游设置</h2><button class="iconbutton" data-click="close" aria-label="关闭"><svg><use href="#ic-close"/></svg></button></div>
+    <div class="field"><span>画质</span><div id="qualities"></div></div>
+    <div class="field"><span>天色</span><div id="periods"></div></div>
+    <div class="field"><span>显示</span><div id="options"><button data-click="climate" id="wxOpen">天气与风</button><button data-click="sound" class="sound"><svg><use href="#ic-mute"/></svg><span>声音关</span></button><button data-click="fullscreen"><svg><use href="#ic-full"/></svg>全屏</button><button id="miniToggle" data-click="mini">小地图开</button><button data-click="shot" id="shotButton">快照</button><button data-click="camera" id="cameraButton" title="摄影模式 · I">摄影</button></div></div>
+    <div class="guide">
+      <h3>操作</h3>
+      <p class="desktop">拖动转向，滚轮缩放，按住右键临时放大。双击画面或按 L 锁定鼠标，Esc 释放。按住 Shift 快跑。</p>
+      <p class="touch">推左下摇杆移动，推到边缘快跑。滑动画面转向，双指缩放。点动作提示互动，点右下的 ↑ 跳跃。点「步行」起飞，用上下按钮升降，点「飞行」落地。</p>
+      <div class="keygrid desktop">
+         <div><kbd>W A S D</kbd> 行走</div><div><kbd>空格</kbd> 跳跃</div><div><kbd>E</kbd> 互动或放下</div><div><kbd>F</kbd> 飞行或降落</div>
+         <div><kbd>空格 / C</kbd> 升降</div><div><kbd>M</kbd> 校园地图</div><div><kbd>V</kbd> 天色</div><div><kbd>Y</kbd> 天气与风</div><div><kbd>K</kbd> 保存画面</div>
+         <div><kbd>R</kbd> 物件归位</div><div><kbd>H</kbd> 操作说明</div><div><kbd>P</kbd> 隐藏界面</div><div><kbd>J</kbd> 射门或辅助投篮</div>
+         <div><kbd>G</kbd> 自动导览</div><div><kbd>→ / 回车</kbd> 下一站</div><div><kbd>N</kbd> 结束引路</div><div><kbd>U</kbd> 洛阳日照</div><div><kbd>I</kbd> 摄影与对焦</div>
+      </div>
+      <h3>值得试试</h3>
+      <p>地图上点地名直接前往，点「步行」跟着箭头走。<span class="desktop">对准门、座椅、开关或大屏按 E。拿起书本和三彩后按 J 近看，拖动旋转。按住左键或 T 蓄力，松开抛投。持球蓄力时按住 Z 或 X 可加左右侧旋。拿起篮球后面向篮筐，按 J 可辅助投篮。骑车时空格刹车，B 响铃。</span><span class="touch">拿起书本或三彩，点「近看」后拖动旋转。长按「投」蓄力，松手抛出。持球时从「投」左右滑动可加侧旋。拿起篮球后点「辅助投篮」，靠近足球点「射门」。骑车时推摇杆转向，按住「刹车」减速，点「车铃」响铃。</span>到体育馆二层可以打乒乓球，科技馆里可以转动地球仪、拉起牛顿摆。</p>
+      <p>走到教室黑板前，对准左板或右板写字。在蓝跑道上预备，跑过起点白线开始计时。两处都能用 E 或屏幕动作键开始。</p>
+      <p>地图里选「显微观察」可以调焦、换物镜、推玻片。选「观摩室」对准小屏切换教学镜头。选「串联电路」，合闸后看表针变化。选「双台盆盥洗区」，两个水龙头可以分开操作。拿起教室里蓝色的物理书，<span class="desktop">按 J 近看，再按 B 翻开，左右箭头换页。</span><span class="touch">点「近看」再翻开，滑动书页或点箭头换页。</span></p>
+      <p>到「卫星课堂」拿起手电，照着太阳能电池板让叶片转动。到「内摆线齿轮」转动摇柄画出曲线，旁边的磁盘可以带动钢球。选「电子班牌」翻看本周示例课表。</p>
+      <p>选「天气与风」调风级、来风方向和降水。到喷泉池畔观察水花，在教室窗边看雨滴。日照时间可以另调。</p>
+      <p>选「琴台」对准琴键就能进入演奏模式。点按或滑过琴键，可以同时按下多个音。屏幕上的声音按钮可以开关琴声。</p>
+      <p>找球时，回球场点「物件归位」。手里有物件时只归还这件，附近没有可归位物件时会回到当前起点。卡住时，可打开地图重选地点。</p>
+      <p class="foot">以公开平面图、航拍和校舍照片为依据。场景中的课程、部分房间布局、植被、照明和室内陈设为模拟。按米建模，未做现场测绘。</p>
+    </div>
+    <div class="row bottom"><button class="ghost" id="back" data-click="home">回到封面</button><button class="ghost" id="restoreButton" data-click="restore" hidden>物件归位</button><button class="inkBtn" data-click="close">完成 <svg><use href="#ic-done"/></svg></button></div>
+  </section>
+</section>
+<noscript>请用开启了 JavaScript 和 WebGL 2 的浏览器打开。</noscript>
+<script id="views" type="application/json"><!--VIEWS--></script>
+<!--ASSETS-->
+<!--GAME-->
+</body>
+</html>

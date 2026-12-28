@@ -1,0 +1,15 @@
+# Run from the extracted project root. No absolute machine paths are needed.
+export LY="$PWD"
+export PATH="$LY/node_modules/.bin:$PATH"
+if [[ $(uname -s) == Linux && $(uname -m) == x86_64 && -f "$LY/tools/linux-x64/node" ]]; then
+    if [[ ! -x "$LY/tools/linux-x64/node" ]]; then chmod +x "$LY/tools/linux-x64/node"; fi
+    export PATH="$LY/tools/linux-x64:$PATH"
+fi
+if [[ -x "$LY/.venv/bin/python" ]]; then export PATH="$LY/.venv/bin:$PATH"; fi
+export PROD="${PROD:-dist}"
+export PYTHONNOUSERSITE=1
+export PYTHONUTF8=1
+export PYTHONDONTWRITEBYTECODE=1
+export CUDA_VISIBLE_DEVICES="${CUDA_VISIBLE_DEVICES:-0}"
+export GPU_ID="${GPU_ID:-0}"
+export OPENBLAS_NUM_THREADS="${OPENBLAS_NUM_THREADS:-1}"

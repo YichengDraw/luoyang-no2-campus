@@ -1,0 +1,62 @@
+/* Compact lane guidance and elapsed time, entirely within the existing HUD. */
+.ly-track{
+    --lane:#f7d298;
+    position:absolute;top:max(23px,env(safe-area-inset-top));left:50%;
+    transform:translateX(-50%);width:min(376px,92vw);padding:10px 11px 11px;
+    background:rgba(9,40,38,.94);color:#faf9f1;border:1px solid #ffffff28;
+    border-radius:11px;box-shadow:0 4px 18px #081f1d35;pointer-events:none;
+    font-variant-numeric:tabular-nums;line-height:1.35;
+}
+.ly-track[hidden],.ly-track [hidden],.ly-track:not([data-mode="run"]) .ly-track-progress,
+.ly-track[data-mode="invite"] .ly-track-dial,.ly-track[data-mode="done"] .ly-track-dial,
+.ly-track output:empty{display:none}
+.ly-track-line{display:flex;gap:9px;align-items:center}
+.ly-track-copy{flex:1;min-width:0}
+.ly-track-copy strong,.ly-track-copy small{display:block}
+.ly-track-copy strong{font-size:13px;letter-spacing:.03em}
+.ly-track-copy small{font-size:11px;color:#e1eae2;margin-top:3px}
+.ly-track output{font:600 20px/1.25 ui-monospace,Consolas,monospace;color:var(--lane);white-space:nowrap}
+.ly-track-dial{display:grid;place-items:center;flex:none;width:36px;height:36px;border-radius:50%;background:#e5f1dd21}
+.ly-track-dial svg{width:22px;height:22px;fill:var(--lane);stroke:none;transform-origin:center}
+.ly-track.ly-alert{--lane:#ffb08f}
+.ly-track.ly-alert small{color:var(--lane)}
+.ly-track-close{width:29px;min-height:35px;opacity:.85;flex-shrink:0}
+.ly-track-close svg{width:16px;height:16px}
+.ly-track-close:hover{opacity:1}
+.ly-track-select{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:5px;margin-top:9px}
+.ly-track-select button{padding:6px 1px;border-radius:5px;min-height:31px;font-size:12px;letter-spacing:.025em;background:#fcfff216}
+.ly-track-select .chosen{background:#f8d59f;color:#253e31;font-weight:600}
+.ly-track-select button:hover{background:#fcfff22b}
+.ly-track-select .chosen:hover{background:#ffe4bc}
+.ly-track-progress{margin:9px 3px 0;height:3px;border-radius:3px;overflow:hidden;background:#ffffff30}
+.ly-track-progress span{display:block;width:100%;height:100%;background:var(--lane);transform-origin:left}
+@media(max-width:1020px){.ly-track{top:77px}}
+@media(max-width:720px),(max-height:525px){
+    .ly-track{top:70px;padding:8px 9px;width:min(345px,94vw)}
+    .ly-track-line{gap:6px}
+    .ly-track-copy strong{font-size:12px;letter-spacing:0}
+    .ly-track-copy small{font-size:10.5px}
+    .ly-track output{font-size:17px}
+    .ly-track-dial{width:30px;height:30px}
+    .ly-track-close{width:25px}
+    #hud.ly-track-live #narrate{opacity:0}
+}
+@media(pointer:coarse){
+    .ly-track-select button{min-height:37px}
+    .ly-track-close{width:32px;min-height:38px}
+    #hud.ly-track-live #narrate{opacity:0}
+}
+@media(max-height:525px){.ly-track{top:59px}}
+/* Keep all three starts selectable even during the initial location caption. */
+@media(max-width:720px),(max-height:525px),(pointer:coarse){
+    #narrate.in~.ly-track-choices .ly-track-line{display:none}
+    #narrate.in~.ly-track-choices .ly-track-select{margin-top:0}
+}
+@media(max-width:720px) and (orientation:portrait),(pointer:coarse) and (orientation:portrait){
+    #hud.ly-track-offer #narrate{top:132px}
+    #narrate.in~.ly-track[data-mode="invite"]{top:64px}
+}
+@media(max-height:635px) and (orientation:portrait){#hud.ly-track-offer #narrate p{display:none}}
+@media(max-height:525px) and (orientation:landscape),(pointer:coarse) and (orientation:landscape){
+    #narrate.in~.ly-track[data-mode="invite"]{top:auto;bottom:24px;width:min(342px,calc(100vw - 284px))}
+}

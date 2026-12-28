@@ -1,0 +1,43 @@
+ <section class="noteSection" id="water">
+  <h2>水幕落回池面的一瞬</h2>
+  <p class="noteText">两个镜头拍下同一段喷泉模拟。拖动进度条，跟着特写镜头从水柱顶端落到喷口。每前进一步，水流经过约 10.4 毫秒。点画面可看原图。</p>
+  <div class="jetPair">
+   <a id="wideRaw" target="_blank" rel="noopener" aria-label="看池畔原图"><span>池畔全景 ↗</span><div id="wideView"></div></a>
+   <a id="macroRaw" target="_blank" rel="noopener" aria-label="看喷口原图"><span>水幕特写 ↗</span><div id="macroView"></div></a>
+  </div>
+  <div class="flowBar">
+   <div class="jetButtons">
+    <button id="jetPlay" aria-pressed="false">慢放</button>
+    <button id="jetBack" aria-label="上一帧" title="上一帧">‹</button>
+    <button id="jetStep" aria-label="下一帧" title="下一帧">›</button>
+    <select id="jetRate" aria-label="慢放速度"><option value="24">慢放 4 倍</option><option value="12" selected>慢放 8 倍</option><option value="6">慢放 16 倍</option></select>
+   </div>
+   <input id="jetRange" type="range" min="0" max="71" value="0" step="1" aria-label="喷泉模拟时间">
+   <output id="jetTime">01 / 72　0.0 ms</output>
+  </div>
+  <div class="jetMenu">
+    <button id="waterPanel" aria-controls="pondView" aria-expanded="false">＋ 测一测池面起伏</button>
+    <a href="自由漫游.html?go=spring&amp;mode=day&amp;q=2">到池畔调风向 ↗</a>
+    <a href="工程/喷泉慢镜.zip" download>下载三维慢镜 ↓</a>
+  </div>
+  <div id="pondView" hidden>
+   <div id="waterMap">
+    <canvas id="waterLevel" width="360" height="263" tabindex="0" role="application" aria-label="池面俯视图，点选或用方向键移动测量点"></canvas>
+    <div id="jetPin"></div>
+   </div>
+   <div class="pondText">
+    <h3>看一处水位怎么变</h3>
+    <p class="noteText">点选俯视图里的位置。蓝色表示低于静水面，橙色表示高于静水面。曲线记录选中位置在这段慢镜里的水位变化。</p>
+    <div class="waveMeasure"><span id="jetDepth">—</span><span id="jetTick"></span></div>
+    <svg id="waveChart" viewBox="0 0 530 141" role="img" aria-label="所选位置的模拟水位随时间变化">
+      <path d="M15 70H515" stroke="#b8c1b8" stroke-dasharray="4 4" />
+      <path id="waveTrace" fill="none" stroke="#236977" stroke-width="2.5" stroke-linejoin="round"/>
+      <path id="waveSeek" stroke="#9d3e2e" stroke-width="1.4"/>
+      <circle id="waveNow" r="5" fill="#9d3e2e" stroke="#fff" stroke-width="1.5"/>
+    </svg>
+    <div class="jetScale"><span>0 ms</span><span id="waveBounds">静水面为零</span><span>739.6 ms</span></div>
+    <p class="flowFine">池面约 6.07 米 × 4.43 米。数据取自三维水面的高度网格，每隔约 1.7 厘米取一点。读数随模拟变化，现场池深和流量尚待实测。</p>
+   </div>
+  </div>
+  <div id="jetIssue" role="status"></div>
+ </section>

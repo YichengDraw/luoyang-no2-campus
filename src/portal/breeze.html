@@ -1,0 +1,25 @@
+<section id="winds" hidden aria-label="校园风向地图">
+ <div class="airSheet">
+  <div id="airPlan">
+   <img id="airBack" alt="校园平面，北门在下方" loading="lazy">
+   <canvas id="airTrace" width="1080" height="1284" tabindex="0" aria-label="点选图上位置或按方向键查看局部水平风速"></canvas>
+   <span id="airPin" hidden></span>
+  </div>
+ </div>
+ <div class="airGuide">
+  <div class="airTitle"><strong>风从哪里来</strong><button id="airMotion" aria-pressed="true">暂停流线</button></div>
+  <div id="airTools">
+   <label for="airGrade">风力</label><input id="airGrade" type="range" min="0" max="17" step="1" value="3"><output id="airGradeMark">3 级</output>
+   <label for="airFrom">来风</label><input id="airFrom" type="range" min="0" max="359" step="1" value="45"><output id="airFromMark">东北风</output>
+   <label for="airFloor">高度</label><select id="airFloor"><option value="0.6">0.6 米 · 水面上方</option><option value="1.6" selected>1.6 米 · 行人视高</option><option value="3.6">3.6 米</option><option value="6">6 米</option><option value="9.6">9.6 米</option><option value="14.4">14.4 米</option><option value="20.4">20.4 米</option><option value="28.8">28.8 米</option><option value="45.6">45.6 米 · 高空</option></select>
+  </div>
+  <div id="windReadout">
+   <div><div id="airStation">喷泉池畔</div><output id="airLocal">读取风场…</output></div>
+   <div><div>开阔地 10 米参考风速</div><output id="airReference">—</output></div>
+  </div>
+  <div id="airSpots" aria-label="风速对照地点"></div>
+  <p id="airHow">点击地图比较楼间和操场的风。短线沿气流方向移动，越快的区域颜色越暖。线条长度为便于观察做了缩放。数字表示该高度的平均水平风速，漫游中还会遇到阵风。</p>
+  <div class="wxGo"><span id="airWeather"></span><a id="airVisit" class="pill light">去池畔</a></div>
+  <div class="mapCredit">底图依据 © OpenStreetMap 贡献者，ODbL 1.0。方位和建筑尺寸有估算。</div>
+ </div>
+</section>

@@ -1,0 +1,79 @@
+[
+  {
+    "key": 11,
+    "slot": 19,
+    "name": "bridge",
+    "start": 2052,
+    "end": 2160,
+    "frames": 108,
+    "subframes": 29,
+    "shutter": 0.272,
+    "focus": "calibrated"
+  },
+  {
+    "key": 207,
+    "slot": 21,
+    "name": "tea",
+    "start": 2244,
+    "end": 2304,
+    "frames": 60,
+    "subframes": 29,
+    "shutter": 0.272,
+    "focus": "calibrated"
+  },
+  {
+    "key": 15,
+    "slot": 24,
+    "name": "cradle",
+    "start": 2520,
+    "end": 2604,
+    "frames": 84,
+    "subframes": 41,
+    "shutter": 0.205,
+    "focus": "calibrated"
+  },
+  {
+    "key": 101,
+    "slot": 28,
+    "name": "biology",
+    "start": 2868,
+    "end": 2940,
+    "frames": 72,
+    "subframes": 29,
+    "shutter": 0.272,
+    "focus": "calibrated"
+  },
+  {
+    "key": 209,
+    "slot": 31,
+    "name": "piano",
+    "start": 3120,
+    "end": 3204,
+    "frames": 84,
+    "subframes": 29,
+    "shutter": 0.272,
+    "focus": "keyboard"
+  },
+  {
+    "key": 210,
+    "slot": 35,
+    "name": "growth",
+    "start": 3492,
+    "end": 3576,
+    "frames": 84,
+    "subframes": 29,
+    "shutter": 0.272,
+    "focus": "calibrated"
+  },
+  {
+    "key": 28,
+    "slot": 51,
+    "name": "track",
+    "start": 4908,
+    "end": 5016,
+    "frames": 108,
+    "subframes": 41,
+    "shutter": 0.205,
+    "focus": "calibrated"
+  }
+]

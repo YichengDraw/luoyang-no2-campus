@@ -1,0 +1,52 @@
+#weatherDesk{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(366px,1fr);margin:0 0 clamp(25px,3vw,53px);background:#112e29;color:#f7f4e7;isolation:isolate;border:1px solid #fff2}
+#weatherLens{position:relative;min-height:294px;overflow:hidden;background:linear-gradient(158deg,#627664,#112321)}
+#weatherLens img,#weatherLens:after{display:block;position:absolute;inset:0;height:100%;width:100%;object-fit:cover;transition:opacity .24s ease}
+#weatherLens:after{content:'';pointer-events:none;background:linear-gradient(0deg,#041b18de 0%,#041b1875 26%,transparent 62%)}
+#wxRead{position:absolute;z-index:1;left:clamp(20px,2.8vw,44px);bottom:clamp(20px,2.3vw,36px);right:18px;display:grid;gap:8px}
+#wxRead b{font:500 clamp(24px,2.2vw,34px)/1.3 'Songti SC','Noto Serif CJK SC',serif;letter-spacing:.05em}
+#wxRead span{font-size:14px;line-height:1.7}
+.wxPanel{padding:clamp(22px,2.8vw,48px);display:flex;flex-direction:column;justify-content:center;gap:24px;min-width:0}
+.wxTop,.wxGo,.wxWind{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wxTop strong{font:500 clamp(19px,1.7vw,28px)/1.3 'Songti SC','Noto Serif CJK SC',serif;letter-spacing:.04em}
+#restoreWx{font:inherit;font-size:12px;color:#ccd8c7;border-bottom:1px solid #ccd8c780;padding:4px 0}
+.wxScenarios{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+.wxScenarios button{color:#f8f6ee;white-space:nowrap;text-align:center;font:inherit;font-size:14px;line-height:1;padding:13px 0;border:1px solid #e7eddd40;background:transparent;letter-spacing:.06em;transition:background .15s}
+.wxScenarios button:hover{border-color:#e8e4d499}
+.wxScenarios button[aria-pressed="true"]{color:#13332b;background:#ebebdc}
+.wxWind{font-size:14px;white-space:nowrap}
+#wxSpeed{accent-color:#eeecda;flex:1;min-width:38px;width:30%;cursor:pointer}
+#wxReading{font-variant-numeric:tabular-nums;min-width:33px;text-align:right}
+#wxFrom{background:transparent;color:#f3f1de;border:1px solid #ffffff42;font-size:14px;border-radius:0;max-width:90px;padding:7px 4px}
+#wxFrom option{color:#102b22;background:#fff}
+.wxGo{flex-wrap:wrap;border-top:1px solid #fff2;padding-top:18px}
+.wxGo>span{font-size:12px;line-height:1.7;color:#cfdbce;flex:1;min-width:108px}
+#wxEnter{font-size:14px;white-space:nowrap;padding:12px 17px}
+@media(max-width:830px){#weatherDesk{grid-template-columns:minmax(0,1fr)}#weatherLens{width:100%;min-width:0;aspect-ratio:16/9;min-height:215px}.wxPanel{gap:17px;padding:22px 19px}}
+@media(max-width:405px){.wxPanel{padding:17px 13px}.wxWind{gap:7px}.wxScenarios button{font-size:13px;padding:10px 0}.wxGo{gap:8px}#wxEnter{font-size:13px;padding:10px 12px}.wxGo>span{font-size:11px}#wxRead span{font-size:12px}}
+#natureSwitch[hidden],#daylight[hidden],#weatherDesk[hidden]{display:none!important}
+#natureSwitch{display:flex;gap:30px;align-items:center;border-bottom:1px solid #edf5e336;margin-bottom:18px;scroll-margin-top:23px}
+#natureSwitch button{padding:5px 0 11px;color:#d0dfd7;letter-spacing:.075em;font-size:16px;font-weight:500;border-bottom:2px solid transparent;margin-bottom:-1px}
+#natureSwitch button:hover{color:white}
+#natureSwitch button[aria-pressed=true]{border-color:#ffca87;color:#ffdbac}
+#daylight{background:#102c26;border:1px solid #ffffff26;color:#f6f3e8;margin-bottom:clamp(25px,3vw,53px);padding:clamp(20px,2.25vw,37px);scroll-margin:14px}
+.seasonsTop,.seasonsBar,#sunViews{display:flex;align-items:center}
+.seasonsTop{justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:23px}
+.seasonsTop strong{font:500 clamp(19px,1.7vw,28px)/1.3 'Songti SC','Noto Serif CJK SC',serif;letter-spacing:.06em}
+#sunViews{gap:5px}
+#daylight button{border:1px solid #fafceb4a;font:inherit;color:inherit;font-size:14px;line-height:1.1;padding:10px 20px;text-align:center;white-space:nowrap}
+#daylight button:is(:hover,[aria-pressed=true]){background:#e5e9dd;color:#102c26}
+#seasonsGrid{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+#seasonsGrid a{display:block;position:relative;background:#334842;min-width:0;color:inherit;aspect-ratio:16/9;overflow:hidden}
+#seasonsGrid img{display:block;width:100%;height:100%;object-fit:cover}
+#seasonsGrid a:after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 68%,#081718ce)}
+#seasonsGrid span,#seasonsGrid b{position:absolute;z-index:1;bottom:6%;font-size:clamp(13px,1.1vw,17px);font-weight:500}
+#seasonsGrid span{left:4%;letter-spacing:.04em}
+#seasonsGrid b{right:4%;font-size:13px}
+#seasonsGrid a:hover b{text-decoration:underline}
+.seasonsBar{margin:24px 0 14px;gap:17px}
+.seasonsBar span,#hourMark{font-variant-numeric:tabular-nums}
+.seasonsBar span{font-size:13px;color:#bfd1c6}
+#hourMark{font-size:21px;min-width:66px}
+#civilMinute{accent-color:#f3e6c6;flex:1;width:30%;min-width:44px;cursor:pointer}
+#daylight p{color:#c6d2c8;font-size:14px;line-height:1.7;margin:0}
+@media(max-width:750px){#seasonsGrid{grid-template-columns:1fr}#daylight{padding:17px}#sunViews{width:100%}#sunViews button{flex:1;padding:9px 6px}.seasonsBar{gap:10px;margin:18px 0 11px}.seasonsBar span{display:none}#hourMark{font-size:17px;min-width:auto}.seasonsTop{margin-bottom:17px}#daylight p{font-size:13px}#daylight #sunAnim{padding:9px 12px}}

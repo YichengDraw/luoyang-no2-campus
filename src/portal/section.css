@@ -1,0 +1,17 @@
+#dropGroup{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(300px,1fr);gap:clamp(20px,3vw,54px);align-items:center;margin-top:26px}
+#sectionBox{position:relative;aspect-ratio:1344/784;background:#0b2530;overflow:hidden}
+#sectionLabels{pointer-events:none;position:absolute;inset:0;display:flex;align-items:flex-start;justify-content:space-between;gap:15px;padding:clamp(12px,1.6vw,29px);font-weight:500;font-variant-numeric:tabular-nums;font-size:clamp(12px,1vw,17px);color:#e5f4ef;text-shadow:0 0 8px #152d30cc}
+#dropGlass{display:block;width:100%;height:auto;cursor:pointer}
+#dropControls{display:flex;flex-direction:column;align-items:stretch;gap:12px;min-width:0}
+#dropControls label{font-size:15px;font-weight:500}
+#dropControls select{min-width:0;font-size:16px;color:var(--ink);padding:10px 11px;border-radius:6px;border:1px solid #c1c7be;background:transparent}
+.dropMeasure{display:flex;align-items:center;justify-content:space-between;margin-top:9px;font-size:14px}
+#dropClock{font:20px var(--mono);letter-spacing:-.04em;color:var(--rust)}
+#dropSeek{width:100%;accent-color:var(--rust);height:24px;cursor:ew-resize}
+#dropControls p{font-size:14px;line-height:1.9;color:var(--soft);margin:4px 0 0}
+#dropControls p+p{margin:0}
+#dropPlay,#dropHead{font-size:14px;width:78px}
+#dropPlay{background:var(--ink);color:var(--paper);border:0}#dropPlay[aria-pressed=true]{background:var(--rust)}
+#dropHead{width:91px}
+@media(max-width:900px){#dropGroup{grid-template-columns:1fr}.dropMeasure{margin-top:2px}#dropControls .jetButtons{flex-basis:auto}}
+@media(max-width:380px){#dropControls .jetButtons{gap:5px}#dropHead{font-size:13px;width:82px}#dropPlay{width:62px}}

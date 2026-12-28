@@ -1,0 +1,45 @@
+/* Only the three blue physics books expose the reader in close-up. */
+#hud.book-ready { --reader-shift:min(120px,30vw); }
+#hud.book-ready.inspecting #interact.paired { left:calc(50% - var(--reader-shift)); }
+#hud.book-ready.inspecting #sport { left:50%; }
+#bookTab,#bookBar { position:absolute; z-index:2; }
+#bookTab {
+  top:86%; left:calc(50% + var(--reader-shift)); transform:translate(-50%,-50%);
+  white-space:nowrap; padding:7px 15px 7px 8px; font-size:13px; border-radius:7px;
+  background:#f7edcd; color:#183e37; letter-spacing:.08em; box-shadow:0 3px 16px #0d151b2b;
+}
+#bookTab kbd { min-width:24px; background:#183e37; color:#fff8e5; font-size:12px; }
+#bookTab:hover { background:#fff9e8; }
+#hud:not(.inspecting) #bookTools,#hud:not(.book-open) #bookBar,
+#hud.book-open :is(#bookTab,#interact,#sport,#notice,#minimap,#travel,#movement,#directions,#quick,#reticle) { display:none; }
+#bookBar {
+  display:flex; align-items:center; gap:3px; bottom:max(2.25vh,env(safe-area-inset-bottom));
+  left:50%; transform:translateX(-50%); padding:4px 6px; border-radius:10px;
+  color:var(--ivory); background:#0c2a28f5; box-shadow:0 4px 18px #101e1b3b;
+  font-size:13px; letter-spacing:.045em; white-space:nowrap;
+}
+#bookBar button { min-width:37px; height:36px; padding:0 11px; gap:7px; border-radius:6px; }
+#bookBar button:is([data-book=prev],[data-book=next]) { padding:0 7px; }
+#bookBar button[data-book=desk] { background:#f7edcd; color:#133c35; }
+#bookBar button[data-book=desk] kbd { border-color:#5e786898; }
+#bookBar button[data-book=figure] { color:#f4d7a6; }
+#bookBar button:disabled { opacity:.28; cursor:default; }
+#bookBar button:not(:disabled):hover { background:#36534c; color:white; }
+#bookCount { min-width:44px; letter-spacing:.1em; text-align:center; font-size:14px; font-variant-numeric:tabular-nums; }
+@media(pointer:coarse), (max-width:620px) {
+  #bookTab kbd,#bookBar kbd { display:none; }
+  #bookTab { padding:11px 18px; }
+  #bookBar { gap:0; padding:4px; bottom:max(3.5vh,env(safe-area-inset-bottom)); }
+  #bookBar button { padding:0 10px; height:41px; }
+  #bookCount { min-width:37px; }
+}
+@media(max-width:355px) {
+  #bookBar button { min-width:32px; padding:0 6px; }
+  #hud.book-ready.inspecting :is(#sport,#interact) { padding:11px 12px; }
+}
+@media(max-height:530px) {
+  #bookBar { bottom:max(5px,env(safe-area-inset-bottom)); }
+  #bookBar button { height:32px; }
+  #hud.book-ready.inspecting :is(#bookTab,#sport,#interact) { top:91%; }
+}
+

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#132b26">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'@@LOCAL_SCRIPTS@@; style-src 'unsafe-inline'; img-src data: blob:; base-uri 'none'; object-src 'none'">
+  <title>洛阳二高 · 全景校园</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect x='1' y='1' width='38' height='38' rx='3' fill='%23AD432E'/%3E%3Cpath stroke='%23fff4df' stroke-width='2' d='M8 11h24M6 28h28'/%3E%3C/svg%3E">
+  <style>/* CSS */</style>
+</head>
+<body>
+<main id="tour" aria-label="洛阳二高 · 全景校园">
+  <div id="viewport" role="application" tabindex="0" aria-label="360° 三维重建。拖动环视，滚轮缩放，左右方向键切换机位。"></div>
+  <div class="shade decor"></div>
+  <header class="decor">
+    <button class="brand" id="about" type="button" title="关于这份全景导览">
+      <svg class="stamp" viewBox="0 0 40 46" aria-hidden="true">
+        <path d="M2 1 38 2 39 44 2 45Z" fill="#aa402d"/>
+        <path d="M4 3.7H36.3V42H4.3ZM10 9H30M8 15H32M20 18V20M7 20.5H33M12 23H28V27H12ZM8 38V30H32V38H29M15 33H25V37H15Z" fill="none" stroke="#ffeed3" stroke-width="1.75"/>
+      </svg>
+      <span class="identity"><span class="masthead">洛阳二高 <i>·</i> 全景校园</span><span class="subtitle">丰李校区<span></span>360° 三维重建</span></span>
+    </button>
+    <div class="right">
+      <div class="lights glass" role="group" aria-label="切换光线与天气" hidden>
+        <button data-light="day" data-icon="day" aria-label="白昼"><span>白昼</span></button>
+        <button data-light="gold" data-icon="gold" aria-label="夕照"><span>夕照</span></button>
+        <button data-light="blue" data-icon="blue" aria-label="暮蓝"><span>暮蓝</span></button>
+        <button data-light="rain" data-icon="rain" aria-label="雨后" hidden><span>雨后</span></button>
+      </div>
+      <button id="routes" class="glass" data-icon="path" aria-label="漫游路线" title="漫游路线  T"><span>漫游路线</span></button>
+      <button id="map" class="glass" data-icon="map" aria-label="校园地图" title="校园地图  M"><span>校园地图</span></button>
+      <button id="full" class="glass" data-icon="expand" aria-label="全屏查看" title="全屏查看  F"></button>
+    </div>
+  </header>
+  <div class="decor" id="links" aria-label="附近机位"></div>
+  <div class="decor" id="caption">
+    <div class="folio"><span id="index">01</span><em>/</em><span id="count"></span><b></b><span id="trail"></span><span id="area"></span></div>
+    <div class="titleline">
+      <h1 id="title"></h1>
+      <button id="evidence" data-icon="info" aria-label="机位与重建说明" title="机位与重建说明  I"></button>
+    </div>
+    <p id="brief"></p>
+  </div>
+  <button id="compass" class="decor" aria-label="查看机位与朝向" title="查看机位与朝向">
+    <svg viewBox="-40 -40 80 80" fill="none" aria-hidden="true">
+      <circle r="29" stroke="currentColor" stroke-opacity=".62" stroke-width=".8"/>
+      <circle r="26" stroke="currentColor" stroke-opacity=".72" stroke-width="2.5" stroke-dasharray=".65 3.434"/>
+      <path d="M-3 -34L0 -38 3 -34Z" fill="currentColor"/>
+      <g id="needle">
+        <path d="M0 -13L4.2 0H-4.2Z" fill="#ff7654"/>
+        <path d="M0 13L-4.2 0H4.2Z" fill="currentColor"/>
+        <text id="north" x="0" y="-16" fill="currentColor" text-anchor="middle" font-size="10">北</text>
+      </g>
+    </svg>
+  </button>
+  <footer class="decor">
+    <nav id="chapters" aria-label="按区域跳转" hidden></nav>
+    <nav id="progress" aria-label="按顺序跳转机位"></nav>
+    <div class="tools">
+      <button id="list" data-icon="list" title="机位目录  L"><span>机位目录</span></button>
+      <div class="step">
+        <button id="prev" data-icon="prev" aria-label="上一机位" title="上一机位  ←"></button>
+        <button id="next" data-icon="next" aria-label="下一机位" title="下一机位  →"><span id="toNext"></span></button>
+      </div>
+      <div class="pose">
+        <button id="minus" data-icon="minus" aria-label="缩小" title="缩小  −"></button>
+        <button id="plus" data-icon="plus" aria-label="放大" title="放大  +"></button>
+        <span class="sep"></span>
+        <button id="reset" data-icon="reset" aria-label="恢复机位" title="恢复机位  R"></button>
+        <button id="spin" data-icon="spin" aria-pressed="false" aria-label="自动慢转" title="自动慢转  空格"><span>自动慢转</span></button>
+      </div>
+      <div class="extra">
+        <button id="pins" data-icon="pin" aria-pressed="true" aria-label="附近机位" title="附近机位  P"></button>
+        <button id="clean" data-icon="hide" aria-label="隐藏界面" title="隐藏界面  H"></button>
+        <button id="help" data-icon="help" aria-label="操作指南" title="操作指南  ?"></button>
+      </div>
+    </div>
+  </footer>
+  <button id="reveal" class="glass" aria-label="显示界面" title="显示界面  H" data-icon="show"></button>
+  <div id="loading" role="status"><span></span>载入全景</div>
+  <section id="loadProblem" role="alert" hidden>
+    <h2 id="problemTitle">未能载入全景</h2>
+    <p id="problemText"></p>
+    <small id="problemFile"></small>
+    <div>
+      <button id="retry">重新载入</button>
+      <button id="another">机位目录</button>
+      <button id="keep">返回</button>
+    </div>
+  </section>
+  <div id="toast" role="status" hidden></div>
+  <span class="sr" id="status" aria-live="polite"></span>
+</main>
+<dialog id="drawer" aria-label="全景导览">
+  <div class="drawerhead">
+    <nav aria-label="导览栏目">
+      <button id="tab-routes">路线</button>
+      <button id="tab-list">机位目录</button>
+      <button id="tab-map">校园地图</button>
+      <button id="tab-info">说明</button>
+    </nav>
+    <button id="close" aria-label="关闭" data-icon="close" title="关闭  Esc"></button>
+  </div>
+  <section id="journeys" hidden>
+    <p class="routeIntro">选好路线，点击箭头或按左右键依次参观。</p>
+    <div id="routeCards"></div>
+  </section>
+  <section id="catalog">
+    <div id="filters" role="group" aria-label="按区域筛选"></div>
+    <div id="entries"></div>
+  </section>
+  <section id="plan" hidden>
+    <div class="sheet">
+      <div class="mapbox">
+        <img alt="丰李校区示意图，北门在下方" width="360" height="428" src="data:image/svg+xml;base64,@@MAP@@">
+        <svg id="journeyLine" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 428" aria-hidden="true"><polyline/><polyline/><g id="leaders"/></svg>
+        <div id="markers"></div>
+      </div>
+    </div>
+    <div class="legend"><span id="mapHint">点击圆点查看附近机位</span><button id="mapBase" aria-pressed="false" aria-controls="markers journeyLine">看底图</button><span>© OpenStreetMap contributors · ODbL</span></div>
+    <p id="routeMapNote" hidden>虚线连接各站，表示全景切换顺序。点选圆点可查看附近机位。</p>
+    <div id="locations"></div>
+  </section>
+  <section id="info" hidden>
+    <div class="ink">
+      <div class="abouthead"><span id="infoarea"></span><span id="lighting"></span></div>
+      <h2 id="infotitle"></h2>
+      <p id="detail"></p>
+      <div class="bookmarks">
+        <button id="bookmark" data-icon="bookmark" title="复制当前视角的地址  B">复制机位地址</button>
+        <span id="bookmarkResult" role="status">可在本机浏览器收藏当前视角</span>
+      </div>
+      <input id="bookmarkAddress" hidden readonly spellcheck="false" aria-label="当前视角的本机地址">
+      <h3>重建依据</h3>
+      <p>本导览展示洛阳市第二高级中学丰李校区的三维重建。建筑外形、楼间关系和可见陈设参考公开照片与设计资料，局部尺度、遮挡区域和室内布置含推测。</p>
+      <p id="rendering"></p>
+      <h3 id="guide">操作指南</h3>
+      <dl id="shortcuts"></dl>
+      <details>
+        <summary>地图与软件许可</summary>
+        <p>校园示意图采用 OpenStreetMap 道路等地理数据。© OpenStreetMap contributors，开放数据库许可证 ODbL 1.0。许可原文见 www.openstreetmap.org/copyright。</p>
+        <pre id="license" lang="en"></pre>
+      </details>
+    </div>
+  </section>
+</dialog>
+<noscript>请在浏览器中启用 JavaScript 查看离线全景。</noscript>
+<script id="data" type="application/json">@@JSON@@</script>
+<!-- PHOTOS -->
+<script>/* BUNDLE */</script>
+</body>
+</html>

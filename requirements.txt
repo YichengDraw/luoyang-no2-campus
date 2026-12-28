@@ -1,0 +1,8 @@
+# Ubuntu / CPython 3.12. Needed only for remodelling, portals and audio.
+numpy==2.5.5
+scipy==1.18.1
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+mapbox_earcut==2.1.0
+embreex==4.4.0.post1
+pybind11==3.1.0

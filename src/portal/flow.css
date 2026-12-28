@@ -1,0 +1,29 @@
+#water .noteText{margin-bottom:18px}.jetPair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0 18px}
+.jetPair a{background:#243730;position:relative;display:block;aspect-ratio:16/9;overflow:hidden}
+.jetPair span{position:absolute;bottom:14px;left:15px;color:#fff;background:rgba(17,31,30,.67);padding:5px 11px;letter-spacing:.07em;font-size:13px}
+.jetPair img{width:100%;height:100%;display:block}
+.flowBar,.jetButtons,.jetMenu,.waveMeasure,.jetScale{display:flex;align-items:center;font-variant-numeric:tabular-nums}
+.flowBar{gap:23px}#jetRange{min-width:65px;flex:1;accent-color:var(--rust);height:36px;cursor:ew-resize}
+#jetTime{font:14px var(--mono);color:var(--ink);white-space:nowrap;text-align:right;min-width:155px}
+.jetButtons{gap:8px;font-size:14px}.jetButtons button,.jetButtons select{border:1px solid #bfc4b9;border-radius:28px;height:42px;display:grid;place-items:center;line-height:1}
+.jetButtons button{width:42px;font-size:27px}.jetButtons select{background:transparent;color:inherit;font-size:14px;padding:0 12px}
+#jetPlay{width:82px;font-size:15px;background:var(--ink);color:white;border-color:var(--ink)}
+#jetPlay[aria-pressed=true]{background:var(--rust);border-color:var(--rust)}.jetButtons button:disabled{opacity:.33}
+.jetMenu{flex-wrap:wrap;gap:8px 28px;margin:22px 0 5px;font-size:14px;color:var(--soft)}
+.jetMenu a{border-bottom:1px solid #babcad;padding:5px 0}.jetMenu button{color:var(--rust);font-weight:600;margin-right:auto;padding:9px 0}
+.jetMenu a:hover{color:var(--rust)}
+#pondView:not([hidden]){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:5%;margin-top:20px}
+#waterMap{position:relative;overflow:hidden;line-height:0;border:1px solid rgba(27,43,39,.08)}
+#waterLevel{width:100%;height:auto;cursor:crosshair;touch-action:none}
+#waterLevel:focus-visible{outline-offset:-4px}
+#jetPin{position:absolute;transform:translate(-50%,-50%);width:16px;height:16px;border:2px solid white;background:var(--rust);border-radius:50%;box-shadow:0 0 6px #0005;pointer-events:none}
+#jetPin::before,#jetPin::after{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:30px;height:1px;background:#fff}
+#jetPin::after{width:1px;height:30px}
+.waveMeasure,.jetScale{justify-content:space-between;gap:4px;font-family:var(--mono);font-size:13px;color:var(--soft)}
+#jetDepth{font-size:24px;color:#185362;letter-spacing:-.03em}
+.pondText h3{font-family:var(--serif);font-size:clamp(22px,2vw,34px);font-weight:550;margin:0 0 12px}
+#waveChart{width:100%;height:auto;aspect-ratio:530/141;display:block;cursor:crosshair;touch-action:pan-y}
+.flowFine{font-size:13px;color:var(--soft);line-height:1.8;margin:20px 0 0}
+#jetIssue{font-size:14px;color:var(--rust)}
+@media(max-width:900px){.flowBar{flex-wrap:wrap;gap:10px}.jetButtons{flex:1}#jetRange{order:3;flex:0 0 100%;width:100%;margin:0}.jetScale{font-size:11px}}
+@media(max-width:730px){.jetPair{grid-template-columns:1fr;gap:6px;margin:16px 0 12px}.jetPair span{bottom:9px;left:10px;font-size:11px}.jetMenu{margin:8px 0;gap:8px 16px}.jetMenu button{width:100%;text-align:left}.flowBar{gap:4px}#jetRange{order:2;width:calc(100% - 144px);flex:1}#jetTime{font-size:12px;order:3;min-width:130px}.jetButtons{flex-basis:100%;justify-content:space-between;gap:5px}.jetButtons select{font-size:13px;padding:0 8px}#jetPlay{width:73px}#pondView:not([hidden]){grid-template-columns:1fr;gap:15px}.flowFine{margin-top:12px}.pondText h3{margin-top:6px}}

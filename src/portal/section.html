@@ -1,0 +1,19 @@
+ <section id="impact" class="noteSection">
+  <h2>一滴水怎样撞出水花</h2>
+  <p class="noteText">把视线移到喷泉池的水面。选一组直径和速度，拖动时间，看水滴陷进水里，周围的水沿凹坑边缘向上翻。亮线是水和空气的分界。画面经过落点中心，横竖比例相同。</p>
+  <div id="dropGroup">
+   <div id="sectionBox">
+    <canvas id="dropGlass" width="1344" height="784" aria-label="水滴撞击水面时的轴对称纵剖面"></canvas>
+    <div id="sectionLabels"><div id="dropStamp">正在读取水滴…</div><div id="dropSize"></div></div>
+   </div>
+   <div id="dropControls">
+    <label for="dropChoice">水滴直径与初始速度</label>
+    <select id="dropChoice" aria-label="选择水滴直径与初始速度"></select>
+    <div class="dropMeasure"><span>经过时间</span><output id="dropClock">0.000 ms</output></div>
+    <input id="dropSeek" type="range" min="0" max="140" step="1" value="0" aria-label="水滴入池时间">
+    <div class="jetButtons"><button id="dropPlay" aria-pressed="false">慢放</button><button id="dropPrev" aria-label="上一帧">‹</button><button id="dropNext" aria-label="下一帧">›</button><button id="dropHead">回到起点</button></div>
+    <p id="dropExplain"></p>
+    <p>这组剖面来自 Basilisk 对单滴入水的水气两相计算。场景假定水面起初静止，水滴绕竖直轴对称。漫游使用了这些计算得到的水面轮廓。</p>
+   </div>
+  </div>
+ </section>
