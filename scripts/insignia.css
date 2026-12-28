@@ -1,0 +1,30 @@
+.bar{padding-block:14px}
+.bar .identity,.memory{display:inline-flex;align-items:center;justify-content:flex-start;width:auto;background:none;border:0;padding:0;color:var(--ink);gap:13px;text-align:left}
+.roundel{display:block;width:54px;height:54px;transition:transform .25s}
+.identity:hover .roundel,.memory:hover img{transform:scale(1.05)}
+.names{display:grid;justify-items:stretch;gap:5px}
+.bar .names .signature{width:clamp(206px,18vw,266px)}
+.names .english{font:600 clamp(9px,.8vw,12px)/1 Arial,sans-serif;color:#335371;text-align:center;letter-spacing:.21em;white-space:nowrap}
+#resources .folio{padding-block:40px}
+#resources .foot{margin:0;gap:26px;font-size:14px}
+.memory{margin-right:auto;gap:18px;font:600 19px/1.5 var(--serif);letter-spacing:.14em}
+.memory small{display:block;margin-top:3px;font:400 12px/1.5 sans-serif;color:#49637a;letter-spacing:.09em}
+#insignia{margin:auto;max-width:min(92vw,460px);width:100%;padding:0;background:#fcfaf5;border:0;color:#173754;box-shadow:0 24px 100px #05152650;border-radius:12px}
+#insignia::backdrop{background:#061d35a8;backdrop-filter:blur(6px)}
+#insignia article{padding:42px 24px 24px;text-align:center}
+#insignia img{display:block;margin:0 auto 26px;width:min(40vw,176px);height:auto}
+#insignia .signature{width:76%;display:block;margin:auto}
+#insignia form button{position:absolute;right:10px;top:10px;width:44px;height:44px;background:transparent;color:#163752;font:300 28px/1 Arial}
+#insignia p{font:600 18px/1.6 var(--serif);letter-spacing:.19em;margin:18px 0 8px}
+.years{font-size:13px;color:#51667a}
+.visits{display:flex;justify-content:space-evenly;gap:6px;border-top:1px solid #d3d7d7;margin-top:26px;padding-top:16px}
+.visits a{padding:10px 2px;color:#183f6b;font-size:14px}
+.visits a:hover,.foot a:hover{text-decoration:underline;text-underline-offset:5px}
+@media(max-width:760px){
+ .bar{padding-block:12px 5px}.bar .identity{justify-content:center;width:100%;gap:10px}
+ .bar .names .signature{width:198px}.names .english{font-size:9px;letter-spacing:.2em}.roundel{width:46px;height:46px}
+ .memory{width:100%;font-size:17px}.memory img{width:51px;height:51px}
+ #resources .foot{justify-content:space-between;gap:20px}
+ #insignia article{padding:36px 12px 14px}.years{font-size:12px}.visits a{font-size:13px}
+}
+.bar .identity:focus-visible,.memory:focus-visible,#insignia :focus-visible{outline:2px solid #245589;outline-offset:3px;border-radius:5px}

@@ -10,3 +10,5 @@
 - 附带的 Linux Node.js 22.24.0 运行时许可证位于 `tools/linux-x64/LICENSE`。Embree 4.4.0 接口头文件由 Intel 及贡献者提供，采用 Apache-2.0，保留原文件头与 `licenses/Apache-2.0.txt`。
 - 环境声、拟音和配乐为本项目生成的素材，电影的混音逻辑位于 `src/film/soundtrack.py` 和 `score.py`。网页采用环境音和动态音效。
 - 重算高精度离线效果时按需另装 Blender、FFmpeg、CUDA、DualSPHysics 6 或 Basilisk。工程中的风场、轨迹及撞击剖面可以直接读取。
+
+- 校徽图案参考[洛阳二高毕业典礼讲台](https://www.sohu.com/a/896056559_121375869)，外圈使用北门校名题字和英文校名。建校年份见[中国城市报](https://paper.people.com.cn/zgcsb/html/2024-04/08/content_26051284.htm)。

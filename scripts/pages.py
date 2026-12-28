@@ -49,3 +49,6 @@ atlas=dest/'全景校园/全景校园.html'
 atlas.write_text(atlas.read_text().replace("script-src 'unsafe-inline' file:;", "script-src 'unsafe-inline' 'self' file:;"))
 from visit import edit
 edit(dest)
+
+from insignia import render
+render(dest)

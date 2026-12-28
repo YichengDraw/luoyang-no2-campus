@@ -1,3 +1,5 @@
+<a href="https://yichengdraw.github.io/luoyang-no2-campus/"><img src="docs/touch.png" width="82" align="right" alt="洛阳二高校徽"></a>
+
 # 风过丰李 · 洛阳二高
 
 [走进校园](https://yichengdraw.github.io/luoyang-no2-campus/)　·　[看全景](https://yichengdraw.github.io/luoyang-no2-campus/全景校园/全景校园.html)　·　[下载](https://github.com/YichengDraw/luoyang-no2-campus/releases/latest)
