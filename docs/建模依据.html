@@ -132,10 +132,63 @@ footer{background:#e8e6dd}footer .folio{padding-bottom:36px}.downloads{border-to
 #dropHead{width:91px}
 @media(max-width:900px){#dropGroup{grid-template-columns:1fr}.dropMeasure{margin-top:2px}#dropControls .jetButtons{flex-basis:auto}}
 @media(max-width:380px){#dropControls .jetButtons{gap:5px}#dropHead{font-size:13px;width:82px}#dropPlay{width:62px}}
-</style></head>
+</style><style id="campus-theme">:root{--ink:#192f43;--soft:#506276;--paper:#fbfaf6;--line:#dbdeda;--rust:#9f3f30}
+.hero{background:#223e54;min-height:660px;height:94svh}
+.bar,.notes .bar{background:#fbfaf7;color:#1d354b;padding:19px var(--gutter);box-shadow:0 1px 0 #132a4215}
+.bar .identity{gap:16px}
+.identity .signature{width:clamp(190px,20vw,300px);height:auto;display:block;color:#132b3f}
+.identity .edition{display:inline-flex;align-items:center;gap:9px;margin:0;padding:4px 0 4px 15px;border-left:1px solid #c3c9c9;font-size:13px;letter-spacing:.15em;color:#526577}
+.bar nav a{font-size:15px;letter-spacing:.075em;position:relative;padding:7px 0}
+.bar nav a:after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;transform:scaleX(0);background:#a63f2e;transition:transform .25s}
+.bar nav a:hover:after,.bar nav a:focus-visible:after{transform:scaleX(1)}
+.landscape img{object-position:50% 53%}
+.frost{background:linear-gradient(0deg,#0b1f32d6 0%,#10263e65 31%,transparent 58%),linear-gradient(49deg,#071b2dae 0%,transparent 46%)}
+.front{padding-bottom:clamp(88px,11svh,160px)}
+.titleBox .eyebrow{display:flex;align-items:center;gap:18px;font-family:var(--serif);font-size:clamp(16px,1.3vw,21px);letter-spacing:.33em;font-weight:600;color:#fff6da}
+.eyebrow:before{content:'';display:block;width:40px;height:2px;background:#ebd5a9}
+.titleBox h1{letter-spacing:.12em;font-size:clamp(72px,7.3vw,124px);margin:.17em 0 .36em -.035em}
+.actions{gap:14px}.actions .pill,.actions .watch{border-radius:6px;font-size:16px;padding:16px 25px;font-weight:500;line-height:1.2;min-height:54px}
+.actions .solid{background:#fffef9;color:#142f47}.actions .glass{background:#16304c55;border:1px solid #fffe}
+.actions .watch{padding-inline:10px}.actions .watch svg{width:21px;height:21px}
+.lightpick .facing{font-size:14px;letter-spacing:.12em}
+#period{background:#081c3099;border:1px solid #fff4;padding:4px;border-radius:8px}
+#period button{border-radius:5px}#period button[aria-pressed=true]{background:#fffef8}
+.experience{background:#132e45;--soft:#c3d4e3;--rust:#f1d4ac}
+#weatherDesk,#daylight,#winds,.airSheet,#airTools select,#onLocation{background:#193b55}
+#weatherDesk select,#daylight select{background-color:#17354e}
+footer{background:#efeee9}
+@media(max-width:970px){
+ .bar nav{gap:22px}.front{gap:26px}.titleBox h1{font-size:72px}
+ .bar .identity .edition{font-size:11px;letter-spacing:.08em;padding-left:10px}.bar .identity{gap:10px}
+ .actions .pill,.actions .watch{font-size:15px;padding:14px 20px;min-height:48px}
+}
+@media(max-width:760px){
+ .bar,.notes .bar{flex-wrap:wrap;gap:10px;padding:18px var(--gutter) 6px}
+ .bar .identity{width:100%;justify-content:space-between}
+ .bar .identity .edition{border:none;padding:0;letter-spacing:.08em}
+ .bar nav{display:flex;width:100%;justify-content:space-between;gap:6px;border-top:1px solid #1539581a;padding-top:3px}
+ .bar nav a,.notes .bar nav a{display:block!important;font-size:14px}
+ .hero{height:93svh;min-height:610px}.front{flex-direction:column;align-items:flex-start;flex-wrap:nowrap;gap:20px;padding-bottom:66px}
+ .titleBox h1{font-size:clamp(49px,13.8vw,72px);margin:.22em 0 .41em}
+ .titleBox .eyebrow{font-size:14px;gap:12px;letter-spacing:.23em}
+ .actions{gap:9px}.actions .pill,.actions .watch{padding:12px 15px;min-height:46px;font-size:14px;gap:6px}
+ .actions .watch{padding-inline:4px}.actions .watch svg{width:16px}
+ .frost{background:linear-gradient(0deg,#091b2ff0,#10263ea6 34%,transparent 67%)}
+ .landscape img{object-position:48% 47%}
+ #period button{padding:10px 13px}
+}
+@media(max-width:375px){
+ .identity .signature{width:166px}.bar nav a{font-size:13px}
+ .actions .pill,.actions .watch{font-size:13px;padding:11px 10px;gap:4px}.actions .watch{padding-inline:2px}
+ #period button{padding:9px 10px}.bar .identity .edition{font-size:10px}
+}
+@media(max-height:550px) and (min-width:600px){
+ .hero{height:auto;min-height:470px}.front{padding-bottom:48px;gap:15px}
+ .titleBox h1{font-size:48px;margin:.12em 0 .23em}
+}
+</style><meta name="description" content="走进洛阳市第二高级中学丰李校区。看校园短片，沿连桥漫游，切换四种天色，探索教室、科技馆和田径场。非官方三维重建。"><meta property="og:title" content="风过丰李 · 洛阳二高三维校园"><meta property="og:image" content="https://yichengdraw.github.io/luoyang-no2-campus/校园图集/预览/cover-gate_wide-gold.webp"></head>
 <body class="notes">
-<header class="bar" id="top"><a class="identity" href="打开校园.html"><svg class="seal" viewBox="0 0 40 46" aria-hidden="true"><path d="M2 1 38 2 39 44 2 45Z" fill="#ad4636"/><path d="M4 3.7H36.3V42H4.3ZM10 9H30M8 15H32M20 18V20M7 20.5H33M12 23H28V27H12ZM8 38V30H32V38H29M15 33H25V37H15Z" fill="none" stroke="#ffeed3" stroke-width="1.75"/></svg>
-<span><b>洛阳二高</b><small>丰李校区</small></span></a>
+<header class="bar" id="top"><a class="identity" href="打开校园.html"><svg class="signature" viewBox="0 38 1458 163" role="img" aria-label="洛阳市第二高级中学"><path fill="currentColor" stroke="#fbfaf7" stroke-width="3.4" stroke-linejoin="round" fill-rule="evenodd" d="M316,148 315,152 309,159 302,160 296,157 311,147ZM83,144 84,138 86,136 97,136 87,144ZM1052,137 1057,130 1067,136 1065,140 1055,140ZM807,137 804,132 795,127 779,125 765,128 737,130 722,134 685,137 681,140 683,146 691,152 706,153 742,148 791,148 804,142ZM97,117 94,121 78,127 76,126 90,116ZM894,118 897,115 905,115 906,117 904,120 909,120 912,122 902,126 900,124 902,121 897,122 894,120ZM467,110 469,112 470,118 466,123 464,123 462,121 462,118ZM1229,109 1229,112 1226,114 1215,116 1213,114 1213,110 1221,105 1225,105ZM78,102 83,99 91,106 88,108 87,105 81,103 79,104ZM1063,96 1066,99 1058,115 1056,113 1057,100 1060,96ZM85,96 88,94 91,95 93,98 86,100ZM1041,92 1040,102 1036,107 1023,101 1037,92ZM304,91 308,95 308,99 302,105 298,106 297,105 301,98 300,95ZM1384,94 1388,90 1392,92 1390,95ZM769,92 767,89 759,87 749,89 749,91 723,93 718,97 717,100 719,105 731,116 741,116 760,107 769,97ZM897,87 904,85 909,90 907,92 900,90ZM610,77 605,82 590,91 584,91 588,84 591,85 607,76ZM993,114 995,119 1001,119 1006,116 1014,117 1006,130 1006,134 1015,142 1009,154 1009,158 1012,160 1016,160 1027,154 1036,143 1038,144 1039,148 1044,148 1052,145 1080,145 1106,159 1121,162 1134,161 1145,156 1145,153 1141,149 1131,144 1121,142 1106,136 1097,130 1096,128 1098,123 1098,116 1096,109 1098,105 1082,107 1073,106 1078,98 1091,85 1100,79 1097,78 1078,78 1061,90 1045,90 1041,92 1041,89 1048,82 1051,81 1050,79 1043,76 1019,76 1016,79 1017,90ZM937,67 928,69 920,68 918,69 918,71 908,72 902,79 888,85 886,84 877,88 859,90 855,92 857,96 862,98 881,98 883,104 880,115 880,125 877,129 868,133 864,138 853,132 847,134 847,143 841,153 841,162 846,169 856,167 863,161 863,157 867,150 868,141 875,142 877,144 879,157 882,159 886,159 892,156 907,157 924,150 926,146 919,140 927,131 927,128 921,125 922,122 927,122 932,125 935,135 935,141 932,150 919,162 919,169 921,174 924,176 931,176 943,169 951,161 957,148 957,128 955,118 952,114 948,112 930,112 925,111 923,109 923,82 921,79 921,75 918,71 920,70 923,74 932,73 938,68ZM1247,64 1236,64 1231,67 1230,91 1228,93 1222,95 1214,95 1203,101 1193,98 1182,99 1180,102 1183,110 1182,126 1185,131 1190,135 1197,137 1200,135 1207,134 1212,130 1222,131 1227,134 1227,163 1231,171 1240,170 1242,168 1242,162 1246,151 1246,132 1250,128 1268,127 1285,120 1288,117 1288,114 1286,110 1278,104 1295,94 1296,88 1294,86 1283,82 1271,83 1262,87 1251,88 1248,85 1250,71 1249,66ZM174,122 169,118 156,116 108,102 104,99 104,97 118,78 119,74 114,72 99,76 98,69 95,66 89,64 84,65 77,70 75,83 71,92 65,95 61,95 58,98 58,102 61,105 77,112 67,122 50,130 48,127 52,118 49,118 35,128 34,125 38,118 37,109 33,106 28,106 22,109 19,114 16,125 16,144 8,159 7,171 13,174 23,171 31,163 40,148 51,140 55,140 57,142 56,155 58,159 64,162 75,159 107,160 122,157 129,151 129,145 127,141 123,138 124,133 127,130 132,130 151,136 165,136 174,130ZM34,63 35,69 37,70 37,74 33,77 31,75 33,73 28,75 30,77 27,79 25,87 35,98 43,98 55,92 60,87 63,81 57,76 59,71 55,71 53,74 46,74 45,70 41,67 40,64 38,65ZM466,60 443,60 438,61 436,63 433,70 436,75 446,83 443,86 420,90 416,92 389,95 381,100 382,106 390,110 397,110 409,103 433,97 447,97 450,100 449,102 441,106 429,106 426,108 424,114 424,123 420,131 421,139 424,142 431,142 443,132 447,125 448,126 448,143 443,176 445,192 449,192 453,189 461,144 463,142 472,143 480,138 487,131 494,118 492,108 495,97 486,91 479,90 481,88 500,85 507,79 507,77 503,73 497,70 487,74 490,76 491,80 483,84 480,83 480,79 483,76 468,78 467,76 472,71 472,68 469,62ZM884,65 890,71 897,71 909,68 921,61 923,58 914,54 899,53 887,58 884,61ZM330,54 326,53 317,55 305,61 305,64 313,65 316,67 315,76 310,79 303,78 301,68 297,65 288,66 286,68 286,73 293,83 289,95 289,103 292,106 288,109 271,113 264,112 263,106 254,94 264,85 270,77 266,74 252,75 237,86 223,91 215,98 215,102 217,104 227,106 230,109 230,119 226,127 225,145 221,157 222,167 226,169 231,169 238,165 241,161 243,155 243,144 238,126 240,120 243,117 254,123 273,123 283,118 292,118 272,132 269,138 271,141 274,142 269,150 272,156 269,159 249,169 247,171 247,174 249,175 268,172 281,176 311,176 320,171 331,160 341,143 342,129 334,121 315,121 311,119 338,102 338,99 333,96 320,96 326,84 328,70 333,59ZM1416,50 1403,50 1400,53 1400,59 1398,61 1384,65 1382,63 1382,60 1379,59 1367,60 1365,62 1365,65 1372,78 1371,80 1362,80 1356,77 1349,76 1340,78 1340,83 1351,91 1352,95 1351,102 1349,105 1340,106 1335,111 1331,123 1331,130 1334,133 1343,134 1350,131 1357,125 1359,120 1392,110 1396,110 1397,113 1394,119 1386,122 1375,123 1368,127 1366,130 1366,133 1368,135 1374,137 1385,134 1387,138 1385,142 1375,145 1359,146 1352,151 1355,157 1363,159 1390,157 1394,161 1393,168 1383,176 1334,181 1331,183 1331,186 1334,189 1344,191 1382,190 1395,186 1410,175 1413,166 1414,156 1416,154 1425,152 1429,149 1436,147 1437,142 1431,137 1405,139 1401,136 1403,131 1410,127 1418,119 1417,116 1419,114 1434,110 1442,105 1447,104 1448,102 1447,98 1441,93 1419,94 1418,92 1429,85 1428,83 1413,84 1410,82 1413,78 1428,69 1427,67 1421,67 1417,65 1425,58 1418,56ZM619,46 605,47 601,50 600,53 602,57 602,63 593,76 577,80 578,85 576,90 574,88 567,88 562,92 557,92 552,82 554,80 555,81 554,80 566,66 569,70 573,67 570,65 562,66 547,82 543,89 543,93 547,97 561,94 575,96 564,106 563,109 568,116 557,130 552,141 552,147 555,149 561,149 581,140 583,141 573,151 551,163 544,168 544,170 552,171 575,162 585,160 585,187 587,192 595,191 601,150 608,128 615,125 622,125 625,129 624,137 622,139 619,137 614,137 611,139 612,148 619,156 628,157 636,153 643,143 647,133 647,118 640,111 630,109 622,110 609,116 605,115 625,94 625,89 623,87 615,86 625,78 642,59 642,57 633,57 621,60 620,57 623,54 623,50Z"/></svg><small class="edition">非官方三维校园</small></a>
 <nav><a href="打开校园.html">首页</a><a href="打开校园.html#album">图集</a><a href="自由漫游.html">漫游</a><a href="全景校园/全景校园.html">全景</a></nav></header>
 <main class="folio">
  <div class="leader">
@@ -252,7 +305,7 @@ footer{background:#e8e6dd}footer .folio{padding-bottom:36px}.downloads{border-to
   </div>
  </section>
 </main>
-<footer><div class="folio">
+<footer id="resources"><div class="folio">
  <div class="attribution">
   <p>地块与部分道路数据来自 <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>，按 ODbL 1.0 使用。Contains modified Copernicus Sentinel data 2026.</p>
   <p>地形来自 <a href="https://registry.opendata.aws/terrain-tiles/">Mapzen Terrain Tiles</a> 和美国地质调查局 SRTM。地球仪陆地轮廓来自 Natural Earth。材质、植被和天空使用 Poly Haven 与 ambientCG 的 CC0 素材。</p>

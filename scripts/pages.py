@@ -18,7 +18,7 @@ def scale(f):
         buf=io.BytesIO();im.resize((2560,1280),Image.Resampling.LANCZOS).save(buf,'JPEG',quality=81)
         parts[3]=base64.b64encode(buf.getvalue());out.write_bytes(b'"'.join(parts))
     elif f.suffix in ['.jpg','.webp']:
-        w=1024 if '水景' in rel.parts else 1600 if f.suffix=='.jpg' else 1000
+        w=2400 if f.name.startswith("cover-") else 1024 if '水景' in rel.parts else 1600 if f.suffix=='.jpg' else 1000
         im=Image.open(f)
         if im.width<=w:shutil.copyfile(f,out);return
         im.draft('RGB',(w,1));im.thumbnail((w,w),Image.Resampling.LANCZOS)
@@ -40,3 +40,10 @@ with ThreadPoolExecutor(max_workers=6) as pool:
 (dest/'.nojekyll').touch()
 if not (dest/'丰李校园.mp4').exists():
     subprocess.run(['ffmpeg','-loglevel','error','-nostdin','-i',str(root/'丰李校园.mp4'),'-map','0:v:0','-map','0:a:0','-vf','scale=1280:720:flags=lanczos','-c:v','libx264','-threads','8','-preset','fast','-crf','22','-maxrate','2550k','-bufsize','5100k','-c:a','aac','-b:a','128k','-movflags','+faststart',str(dest/'丰李校园.mp4')],check=True)
+
+from identity import style
+style(dest)
+from loading import prepare
+prepare(dest)
+atlas=dest/'全景校园/全景校园.html'
+atlas.write_text(atlas.read_text().replace("script-src 'unsafe-inline' file:;", "script-src 'unsafe-inline' 'self' file:;"))

@@ -1,0 +1,54 @@
+:root{--ink:#192f43;--soft:#506276;--paper:#fbfaf6;--line:#dbdeda;--rust:#9f3f30}
+.hero{background:#223e54;min-height:660px;height:94svh}
+.bar,.notes .bar{background:#fbfaf7;color:#1d354b;padding:19px var(--gutter);box-shadow:0 1px 0 #132a4215}
+.bar .identity{gap:16px}
+.identity .signature{width:clamp(190px,20vw,300px);height:auto;display:block;color:#132b3f}
+.identity .edition{display:inline-flex;align-items:center;gap:9px;margin:0;padding:4px 0 4px 15px;border-left:1px solid #c3c9c9;font-size:13px;letter-spacing:.15em;color:#526577}
+.bar nav a{font-size:15px;letter-spacing:.075em;position:relative;padding:7px 0}
+.bar nav a:after{content:'';position:absolute;bottom:0;left:0;width:100%;height:2px;transform:scaleX(0);background:#a63f2e;transition:transform .25s}
+.bar nav a:hover:after,.bar nav a:focus-visible:after{transform:scaleX(1)}
+.landscape img{object-position:50% 53%}
+.frost{background:linear-gradient(0deg,#0b1f32d6 0%,#10263e65 31%,transparent 58%),linear-gradient(49deg,#071b2dae 0%,transparent 46%)}
+.front{padding-bottom:clamp(88px,11svh,160px)}
+.titleBox .eyebrow{display:flex;align-items:center;gap:18px;font-family:var(--serif);font-size:clamp(16px,1.3vw,21px);letter-spacing:.33em;font-weight:600;color:#fff6da}
+.eyebrow:before{content:'';display:block;width:40px;height:2px;background:#ebd5a9}
+.titleBox h1{letter-spacing:.12em;font-size:clamp(72px,7.3vw,124px);margin:.17em 0 .36em -.035em}
+.actions{gap:14px}.actions .pill,.actions .watch{border-radius:6px;font-size:16px;padding:16px 25px;font-weight:500;line-height:1.2;min-height:54px}
+.actions .solid{background:#fffef9;color:#142f47}.actions .glass{background:#16304c55;border:1px solid #fffe}
+.actions .watch{padding-inline:10px}.actions .watch svg{width:21px;height:21px}
+.lightpick .facing{font-size:14px;letter-spacing:.12em}
+#period{background:#081c3099;border:1px solid #fff4;padding:4px;border-radius:8px}
+#period button{border-radius:5px}#period button[aria-pressed=true]{background:#fffef8}
+.experience{background:#132e45;--soft:#c3d4e3;--rust:#f1d4ac}
+#weatherDesk,#daylight,#winds,.airSheet,#airTools select,#onLocation{background:#193b55}
+#weatherDesk select,#daylight select{background-color:#17354e}
+footer{background:#efeee9}
+@media(max-width:970px){
+ .bar nav{gap:22px}.front{gap:26px}.titleBox h1{font-size:72px}
+ .bar .identity .edition{font-size:11px;letter-spacing:.08em;padding-left:10px}.bar .identity{gap:10px}
+ .actions .pill,.actions .watch{font-size:15px;padding:14px 20px;min-height:48px}
+}
+@media(max-width:760px){
+ .bar,.notes .bar{flex-wrap:wrap;gap:10px;padding:18px var(--gutter) 6px}
+ .bar .identity{width:100%;justify-content:space-between}
+ .bar .identity .edition{border:none;padding:0;letter-spacing:.08em}
+ .bar nav{display:flex;width:100%;justify-content:space-between;gap:6px;border-top:1px solid #1539581a;padding-top:3px}
+ .bar nav a,.notes .bar nav a{display:block!important;font-size:14px}
+ .hero{height:93svh;min-height:610px}.front{flex-direction:column;align-items:flex-start;flex-wrap:nowrap;gap:20px;padding-bottom:66px}
+ .titleBox h1{font-size:clamp(49px,13.8vw,72px);margin:.22em 0 .41em}
+ .titleBox .eyebrow{font-size:14px;gap:12px;letter-spacing:.23em}
+ .actions{gap:9px}.actions .pill,.actions .watch{padding:12px 15px;min-height:46px;font-size:14px;gap:6px}
+ .actions .watch{padding-inline:4px}.actions .watch svg{width:16px}
+ .frost{background:linear-gradient(0deg,#091b2ff0,#10263ea6 34%,transparent 67%)}
+ .landscape img{object-position:48% 47%}
+ #period button{padding:10px 13px}
+}
+@media(max-width:375px){
+ .identity .signature{width:166px}.bar nav a{font-size:13px}
+ .actions .pill,.actions .watch{font-size:13px;padding:11px 10px;gap:4px}.actions .watch{padding-inline:2px}
+ #period button{padding:9px 10px}.bar .identity .edition{font-size:10px}
+}
+@media(max-height:550px) and (min-width:600px){
+ .hero{height:auto;min-height:470px}.front{padding-bottom:48px;gap:15px}
+ .titleBox h1{font-size:48px;margin:.12em 0 .23em}
+}
