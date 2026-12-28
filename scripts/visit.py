@@ -27,5 +27,12 @@ def edit(dest):
             s=re.sub('据公开影像与校园图重建.*?为估计','厚德求真　向善臻美',s)
             s=re.sub('<p class="foot">以公开平面图.*?</p>','',s)
             s=s.replace('完整场景约 83 MB　','').replace('先看轻量全景','先看全景')
+        if name.startswith('全景'):
+            s=re.sub(r'function xl\(i\)\{return\(\(\{arrival:.*?\}function cg', 'function xl(i){return i.note||""}function cg',s)
+            s=re.sub(r'bi.split\?"请把网页.*?另一个机位。"', '"请重试，或从目录选择另一个地点。"',s)
+            s=s.replace('bi.split?"全景数据 / "+t+".js":""','""').replace('可在本机浏览器收藏当前视角','收藏或分享当前视角')
+        if name.startswith('自由'):
+            s=s.replace('室内通风未建模','室内').replace('北京时间 · 日照估算','北京时间').replace('读取校园模型','正在走进校园').replace('房号取自公开考场图。班牌样式和课程安排为场景示例。','下课后，别忘了看看下一节课。').replace('一周示例课表','一周课表').replace('本周示例课表','本周课表').replace('三维复原图','全景').replace('模拟视野','视野').replace('模拟目镜图像','目镜图像').replace('模拟观察','显微观察')
+        s=s.replace('示例课表','课表')
         p.write_text(s)
 if __name__=='__main__':edit(here.parent/'docs')
