@@ -1,0 +1,926 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#212c28"><title>洛阳二高 · 丰李校区</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='3' fill='%23AD432E'/%3E%3Cpath stroke='%23fff4df' stroke-width='2' d='M8 11h24M6 28h28'/%3E%3C/svg%3E">
+<style>:root{color-scheme:light;--paper:#f6f4ee;--ink:#1b2b27;--soft:#55615a;--line:#d9d9cf;--rust:#9d3e2e;--serif:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",SimSun,serif;--mono:"SF Mono","Roboto Mono",Consolas,monospace;--gutter:clamp(20px,5.3vw,108px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--paper);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}a,button,select,input,summary{color:inherit;font:inherit;-webkit-tap-highlight-color:transparent}a{text-decoration:none}button,select,input,summary{border:0;padding:0;background:none;margin:0;border-radius:0}button,select,summary{cursor:pointer}button:disabled{cursor:default}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #dd9964;outline-offset:5px}img,svg{display:block}p,h1,h2,h3,h4{margin:0}h1,h2,h3,h4{font-family:var(--serif);line-height:1.28}svg{width:1.35em;height:1.35em;flex:none}[data-icon]{display:inline-flex;align-items:center;justify-content:center;flex:none}[hidden]{display:none!important}::selection{background:#ba573d;color:white}
+.hero{isolation:isolate;position:relative;display:flex;flex-direction:column;justify-content:space-between;color:#fffdf6;background:#253735;min-height:650px;height:93vh;height:93svh;max-height:1280px;overflow:hidden}
+.landscape,.frost,.landscape img,.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.landscape{z-index:-3}.landscape img{object-position:50% 58%;opacity:0;transition:opacity .72s ease;transform:scale(1.005)}.landscape img.lit{opacity:1}.frost{z-index:-2;background:linear-gradient(180deg,#0b191b80,transparent 24%,transparent 42%,#0a191c38 63%,#0a191cbc),linear-gradient(55deg,#0c1e22b5 2%,transparent 50%)}
+.bar,.front,.foot,.leader,.below,.tail,.cutline,.filters,.filecount,.vTop,.vBottom,.noteNav{display:flex;justify-content:space-between;align-items:center;gap:24px}
+.bar{padding:clamp(20px,3.3vh,42px) var(--gutter);position:relative;z-index:3}.identity,.actions,.pill,.watch,.shortlinks,.plainLink,.over,nav,.lights,.rightFilter,.rightFilter label,#cuts,.meta{display:flex;align-items:center}
+.identity{gap:12px;flex-shrink:0}.identity b{font:700 21px/1.2 var(--serif);letter-spacing:.125em}.identity small{font-size:10px;letter-spacing:.42em;display:block;margin-top:4px;opacity:.87}.seal{width:39px;height:45px}nav{gap:clamp(18px,3.25vw,56px);font-size:15px}nav a,.watch,.plainLink{transition:opacity .2s}nav a:hover,.watch:hover,.plainLink:hover{opacity:.66}
+.front{align-items:end;padding:0 var(--gutter) clamp(78px,11svh,164px)}.eyebrow{font-size:clamp(13px,1.06vw,17px);font-weight:500;letter-spacing:.22em;text-shadow:0 2px 8px #0004}.titleBox h1{font-size:clamp(68px,7.3vw,142px);font-weight:700;letter-spacing:.07em;line-height:1.13;margin:.18em 0 .4em -.05em;text-shadow:0 3px 26px #0002}.actions,.shortlinks{gap:12px;flex-wrap:wrap}
+.pill{gap:10px;padding:15px 26px;text-align:center;justify-content:center;border-radius:64px;line-height:1.2;font-size:15px;min-height:51px;white-space:nowrap;font-weight:500;letter-spacing:.05em;transition:background .2s,filter .2s,box-shadow .2s,transform .2s}.pill:hover{transform:translateY(-2px)}.solid,.light{background:#fffdf3;color:var(--ink)}.dark{background:var(--ink);color:#fff}.solid:hover,.light:hover,.dark:hover{box-shadow:0 5px 18px #0002}.glass,.hair{border:1px solid #fff8;background:rgba(20,37,36,.26);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}.glass:hover,.hair:hover{background:#fff2}.watch,.plainLink{gap:8px;white-space:nowrap;font-size:15px}.watch{padding:12px 16px}
+.lightpick{text-align:right}.facing{font:400 13px var(--serif);letter-spacing:.14em;margin-bottom:15px}.lights{border:1px solid #fffc7c33;border-radius:40px;padding:4px;background:#05131350;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);gap:1px}.lights button{border-radius:30px;display:flex;align-items:center;justify-content:center;gap:7px;padding:11px 15px;font-size:13px;line-height:1.2;white-space:nowrap;transition:background .2s}.lights button svg{height:16px;width:16px}.lights button:hover{background:#fff2}.lights button[aria-pressed=true]{background:#f7f3e8;color:var(--ink)}.down{position:absolute;bottom:18px;left:50%;transform:translateX(-50%)}.down a{display:grid;place-items:center;width:44px;height:44px}.down svg{width:29px;height:29px}
+.folio{max-width:1730px;padding:clamp(68px,8.1vw,145px) var(--gutter);margin:0 auto}.leader{align-items:flex-end;margin-bottom:clamp(30px,3.8vw,65px)}.over{font-size:14px;line-height:1;letter-spacing:.19em;color:var(--rust);gap:12px;margin-bottom:23px}.over span{font:13px var(--mono);letter-spacing:.08em;display:flex;align-items:center;gap:12px}.over span:after{content:'';display:inline-block;height:1px;width:36px;background:currentColor;opacity:.67}h2{font-size:clamp(37px,4.25vw,70px);letter-spacing:.03em;line-height:1.18}.leader>p{font-size:clamp(15px,1.18vw,18px);line-height:1.95;max-width:30em;color:var(--soft);width:44%;margin-bottom:.21em}
+.movie{position:relative;background:#112520;aspect-ratio:16/9;overflow:hidden}.movie video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.movie>button{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:grid;place-items:center;background:#fdf9edeb;color:var(--ink);width:clamp(66px,7vw,112px);aspect-ratio:1;border-radius:50%;font-size:27px;transition:background .2s,box-shadow .2s}.movie>button svg{margin-left:4px}.movie>button:hover{box-shadow:0 0 0 12px #fffbef40;background:#fffbef}.movie>i{position:absolute;top:28px;right:28px;color:#fff;text-shadow:0 1px 8px #000;font:13px var(--mono);letter-spacing:.05em}.cutline{align-items:flex-start;margin-top:24px}.cutline>a,.tail>a.plainLink{margin-top:5px}#cuts{gap:clamp(14px,2.5vw,46px);overflow:auto;padding:0 2px 8px;scrollbar-width:thin}#cuts button{white-space:nowrap;text-align:left;border-left:2px solid var(--line);padding-left:13px;font-size:15px}#cuts button small{display:block;font:12px/1.45 var(--mono);color:var(--soft);margin-bottom:4px}#cuts button:hover,#cuts button[aria-current=true]{color:var(--rust);border-color:var(--rust)}.plainLink svg{width:17px;height:17px}
+.experience{color:#fcf9f0;background:#162c2a;--soft:#c4cfca;--line:#f2f4ea33;--rust:#dfae8c}.choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.5vw,27px)}.tile{position:relative;aspect-ratio:1.2;overflow:hidden;background:#203934}.tile:after{content:'';position:absolute;inset:0;background:linear-gradient(175deg,transparent 27%,#0d1d1b0f 41%,#081310c7 103%)}.tile img{transition:transform .7s}.tile:hover img{transform:scale(1.04)}.tile .caption{position:absolute;bottom:7.8%;left:6.6%;width:87%;z-index:1;display:flex;align-items:end;justify-content:space-between;gap:12px}.tile small{letter-spacing:.14em;font-size:13px}.tile strong{display:block;font:700 clamp(22px,2.1vw,36px)/1.3 var(--serif);margin-top:8px}.tile .caption>[data-icon]{border:1px solid #fff7;border-radius:50%;width:38px;height:38px;margin-bottom:3px}.tile:hover .caption>[data-icon]{background:#fff2}.below{margin:35px 0 55px}.below>span{font-size:14px;color:var(--soft)}
+.manual{border-top:1px solid var(--line)}details{border-bottom:1px solid var(--line)}summary{list-style:none;padding:23px 0;display:flex;justify-content:space-between;align-items:center;font-size:18px}summary::-webkit-details-marker{display:none}summary:after{content:'＋';font-size:24px;font-weight:300;line-height:1}details[open] summary:after{content:'−'}.guideBody{max-width:67em;padding-bottom:28px;line-height:2.05;color:var(--soft);font-size:15px}.guideBody p+p{margin-top:9px}.guideBody strong{color:#fff;font-weight:500}kbd{font:500 .86em var(--mono);border:1px solid currentColor;border-radius:4px;padding:2px 5px;opacity:.88;white-space:nowrap}
+.filters{border-bottom:1px solid var(--line);padding-bottom:22px;flex-wrap:wrap}.chips{display:flex;align-items:center;gap:4px;flex-wrap:wrap}.chips button{padding:9px 15px;font-size:15px;border-radius:25px;white-space:nowrap}.chips button:hover{background:#eae8df}.chips button[aria-pressed=true]{background:var(--ink);color:white}.rightFilter{gap:12px;font-size:15px}.rightFilter label,.rightFilter select{border:1px solid #b9bdb3;border-radius:30px;height:44px;padding:0 15px}.rightFilter input{min-width:0;width:9em;outline:none;margin-left:9px}.rightFilter input:focus-visible{outline:none}.rightFilter label:focus-within{border-color:var(--ink)}.rightFilter select{padding-right:7px}.filecount{margin:18px 0 25px;color:#68716c;font-size:13px}
+#photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(15px,1.7vw,35px)}.print{text-align:left;min-width:0}.print .imageBox{display:block;overflow:hidden;aspect-ratio:3/2;background:#dfe0da;position:relative}.print img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.print:hover img{transform:scale(1.038)}.meta{justify-content:space-between;gap:14px;margin-top:12px}.meta b{font-size:16px;font-weight:500}.meta small{font-size:13px;color:var(--soft);flex-shrink:0}.empty{grid-column:1/-1;padding:42px 0;text-align:center}.tail{margin-top:55px}.archive{scroll-margin:0}
+footer{background:#e8e6dd}footer .folio{padding-bottom:36px}.downloads{border-top:1px solid #bfc1b9}.downloads a{padding:22px 0;display:flex;justify-content:space-between;border-bottom:1px solid #bfc1b9;transition:color .2s}.downloads a:hover{color:var(--rust)}.foot{font-size:12px;color:var(--soft);margin-top:65px;letter-spacing:.02em}
+#viewer{color-scheme:dark;margin:0;max-width:none;max-height:none;border:0;padding:0;width:100%;height:100%;background:#0d1212;color:#f7f3e8;overflow:hidden}#viewer[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}body.lock{overflow:hidden}#viewer::backdrop{background:#0d1212}.vTop,.vBottom{position:relative;z-index:3;gap:18px}.vTop{padding:max(13px,env(safe-area-inset-top)) 3.6vw 13px}.vTop #num{margin-right:auto;font:14px var(--mono);min-width:78px;font-variant-numeric:tabular-nums}.vTop .lights{margin-right:auto;background:#fff1;border-color:#fff1}.vTop .lights button{padding:8px 14px}.vTop>button,.vTop>a,.edge{width:44px;height:44px;border-radius:50%;display:grid;place-items:center}.vTop>button:hover,.vTop>a:hover,.edge:hover{background:#fff2}.vTop svg,.edge svg{width:23px;height:23px}.edge{position:absolute;z-index:2;top:47%;background:#111a1c91;width:47px;height:47px;border:1px solid #fff3;transform:translateY(-50%)}.edge:hover{background:#20302fa8}#prev{left:2.4vw}#next{right:2.4vw}.vBottom{padding:22px 3.6vw max(28px,env(safe-area-inset-bottom))}.vBottom h3{font-size:24px;margin-bottom:9px}.vBottom p{max-width:65em;font-size:14px;line-height:1.7;color:#bbc5c2}.vBottom .shortlinks{gap:25px;flex-shrink:0}.vBottom .pill{min-height:42px;padding:11px 20px}.vBottom .plainLink{font-size:14px}#stage{overflow:hidden;position:relative;touch-action:none;cursor:zoom-in;user-select:none;-webkit-user-select:none}#stage.zoomed{cursor:grab}#stage.zoomed:active{cursor:grabbing}#full{width:100%;height:100%;object-fit:contain;pointer-events:none}#stage.waiting:after{content:'';position:absolute;width:20px;height:20px;border:2px solid #ffffff60;border-top-color:#fff;border-radius:50%;animation:spinner .85s linear infinite;right:8%;bottom:6%}@keyframes spinner{to{transform:rotate(360deg)}}
+.notes{--gutter:clamp(20px,6.45vw,145px)}.notes .folio{max-width:1480px;padding-top:0}.notes .bar{border-bottom:1px solid var(--line);padding-top:26px;padding-bottom:26px}.notes .leader{padding-top:clamp(60px,7.5vw,118px)}.notes .leader>p{width:50%}.notes .leader h1{font-size:clamp(40px,4.7vw,78px);letter-spacing:.04em}.noteNav{justify-content:flex-start;flex-wrap:wrap;gap:24px;font-size:15px;color:var(--soft)}.noteNav a{border-bottom:1px solid #aaa99b;padding-bottom:5px}.noteNav a:hover,.anchor:hover,.source:hover{color:var(--rust)}.noteSection{padding-top:92px;scroll-margin-top:-20px}.noteSection>h2{margin-bottom:34px;font-size:clamp(29px,3vw,48px)}.comparison{display:grid;grid-template-columns:53% 1fr;gap:clamp(24px,4.2vw,70px);align-items:center;border-top:1px solid var(--line);padding:44px 0}.comparison img,.wideprint img{width:100%;height:auto}.comparison h3{font-size:clamp(23px,2.2vw,36px);margin-bottom:14px}.comparison p,.noteText{font-size:16px;line-height:1.95;color:var(--soft);text-wrap:pretty}.comparison p+p{margin-top:12px}.comparison .label{font-size:13px;color:var(--rust);margin-bottom:14px;letter-spacing:.12em}.comparison .references{margin-top:18px}.references{display:flex;gap:11px 18px;flex-wrap:wrap}.references a,.anchor,.source{line-height:1.8;border-bottom:1px solid #aeb0a4;font-size:14px;overflow-wrap:anywhere}.references a[target]:after,.source:after{content:' ↗';font-size:.9em}.noteText strong{color:var(--ink)}.byPlace{background:#e8e8de;padding:clamp(22px,3.6vw,52px);display:grid;grid-template-columns:1fr 2.15fr;gap:5%;margin-bottom:42px}.byPlace select{min-width:0;max-width:100%;padding:8px 6px;border-bottom:1px solid #b2b5ac;font-size:16px}.byPlace small{display:block;color:var(--soft);margin-top:12px}.byPlace h3{font-size:27px;margin-bottom:12px}.byPlace .noteText{font-size:15px}.byPlace .references{margin-top:13px}.notes .manual summary{font-family:var(--serif);font-size:24px}.notes .manual summary span{display:inline-flex;align-items:baseline;gap:15px}.notes .manual summary small{font:14px var(--mono);color:var(--rust)}.referencesList{list-style:none;padding:0;margin:0}.referencesList li{padding:24px 0;display:grid;grid-template-columns:2.3em 1fr 1.55fr;gap:20px;border-top:1px solid var(--line);align-items:baseline}.referencesList .refid{font:13px var(--mono);color:var(--rust)}.referencesList .source{font-size:16px}.referencesList p{font-size:15px;line-height:1.92;color:var(--soft)}.referencesList p+p{margin-top:8px}.referencesList .more{margin-top:10px}.notes footer .folio{padding-top:44px}.attribution{font-size:14px;line-height:2;color:var(--soft)}.attribution a{text-decoration:underline;text-underline-offset:3px}.attribution p+p{margin-top:8px}
+@media(min-width:1600px){#photos{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:1080px){.hero{height:90svh}.front{gap:32px;flex-wrap:wrap}.lightpick{text-align:left}.lights button{padding:10px 13px}.facing{display:none}.leader>p{width:50%}.tile{aspect-ratio:1}.below{flex-wrap:wrap}.filters{gap:16px}.filters .rightFilter{order:-1}#photos{gap:25px 16px}.comparison{grid-template-columns:1fr 1fr}.vBottom .shortlinks{gap:18px}.byPlace{grid-template-columns:1fr 1.7fr}.notes .manual summary{font-size:21px}}
+@media(max-width:780px){.hero{height:88svh;min-height:580px;max-height:980px}.bar{gap:12px}.identity{gap:8px}.identity b{font-size:18px}.identity small{font-size:9px}.seal{width:33px;height:37px}nav{font-size:14px;gap:16px}.titleBox h1{font-size:clamp(59px,11vw,79px)}.front{align-items:flex-start;flex-direction:column;padding-bottom:72px;gap:24px}.landscape img{object-position:50% 53%}.frost{background:linear-gradient(180deg,#0c1c21a6,transparent 32%,#091a1d38 44%,#0a191cd9)}.eyebrow{font-size:12px}.leader,.cutline{align-items:flex-start;flex-direction:column}.leader{gap:16px}.leader>p,.notes .leader>p{width:100%;max-width:48em;font-size:15px}.over{margin-bottom:16px}.cutline{margin-top:16px;gap:8px}#cuts{width:100%;gap:23px}#cuts button{font-size:14px}#cuts button small{font-size:11px}.movie>i{font-size:11px;top:13px;right:13px}.movie>button{font-size:20px;width:57px}.choices{grid-template-columns:repeat(2,minmax(0,1fr))}.tile{aspect-ratio:1.2}.tile .caption>[data-icon]{width:28px;height:28px;font-size:13px}.tile strong{font-size:clamp(19px,3.4vw,25px)}.tile small{font-size:11px;letter-spacing:.04em}.below{gap:15px;margin:25px 0 38px}.rightFilter,.rightFilter label{flex:1}.rightFilter input{width:100%}.rightFilter label,.rightFilter select{font-size:14px}.filters{flex-direction:column;align-items:stretch;gap:19px;padding-bottom:16px}.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.chips button{font-size:14px;padding:8px 13px}.filecount{margin:13px 0 19px;font-size:12px}#photos{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}.meta{gap:7px;margin-top:7px}.meta b{font-size:14px}.meta small{font-size:11px}.tail{margin-top:36px;gap:12px}.foot{gap:10px;letter-spacing:0;font-size:11px;flex-wrap:wrap}.foot a{white-space:nowrap}.vBottom{flex-direction:column;align-items:stretch;gap:14px;padding:14px 5vw max(18px,env(safe-area-inset-bottom))}.vBottom h3{font-size:20px;margin-bottom:5px}.vBottom p{font-size:13px;max-height:7em;overflow:auto}.vBottom .shortlinks{gap:23px}.vBottom .pill{margin-left:auto}.vTop{gap:2px}.vTop #num{font-size:12px;min-width:56px}.vTop .lights button{gap:3px;font-size:12px;padding:8px 10px}.vTop .lights svg{display:none}.vTop>button,.vTop>a{width:34px;height:39px}.vTop>button svg,.vTop>a svg{width:20px;height:20px}.edge{width:36px;height:36px;top:42%}.edge svg{width:19px;height:19px}.comparison,.byPlace{grid-template-columns:1fr;gap:22px}.comparison{padding:28px 0}.comparison p,.noteText{font-size:15px}.noteSection{padding-top:67px}.referencesList li{grid-template-columns:2em 1fr;gap:9px;padding:20px 0}.referencesList li>div:last-child{grid-column:2}.referencesList p{font-size:14px}.noteNav{gap:12px 21px;font-size:14px}}
+@media(max-width:550px){.identity b{font-size:16px;letter-spacing:.06em}.identity small{letter-spacing:.27em;font-size:9px;margin-top:1px}.seal{width:28px;height:36px}nav{font-size:13px;gap:14px}.bar{padding-top:max(21px,env(safe-area-inset-top))}.hero{min-height:572px}.front{padding-bottom:67px;gap:21px}.titleBox h1{font-size:clamp(52px,13.2vw,69px);margin:.32em 0 .48em -.03em}.eyebrow{font-size:11px;letter-spacing:.15em}.actions{gap:9px}.pill{padding:12px 17px;min-height:45px;font-size:14px;gap:7px}.pill svg{width:18px;height:18px}.watch{font-size:13px;padding:10px 4px;gap:4px}.lights button{padding:9px 12px;gap:5px;font-size:12px}.lights button svg{width:15px;height:15px}.down{bottom:9px}.over{font-size:12px}.over span{font-size:11px}.folio{padding-top:56px;padding-bottom:65px}.tile{aspect-ratio: .84}.tile strong{font-size:18px}.tile .caption>[data-icon]{display:none}.tile .caption{left:8%;bottom:9%;gap:4px}.tile small{font-size:10px}.below>span{font-size:13px}summary{font-size:16px;padding:19px 0}.guideBody{font-size:14px}.tail,.foot{flex-wrap:wrap}.plainLink{font-size:14px}.hint{display:none}#photos .meta{flex-wrap:wrap;align-items:flex-start;gap:0;flex-direction:column}#photos .meta b{font-size:13px}.vTop{padding-left:3vw;padding-right:3vw}.vTop .lights button{padding:8px}.vTop>button,.vTop>a{width:29px}.vBottom .shortlinks{gap:20px}.vBottom .pill{font-size:13px;min-height:40px}.notes .bar{padding:19px var(--gutter)}.notes .leader{padding-top:48px}.byPlace h3{font-size:22px}.noteSection>h2{margin-bottom:24px}}
+@media(max-width:380px){:root{--gutter:16px}.identity{gap:5px}nav{font-size:12px;gap:11px}.vTop .lights button{padding:7px 6px;font-size:11px}.vTop #num{font-size:11px;min-width:48px}.actions .pill{padding:11px 14px;font-size:13px}.watch{font-size:12px}.lights button{padding:9px}.front{gap:20px}.hero{min-height:535px}.titleBox h1{letter-spacing:.05em}.below .pill{font-size:13px;padding:11px 14px}}
+@media(max-height:580px) and (orientation:landscape){.hero{height:100svh;min-height:345px}.bar{padding-top:14px}.front{flex-direction:row;gap:15px;align-items:flex-end;padding-bottom:8svh;flex-wrap:nowrap}.down{display:none}.titleBox h1{font-size:clamp(44px,6.7vw,58px);margin:.18em 0 .32em}.titleBox .pill,.titleBox .watch{font-size:13px;min-height:40px;padding:9px 14px}.titleBox .watch{display:none}.facing{display:none}.lights button{padding:9px 11px}.lights button svg{display:none}.vTop,.vBottom{padding:4px 4vw;flex-direction:row;align-items:center}.vBottom h3{font-size:16px;margin:0}.vBottom p{display:none}.vBottom .pill{min-height:34px;padding:6px 14px}.vBottom .shortlinks{gap:15px}.edge{top:50%}.vTop .lights button{font-size:12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;scroll-behavior:auto!important;transition-duration:.001ms!important}}
+.notes .noteSection+#align{padding-top:28px}.notes #find{padding-top:72px}#fitTabs{margin:27px 0 18px}.projection{position:relative;background-color:#deddd2}.projection img{display:block;width:100%;height:auto;aspect-ratio:1.5}.projection svg{position:absolute;inset:0;width:100%;height:100%}.metricLine{display:flex;align-items:center;flex-wrap:wrap;gap:10px 24px;margin:21px 0;font-size:14px}.metricLine button{background:var(--ink);color:var(--paper);padding:9px 21px;border-radius:25px}.metricLine a{margin-left:auto}.metricLine i{width:11px;height:11px;border-radius:50%;display:inline-block;margin-right:8px;vertical-align:baseline}.metricLine i.redDot{background:#e44522}.metricLine i.blueDot{background:#1687cb}.bodyText p+p,.noteText+.noteText{margin-top:15px}.bodyText{max-width:66em}.notes #list{margin-top:32px}.referencesList .more>p{margin-top:7px}.fitted .noteText{max-width:65em}
+@media(max-width:610px){.metricLine{gap:12px;font-size:12px}.metricLine button{padding:8px 13px}.metricLine a{font-size:12px;margin-left:0}.notes #find{padding-top:54px}.notes .noteSection+#align{padding-top:9px}}
+.landscape{z-index:0}.frost{z-index:1;pointer-events:none}.front,.down{z-index:2}.filters>div,#cuts,.rightFilter label{min-width:0}.filters>.chips,.filters>.rightFilter{max-width:100%}.filters .rightFilter{flex-shrink:0}
+@media(max-width:780px){.filters{flex-wrap:nowrap}.filters .rightFilter{flex:auto;width:100%}.rightFilter label{min-width:0}.rightFilter select{max-width:42%}}
+
+.projection{max-width:100%;margin:auto;--cut:50%;user-select:none}
+.projection svg{pointer-events:none}
+.projection.hasPhoto{touch-action:pan-y;cursor:ew-resize}
+.projection.dropping{outline:4px solid var(--ink)}
+.projection [hidden],.fitActions [hidden]{display:none}
+#referencePhoto{position:absolute;inset:0;height:100%;object-fit:contain;clip-path:inset(0 calc(100% - var(--cut)) 0 0);background:var(--ink)}
+#splitLine{position:absolute;top:0;bottom:0;left:var(--cut);width:2px;background:white;box-shadow:0 0 3px #1b312995;pointer-events:none}
+#splitLine::before{content:'‹  ›';white-space:pre;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:grid;place-content:center;width:44px;height:44px;font-size:19px;font-weight:bold;background:var(--paper);color:var(--ink);border-radius:50%;box-shadow:0 1px 7px #14221e40}
+.fitActions,.fitSlide{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px;font-size:14px}
+.fitActions{margin:0 0 23px}
+.fitActions button{border:1px solid #829087;border-radius:22px;padding:8px 17px}
+.fitActions button:hover{background:var(--ink);color:var(--paper)}
+.fitSlide{gap:10px;max-width:100%}
+.fitSlide input{width:clamp(60px,24vw,340px);max-width:35vw;accent-color:var(--ink)}
+#refInfo{opacity:.76}
+@media(max-width:580px){.fitActions{gap:12px 15px}.fitActions button{padding:8px 13px}.metricLine a{margin-left:0}.metricLine{gap:12px}}
+
+#viewer[open]{grid-template-columns:minmax(0,1fr)}
+.vTop,.vBottom,.vBottom>div{min-width:0}
+@media(max-width:380px) and (orientation:portrait){
+ .vTop{display:grid;grid-template-columns:1fr repeat(3,36px);grid-template-rows:38px auto;gap:3px 5px;padding:4px 4vw 10px}
+ .vTop #vLights{grid-column:1/-1;grid-row:2;justify-self:center;margin:0}
+ .vTop #vLights button{font-size:12px;padding:7px 13px}
+ .vTop>button,.vTop>a{justify-self:center;width:36px;height:37px}
+ .vBottom .shortlinks{gap:15px}
+}
+
+.downloads{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:38px}
+.downloads a{min-width:0}
+@media(max-width:670px){.downloads{grid-template-columns:1fr}}
+@media(min-width:800px){#cuts{scrollbar-width:thin}}
+#onLocation{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 22px;background:#162f2b;color:#f7f5e9}
+#onLocation[hidden],#placeLinks a[hidden]{display:none}
+#placeLine,#placeLinks,#placeLinks a{display:flex;align-items:center}
+#placeLine{min-width:0;gap:16px;flex-wrap:wrap}
+#placeLine strong{font:500 clamp(17px,1.46vw,23px)/1.45 var(--serif);letter-spacing:.04em}
+#placeLine small{color:#d1ddd6;font-size:13px}
+#inFrame{color:#f4c893;font:13px var(--mono);letter-spacing:.025em}
+#placeLinks{gap:24px;flex-shrink:0}
+#placeLinks a{cursor:pointer;gap:7px;font-size:14px;white-space:nowrap;min-height:34px}
+#placeLinks a:hover{color:#ffcd93}
+#placeLinks span{display:inline-flex}
+#placeLinks svg{width:19px;height:19px}
+@media(max-width:750px){
+ #onLocation{flex-direction:column;align-items:stretch;padding:15px 16px 8px;gap:8px}
+ #placeLine{gap:8px 11px}
+ #placeLine strong{font-size:16px}
+ #placeLine small,#inFrame{font-size:11px}
+ #placeLinks{border-top:1px solid #d7e8dd35;justify-content:space-between;padding-top:6px;gap:5px}
+ #placeLinks a{font-size:13px}
+}
+
+#weatherDesk{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(366px,1fr);margin:0 0 clamp(25px,3vw,53px);background:#112e29;color:#f7f4e7;isolation:isolate;border:1px solid #fff2}
+#weatherLens{position:relative;min-height:294px;overflow:hidden;background:linear-gradient(158deg,#627664,#112321)}
+#weatherLens img,#weatherLens:after{display:block;position:absolute;inset:0;height:100%;width:100%;object-fit:cover;transition:opacity .24s ease}
+#weatherLens:after{content:'';pointer-events:none;background:linear-gradient(0deg,#041b18de 0%,#041b1875 26%,transparent 62%)}
+#wxRead{position:absolute;z-index:1;left:clamp(20px,2.8vw,44px);bottom:clamp(20px,2.3vw,36px);right:18px;display:grid;gap:8px}
+#wxRead b{font:500 clamp(24px,2.2vw,34px)/1.3 'Songti SC','Noto Serif CJK SC',serif;letter-spacing:.05em}
+#wxRead span{font-size:14px;line-height:1.7}
+.wxPanel{padding:clamp(22px,2.8vw,48px);display:flex;flex-direction:column;justify-content:center;gap:24px;min-width:0}
+.wxTop,.wxGo,.wxWind{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wxTop strong{font:500 clamp(19px,1.7vw,28px)/1.3 'Songti SC','Noto Serif CJK SC',serif;letter-spacing:.04em}
+#restoreWx{font:inherit;font-size:12px;color:#ccd8c7;border-bottom:1px solid #ccd8c780;padding:4px 0}
+.wxScenarios{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+.wxScenarios button{color:#f8f6ee;white-space:nowrap;text-align:center;font:inherit;font-size:14px;line-height:1;padding:13px 0;border:1px solid #e7eddd40;background:transparent;letter-spacing:.06em;transition:background .15s}
+.wxScenarios button:hover{border-color:#e8e4d499}
+.wxScenarios button[aria-pressed="true"]{color:#13332b;background:#ebebdc}
+.wxWind{font-size:14px;white-space:nowrap}
+#wxSpeed{accent-color:#eeecda;flex:1;min-width:38px;width:30%;cursor:pointer}
+#wxReading{font-variant-numeric:tabular-nums;min-width:33px;text-align:right}
+#wxFrom{background:transparent;color:#f3f1de;border:1px solid #ffffff42;font-size:14px;border-radius:0;max-width:90px;padding:7px 4px}
+#wxFrom option{color:#102b22;background:#fff}
+.wxGo{flex-wrap:wrap;border-top:1px solid #fff2;padding-top:18px}
+.wxGo>span{font-size:12px;line-height:1.7;color:#cfdbce;flex:1;min-width:108px}
+#wxEnter{font-size:14px;white-space:nowrap;padding:12px 17px}
+@media(max-width:830px){#weatherDesk{grid-template-columns:minmax(0,1fr)}#weatherLens{width:100%;min-width:0;aspect-ratio:16/9;min-height:215px}.wxPanel{gap:17px;padding:22px 19px}}
+@media(max-width:405px){.wxPanel{padding:17px 13px}.wxWind{gap:7px}.wxScenarios button{font-size:13px;padding:10px 0}.wxGo{gap:8px}#wxEnter{font-size:13px;padding:10px 12px}.wxGo>span{font-size:11px}#wxRead span{font-size:12px}}
+#natureSwitch[hidden],#daylight[hidden],#weatherDesk[hidden]{display:none!important}
+#natureSwitch{display:flex;gap:30px;align-items:center;border-bottom:1px solid #edf5e336;margin-bottom:18px;scroll-margin-top:23px}
+#natureSwitch button{padding:5px 0 11px;color:#d0dfd7;letter-spacing:.075em;font-size:16px;font-weight:500;border-bottom:2px solid transparent;margin-bottom:-1px}
+#natureSwitch button:hover{color:white}
+#natureSwitch button[aria-pressed=true]{border-color:#ffca87;color:#ffdbac}
+#daylight{background:#102c26;border:1px solid #ffffff26;color:#f6f3e8;margin-bottom:clamp(25px,3vw,53px);padding:clamp(20px,2.25vw,37px);scroll-margin:14px}
+.seasonsTop,.seasonsBar,#sunViews{display:flex;align-items:center}
+.seasonsTop{justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:23px}
+.seasonsTop strong{font:500 clamp(19px,1.7vw,28px)/1.3 'Songti SC','Noto Serif CJK SC',serif;letter-spacing:.06em}
+#sunViews{gap:5px}
+#daylight button{border:1px solid #fafceb4a;font:inherit;color:inherit;font-size:14px;line-height:1.1;padding:10px 20px;text-align:center;white-space:nowrap}
+#daylight button:is(:hover,[aria-pressed=true]){background:#e5e9dd;color:#102c26}
+#seasonsGrid{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+#seasonsGrid a{display:block;position:relative;background:#334842;min-width:0;color:inherit;aspect-ratio:16/9;overflow:hidden}
+#seasonsGrid img{display:block;width:100%;height:100%;object-fit:cover}
+#seasonsGrid a:after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 68%,#081718ce)}
+#seasonsGrid span,#seasonsGrid b{position:absolute;z-index:1;bottom:6%;font-size:clamp(13px,1.1vw,17px);font-weight:500}
+#seasonsGrid span{left:4%;letter-spacing:.04em}
+#seasonsGrid b{right:4%;font-size:13px}
+#seasonsGrid a:hover b{text-decoration:underline}
+.seasonsBar{margin:24px 0 14px;gap:17px}
+.seasonsBar span,#hourMark{font-variant-numeric:tabular-nums}
+.seasonsBar span{font-size:13px;color:#bfd1c6}
+#hourMark{font-size:21px;min-width:66px}
+#civilMinute{accent-color:#f3e6c6;flex:1;width:30%;min-width:44px;cursor:pointer}
+#daylight p{color:#c6d2c8;font-size:14px;line-height:1.7;margin:0}
+@media(max-width:750px){#seasonsGrid{grid-template-columns:1fr}#daylight{padding:17px}#sunViews{width:100%}#sunViews button{flex:1;padding:9px 6px}.seasonsBar{gap:10px;margin:18px 0 11px}.seasonsBar span{display:none}#hourMark{font-size:17px;min-width:auto}.seasonsTop{margin-bottom:17px}#daylight p{font-size:13px}#daylight #sunAnim{padding:9px 12px}}
+
+#winds[hidden],#airPage[hidden],#airPin[hidden]{display:none!important}
+#winds{display:grid;grid-template-columns:minmax(0,1fr) minmax(360px,1fr);align-items:center;background:#102c26;border:1px solid #ffffff26;color:#f6f3e8;margin-bottom:clamp(25px,3vw,53px)}
+.airSheet{align-self:stretch;display:grid;place-items:center;background:#172f2c;padding:12px}
+#airPlan{width:min(100%,588px);position:relative;aspect-ratio:360/428;overflow:hidden;background:#ebe9d9}
+#airBack,#airTrace{position:absolute;inset:0;width:100%;height:100%;display:block;user-select:none}
+#airBack{opacity:.92}
+#airTrace{cursor:crosshair;touch-action:pan-y}
+#airTrace:focus-visible{outline-offset:-4px}
+#airPin{pointer-events:none;transform:translate(-50%,-50%);position:absolute;width:17px;height:17px;border-radius:50%;border:2px solid #fff9de;background:#b83f24;box-shadow:0 0 0 4px #984d395b,0 0 15px #173d3661}
+.airGuide{min-width:0;display:grid;gap:20px;padding:clamp(20px,2.4vw,40px);font-size:14px}
+.airTitle,#windReadout{display:flex;align-items:center;justify-content:space-between;gap:9px}
+.airTitle strong{font:500 clamp(22px,2vw,31px)/1.36 var(--serif)}
+#airMotion{color:#dddcc5;border-bottom:1px solid #cfdbce78;font-size:13px;line-height:2.2}
+#airTools{display:grid;grid-template-columns:auto minmax(70px,1fr) auto;row-gap:11px;column-gap:15px;align-items:center}
+#airTools input{height:27px;width:100%;min-width:0;accent-color:#ffd38f;cursor:pointer;margin:0}
+#airTools output{text-align:right;white-space:nowrap;color:#ffd592;font-variant-numeric:tabular-nums}
+#airTools select{color:inherit;border:1px solid #dde0cb59;background:#143a32;padding:7px 11px;font-size:14px;border-radius:6px;grid-column:2/-1;min-width:0}
+#windReadout{font-size:13px;color:#cedcce;border-top:1px solid #ffffff29;padding-top:16px;min-height:76px;gap:10px;flex-wrap:wrap}
+#windReadout output{display:block;font:400 clamp(18px,1.8vw,28px)/1.7 var(--serif);font-variant-numeric:tabular-nums;color:#f3f3e2}
+#windReadout div+div{text-align:right}#windReadout #airLocal{color:#ffdb9f}
+#airSpots{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+#airSpots button{border:1px solid #cedcce28;padding:8px 11px;display:flex;align-items:center;justify-content:space-between;gap:4px;font-size:13px;border-radius:4px}
+#airSpots button:hover{background:#fffffd0f}#airSpots button[aria-pressed=true]{color:#172d27;background:#f1e3be}
+#airSpots small{font-size:12px;font-family:var(--mono);opacity:.83}
+#airHow,.mapCredit{font-size:13px;color:#cfdbce;line-height:1.8;margin:0}
+.mapCredit{font-size:11px;opacity:.84}
+#airVisit{max-width:100%;font-size:14px}
+@media(max-width:820px){#winds{grid-template-columns:1fr}#airPlan{max-width:480px}.airGuide{gap:15px}.airSheet{padding:0}#airSpots button{font-size:12px;padding:7px}#windReadout{font-size:12px}#airTools{column-gap:12px}}
+@media(max-width:550px){#natureSwitch{justify-content:space-between;gap:4px}#natureSwitch button{font-size:14px;letter-spacing:.02em;white-space:nowrap}.airGuide{padding:16px}#airSpots small{font-size:11px}#airSpots button{letter-spacing:0;padding:8px 6px}.airSheet{display:block}#airTools output{font-size:12px}}
+@media(max-width:360px){#airSpots button{font-size:11px}#windReadout{font-size:11px}#windReadout output{font-size:16px}#airVisit{font-size:12px;padding:11px 13px}}
+</style></head>
+<body>
+<div id="top" class="hero">
+ <div class="landscape" id="scenery" aria-hidden="true"></div>
+ <div class="frost"></div>
+ <header class="bar">
+  <a class="identity" href="#top"><svg class="seal" viewBox="0 0 40 46" aria-hidden="true"><path d="M2 1 38 2 39 44 2 45Z" fill="#ad4636"/><path d="M4 3.7H36.3V42H4.3ZM10 9H30M8 15H32M20 18V20M7 20.5H33M12 23H28V27H12ZM8 38V30H32V38H29M15 33H25V37H15Z" fill="none" stroke="#ffeed3" stroke-width="1.75"/></svg>
+<span><b>洛阳二高</b><small>丰李校区 · 非官方</small></span></a>
+  <nav><a href="#film">短片</a><a href="#try">互动</a><a href="#album">图集</a><a href="建模依据.html">建模依据</a></nav>
+ </header>
+ <div class="front">
+  <div class="titleBox">
+   <p class="eyebrow">洛阳市第二高级中学　 /　 三维重建</p>
+   <h1>丰李校区</h1>
+   <div class="actions"><a class="pill solid" href="自由漫游.html"><span data-icon="walk"></span>自由漫游</a><a class="pill glass" id="enter360" href="全景校园/全景校园.html"><span data-icon="pano"></span>看全景</a><a class="watch" href="#film"><span data-icon="play"></span>看短片</a></div>
+  </div>
+  <div class="lightpick"><div class="facing">丰北路　/　北门上空</div><div id="period" class="lights" aria-label="切换封面光线"></div></div>
+ </div>
+ <div class="down"><a href="#film" aria-label="向下浏览"><span data-icon="down"></span></a></div>
+</div>
+<main>
+ <section class="folio" id="film">
+  <div class="leader">
+   <div><div class="over"><span>01</span> 校园短片</div><h2>风过丰李</h2></div>
+   <p>从清晨的楼顶俯冲到喷泉，穿过连桥，听一页书翻过。雨后去球馆和田径场，再看教学楼一层层亮起。下载 4K 原片后，可在播放器里选第二轨，只听环境声。<!--WATERBEGIN--><a href="建模依据.html#water" class="anchor" style="color:var(--rust);display:inline-block;border-bottom:1px solid currentColor">逐帧看喷泉与水波 ↗</a><!--WATEREND--></p>
+  </div>
+  <div class="movie">
+   <video id="movie" controls preload="none" playsinline aria-label="风过丰李，720p 三维短片" src="丰李校园.mp4"></video>
+   <button id="start" aria-label="播放短片"><span data-icon="play"></span></button>
+   <i id="clock">04:00　 /　 720p　 /　 24 fps</i>
+  </div>
+  <div id="onLocation" hidden>
+   <div id="placeLine"><span id="inFrame"></span><strong id="placeTitle"></strong><small id="filmLight"></small></div>
+   <div id="placeLinks"><a id="panHere"><span data-icon="pano"></span>环看四周</a><a id="walkHere"><span data-icon="walk"></span>从这里漫游</a></div>
+  </div>
+  <div class="cutline"><div id="cuts" aria-label="短片章节"></div><a href="https://github.com/YichengDraw/luoyang-no2-campus/releases/download/v1.0/campus-4k.mp4" class="plainLink" target="_blank" rel="noopener">下载 4K 原片 <span data-icon="out"></span></a></div>
+ </section>
+ <div class="experience" id="try"><section class="folio">
+  <div class="leader">
+   <div><div class="over"><span>02</span> 自由漫游</div><h2>走进校园</h2></div>
+   <p>共 111 个视角。按 <kbd>Y</kbd> 调风向和天气，<kbd>U</kbd> 改日照，<kbd>M</kbd> 看地图，<kbd>E</kbd> 操作物件。点击下图即可到达，触屏可用左下角摇杆和动作按钮。</p>
+  </div>
+  <div id="natureSwitch" hidden aria-label="选择体验">
+ <button type="button" id="rainPage" aria-controls="weatherDesk" aria-pressed="true">天气与风</button>
+ <button type="button" id="sunPage" aria-controls="daylight" aria-pressed="false">冬夏日照</button>
+ <button type="button" id="airPage" aria-controls="winds" aria-pressed="false" hidden>风向地图</button>
+</div>
+<section id="weatherDesk" aria-label="天气与风">
+ <div id="weatherLens">
+  <img id="weatherImage" alt="" decoding="async">
+  <div id="wxRead"><b id="wxPlace"></b><span id="wxText"></span></div>
+ </div>
+ <div class="wxPanel">
+  <div class="wxTop"><strong>选一种天气出发</strong><button id="restoreWx" type="button">恢复预设</button></div>
+  <div class="wxScenarios" id="wxScenarios"></div>
+  <div class="wxWind">
+    <label for="wxSpeed">风力</label><input id="wxSpeed" type="range" min="0" max="17" step="1" value="3">
+    <output id="wxReading" for="wxSpeed">3 级</output>
+    <select id="wxFrom" aria-label="来风方向"><option value="0">北风</option><option value="45">东北风</option><option value="90">东风</option><option value="135">东南风</option><option value="180">南风</option><option value="225">西南风</option><option value="270">西风</option><option value="315">西北风</option></select>
+  </div>
+  <div class="wxGo"><span>画面为预览，进场后按所选风力模拟。</span><a id="wxEnter" class="pill light">进入场景 <span data-icon="out"></span></a></div>
+ </div>
+</section>
+<section id="daylight" aria-label="冬夏日照" hidden>
+ <div class="seasonsTop">
+  <strong>同一时刻的校园</strong>
+  <div id="sunViews">
+   <button type="button" data-slot="class_teacher" aria-pressed="true">讲台</button>
+   <button type="button" data-slot="class_window" aria-pressed="false">窗边</button>
+   <button type="button" data-slot="teach_match" aria-pressed="false">教学楼</button>
+  </div>
+ </div>
+ <div id="seasonsGrid">
+  <a id="toSummer"><img id="seasonSummer" alt="夏季光影"><span>6 月 21 日</span><b>走进夏天 ↗</b></a>
+  <a id="toWinter"><img id="seasonWinter" alt="冬季光影"><span>12 月 22 日</span><b>走进冬天 ↗</b></a>
+ </div>
+ <div class="seasonsBar">
+  <button type="button" id="sunAnim" aria-pressed="false">播放</button>
+  <output id="hourMark" for="civilMinute">14:45</output>
+  <span>08:00</span>
+  <input aria-label="两张图的北京时间" id="civilMinute" type="range" min="480" max="1020" step="15" value="885">
+  <span>17:00</span>
+ </div>
+ <p>拖动时间，看看窗框的影子落在哪一排。两侧用同一台相机，按 2026 年洛阳的太阳位置模拟。点画面进入漫游，按 U 可改日期。</p>
+</section>
+
+<section id="winds" hidden aria-label="校园风向地图">
+ <div class="airSheet">
+  <div id="airPlan">
+   <img id="airBack" alt="校园平面，北门在下方" loading="lazy">
+   <canvas id="airTrace" width="1080" height="1284" tabindex="0" aria-label="点选图上位置或按方向键查看局部水平风速"></canvas>
+   <span id="airPin" hidden></span>
+  </div>
+ </div>
+ <div class="airGuide">
+  <div class="airTitle"><strong>风从哪里来</strong><button id="airMotion" aria-pressed="true">暂停流线</button></div>
+  <div id="airTools">
+   <label for="airGrade">风力</label><input id="airGrade" type="range" min="0" max="17" step="1" value="3"><output id="airGradeMark">3 级</output>
+   <label for="airFrom">来风</label><input id="airFrom" type="range" min="0" max="359" step="1" value="45"><output id="airFromMark">东北风</output>
+   <label for="airFloor">高度</label><select id="airFloor"><option value="0.6">0.6 米 · 水面上方</option><option value="1.6" selected>1.6 米 · 行人视高</option><option value="3.6">3.6 米</option><option value="6">6 米</option><option value="9.6">9.6 米</option><option value="14.4">14.4 米</option><option value="20.4">20.4 米</option><option value="28.8">28.8 米</option><option value="45.6">45.6 米 · 高空</option></select>
+  </div>
+  <div id="windReadout">
+   <div><div id="airStation">喷泉池畔</div><output id="airLocal">读取风场…</output></div>
+   <div><div>开阔地 10 米参考风速</div><output id="airReference">—</output></div>
+  </div>
+  <div id="airSpots" aria-label="风速对照地点"></div>
+  <p id="airHow">点击地图比较楼间和操场的风。短线沿气流方向移动，越快的区域颜色越暖。线条长度为便于观察做了缩放。数字表示该高度的平均水平风速，漫游中还会遇到阵风。</p>
+  <div class="wxGo"><span id="airWeather"></span><a id="airVisit" class="pill light">去池畔</a></div>
+  <div class="mapCredit">底图依据 © OpenStreetMap 贡献者，ODbL 1.0。方位和建筑尺寸有估算。</div>
+ </div>
+</section>
+
+
+  <div class="choices" id="activities"></div>
+  <div class="below"><div class="shortlinks"><a class="pill light" href="自由漫游.html?go=arrival"><span data-icon="walk"></span>从北门出发</a><a class="pill hair" href="自由漫游.html?go=tour"><span data-icon="tour"></span>自动导览</a></div><span>直接跳转时默认静音，点右上角的声音图标开启。</span></div>
+  <div class="manual">
+<details><summary>移动、找路和拍照</summary><div class="guideBody">
+ <p><strong>走路</strong>　<kbd>W A S D</kbd> 移动，按住 <kbd>Shift</kbd> 跑，空格跳。拖动画面或用方向键转头。双击画面或按 <kbd>L</kbd> 锁定鼠标，<kbd>Esc</kbd> 释放。触屏推左下角摇杆，推到边缘快跑，右手滑动看四周。</p>
+ <p><strong>找路</strong>　按 <kbd>M</kbd> 或点小地图。选地名直接到达，选「步行」就能跟箭头走。途中对准关着的门按 <kbd>E</kbd> 开门，遇到楼梯留意楼层提示。空中路线从北门开始。按 <kbd>F</kbd> 起飞或落地，空格上升，<kbd>C</kbd> 下降。飞行可穿过墙体。</p>
+ <p><strong>取景</strong>　滚轮或双指缩放，按住右键临时拉近。按 <kbd>V</kbd> 换天色，按 <kbd>P</kbd> 隐藏操作界面。按 <kbd>K</kbd> 或在设置里点「拍照」保存干净的 PNG 图片。</p>
+ <p><strong>摄影</strong>　按 <kbd>I</kbd> 进入取景器，选择画幅、焦距和光圈，点一下要拍清楚的地方对焦。最长边可选 3840 像素。用设置里的「摄影」也能进入。</p>
+ <p><strong>日照</strong>　按 <kbd>U</kbd> 或在设置的「天色」栏点「日照」。选冬季或夏季，拖动曲线看太阳的位置。点「播放至日落」可让影子沿课桌移动，日出到日落约需 40 秒。收起面板会停在当前时刻。时间采用北京时间。</p>
+ <p><strong>归位</strong>　按 <kbd>H</kbd> 或点右上角设置，可调整画质、声音和小地图。按 <kbd>R</kbd> 可放回手中物件，或把附近的球放回原位。找不到路时可以在地图里重新选地点。</p>
+</div></details>
+<details><summary>风、雨、雪和水面</summary><div class="guideBody">
+ <p><strong>风和天气</strong>　按 <kbd>Y</kbd> 或在设置里打开「天气与风」。从晴朗到风雪共有 12 个预设。拖动风向盘选择来风，滑动风级从 0 调到 17。站到建筑迎风面或桥下，比较面板显示的当地风速。室内暂未模拟通风。</p>
+ <p><strong>喷泉</strong>　从地图选水池，依次试静风、和风、疾风。靠近池边操作开关，观察水柱下落和波纹扩散。大雨时转向教室窗边，看水滴附着、合并、流下。风雪时到操场走一圈，回头看积雪上的脚印。</p>
+ <p><strong>实验室</strong>　前往三联水龙头，对准彩色阀门按 <kbd>E</kbd> 操作，再关上看末端滴水。宿舍样板间和水吧也有能操作的水龙头。</p>
+ <p><strong>沙盘</strong>　在学生成长中心对准沙盘按 <kbd>E</kbd>，选择摆件或整理沙面。放大时可看到沙粒顺坡滑动，退出时按 <kbd>Esc</kbd>。</p>
+</div></details>
+<details><summary>教室、展品和板书</summary><div class="guideBody">
+ <p><strong>黑板</strong>　对准大屏两侧的黑板，按 <kbd>E</kbd> 或点动作按钮。拖动写字，数字键 <kbd>1</kbd> 到 <kbd>4</kbd> 选粉笔，<kbd>B</kbd> 用板擦，左右箭头换板，<kbd>⌘ / Ctrl Z</kbd> 撤销。点「完成」离开。笔迹在本次漫游期间保留，刷新前可按 <kbd>K</kbd> 留图。</p>
+ <p><strong>课间</strong>　试着坐下、开关灯、拿起一本书。站到窗边，对准中间窗扇按 <kbd>E</kbd> 推开或合上。对准大屏连续按 <kbd>E</kbd> 翻页。拿起课本或三彩后，按 <kbd>J</kbd> 或点「近看」，拖动旋转，滚轮放大。再按一次返回，按 <kbd>E</kbd> 放下。</p>
+ <p><strong>翻书</strong>　地图里选「手边的课本」。拿起蓝色课本，按 <kbd>J</kbd> 近看，再按 <kbd>B</kbd> 翻开，用左右箭头或拖动纸页阅读。竖屏可以切换正文和配图。读完按 <kbd>R</kbd> 把课本放回桌上。</p>
+ <p><strong>班牌</strong>　到求真楼的「电子班牌」，对准教室门外的屏幕按 <kbd>E</kbd>。打开示例课表，再按一次返回走廊。</p>
+ <p><strong>卫星课堂</strong>　拿起手电，移动视角让光斑照到蓝黑色电池板上。把光束移向边缘，观察小风扇转速的变化。再按 <kbd>E</kbd> 放回手电。</p>
+ <p><strong>齿轮和磁盘</strong>　到「内摆线齿轮」按 <kbd>E</kbd> 转动摇柄，看偏心的笔沿着纸面留下轨迹。转向左边的半球罩，启动磁盘后再松开，观察钢球怎样靠惯性继续滚动。</p>
+ <p><strong>电路</strong>　地图里选「串联电路」，对准刀闸按 <kbd>E</kbd>。两灯串联在 6 伏电源上，每灯按 10 欧姆计算。合闸后看表针，稳定时电流为 0.30 安。</p>
+ <p><strong>显微镜</strong>　选「显微观察」按 <kbd>E</kbd>。拖动载玻片，注意目镜里图像的移动方向。滚轮或滑块调焦，点物镜或按 <kbd>1</kbd>、<kbd>2</kbd>、<kbd>3</kbd> 换倍率。按 <kbd>K</kbd> 保存模拟观察图。</p>
+ <p><strong>钢琴</strong>　到「琴台」对准琴键按 <kbd>E</kbd>。用鼠标或多指触摸琴键，也可以按画面提示的字母。按 <kbd>Z</kbd>、<kbd>X</kbd> 移动音区，按住 <kbd>空格</kbd> 延音，按 <kbd>Shift</kbd> 加重力度。按 <kbd>Esc</kbd> 退出。</p>
+ <p><strong>录播台</strong>　选「观摩室」，左屏看讲台、右屏看全班。对准中间的小屏按 <kbd>E</kbd>，切换两台虚拟相机的实时画面。</p>
+ <p><strong>盥洗区</strong>　进六人间尽头的阳台，对准水龙头的手柄按 <kbd>E</kbd>。两个手柄可以分开控制，关水后会有几滴余水落下。教师发展中心水吧也有水龙头，旁边的书可以拿起近看。</p>
+ <p><strong>展厅</strong>　对准地球仪连续按 <kbd>E</kbd> 加速。靠近牛顿摆，对准一端，按 <kbd>E</kbd> 拉起一颗钢球，用 <kbd>Shift E</kbd> 同时拉起两颗。</p>
+</div></details>
+<details><summary>骑车、打球和跑步计时</summary><div class="guideBody">
+ <p><strong>自行车</strong>　按 <kbd>E</kbd> 上下车，用方向控制蹬车和转弯，空格刹车，<kbd>B</kbd> 响铃。触屏使用摇杆、刹车和车铃按钮。</p>
+ <p><strong>篮球与足球</strong>　拿起篮球面向篮筐，按住鼠标左键、<kbd>T</kbd> 或「投」蓄力，松开出手。离篮筐约 2 到 11 米时按 <kbd>J</kbd> 可辅助投篮。靠近地上的足球，空手面向球门，按 <kbd>J</kbd> 射门。手动投球时，按住 <kbd>Z</kbd> 或 <kbd>X</kbd> 再松手可加左旋或右旋。触屏按住「投」左右滑动，滑得越远，侧旋越快。篮球穿网、足球触网时，能看到绳网随撞击拉开再回弹。</p>
+ <p><strong>乒乓球</strong>　去体育馆二层。靠近球桌开始对打，移动鼠标或滑动控制球拍，点画面或按空格发球和加力。按 <kbd>E</kbd> 退出。</p>
+ <p><strong>跑道</strong>　到蓝色跑道点「预备」。百米练习可朝初始方向直跑。按箭头去百米起点可反向跑回终点。400 米按分道错位起跑，沿自己的道跑满一圈。跨线开始计时，逆行或出道会取消，成绩取场景中的模拟时间。</p>
+</div></details>
+<details><summary>全景怎么看</summary><div class="guideBody">
+ <p><strong>全景校园</strong>　拖动环视，用滚轮或双指缩放。点左右箭头切换观察点，按 <kbd>T</kbd> 选路线，按 <kbd>B</kbd> 复制当前视角的本机地址。全景和自由漫游分开运行，可分别查看同一位置的离线渲染和实时场景。</p>
+ <p><strong>本地打开</strong>　用支持 WebGL 2 的桌面浏览器打开。移动文件时请一起保留「全景校园」里的「全景数据」和「校园图集」里的图片。性能有限时，可先看视频和图集。</p>
+</div></details>
+</div>
+
+ </section></div>
+ <section class="folio archive" id="album">
+  <div class="leader">
+   <div><div class="over"><span>03</span> 校园图集</div><h2>光线与空间</h2></div>
+   <p>111 个取景位置，241 张 1600 像素宽 渲染图。点开照片放大细节，有多种天色的地方可以切换对照。</p>
+  </div>
+  <div class="filters">
+   <div id="areas" class="chips" aria-label="按区域查看"></div>
+   <div class="rightFilter">
+    <label><span data-icon="search"></span><input type="search" id="search" placeholder="找一个地方" aria-label="按地点或细节查找"></label>
+    <select id="selectLight" aria-label="筛选光线"><option value="all">全部天色</option></select>
+   </div>
+  </div>
+  <div class="filecount"><span id="matches" aria-live="polite"></span><span class="hint">点击图片放大</span></div>
+  <div id="photos"></div>
+  <div class="tail"><a class="pill dark" href="全景校园/全景校园.html"><span data-icon="pano"></span>浏览 444 幅 2.5K 全景</a><a class="plainLink" href="#album">返回筛选 <span data-icon="up"></span></a></div>
+ </section>
+</main>
+<footer><div class="folio">
+ <div class="leader">
+  <div><div class="over"><span>04</span> 资料与工程</div><h2>从照片到模型</h2></div>
+  <p>校区轮廓依据公开总图和航拍，建筑按多角度照片调整。缺少实拍的房间、家具和设备参考采购规格或作示意。人物从略，操作与声景均为模拟。</p>
+ </div>
+ <div class="downloads"><a href="https://github.com/YichengDraw/luoyang-no2-campus">GitHub 开源仓库 ↗</a><a href="建模依据.html">建模依据与实景出处 <span data-icon="next"></span></a><a href="https://github.com/YichengDraw/luoyang-no2-campus/releases/download/v1.0/campus.blend" download>可编辑 Blender 场景 <span data-icon="save"></span></a><a href="https://github.com/YichengDraw/luoyang-no2-campus/releases/download/v1.0/campus-source.zip" download>源码、素材与运镜脚本 <span data-icon="save"></span></a><a href="https://github.com/YichengDraw/luoyang-no2-campus/releases/download/v1.0/fountain.zip" download>喷泉慢镜 · 84 帧三维水景 <span data-icon="save"></span></a></div>
+ <div class="foot"><span>洛阳市第二高级中学　·　丰李校区　 /　 2026.12</span><a href="#top">回到顶部 ↑</a></div>
+</div></footer>
+<dialog id="viewer" aria-label="查看大图">
+ <div class="vTop"><div id="num"></div><div id="vLights" class="lights"></div><button title="放大或还原" id="zoom" aria-label="放大或还原"><span data-icon="zoom"></span></button><a id="raw" target="_blank" rel="noopener" title="查看原图" aria-label="查看原图"><span data-icon="out"></span></a><button title="关闭" id="close" aria-label="关闭"><span data-icon="close"></span></button></div>
+ <div id="stage"><img id="full" alt="" draggable="false"></div>
+ <button id="prev" class="edge" title="上一张" aria-label="上一张"><span data-icon="prev"></span></button><button id="next" class="edge" title="下一张" aria-label="下一张"><span data-icon="next"></span></button>
+ <div class="vBottom"><div><h3 id="name"></h3><p id="note"></p></div>
+  <div class="shortlinks"><a id="vSource" class="plainLink">依据</a><a id="vGo" class="plainLink">漫游</a><a id="vSphere" class="pill glass"><span data-icon="pano"></span>全景</a></div>
+ </div>
+</dialog>
+<script>const C={"views":[{"id":"gate","title":"北门","area":"丰北路","note":"金属字的轮廓取自校门实景。沿着石墙向右，就能走到校门。","mode":"walk","n":1,"file":{"day":"校园图集/晴昼/01-北门.jpg","gold":"校园图集/斜阳/01-北门.jpg"}},{"id":"gate_drone","title":"正门与中轴","area":"北门上空","note":"校门、三组连桥与教学楼的相对位置按建成时的高位照片校正。","mode":"fly","n":2,"file":{"day":"校园图集/晴昼/02-正门与中轴.jpg","gold":"校园图集/斜阳/02-正门与中轴.jpg","blue":"校园图集/暮蓝/02-正门与中轴.jpg","rain":"校园图集/雨后/02-正门与中轴.jpg"}},{"id":"gate_wide","title":"门前广场","area":"北门上空","note":"门前广场、接待亭和连桥。","mode":"fly","n":3,"file":{"day":"校园图集/晴昼/03-门前广场.jpg","gold":"校园图集/斜阳/03-门前广场.jpg","blue":"校园图集/暮蓝/03-门前广场.jpg","rain":"校园图集/雨后/03-门前广场.jpg"}},{"id":"arrival","title":"走进校园","area":"北门","note":"靠近可推开移门，穿过门廊到喷泉，再沿中轴步行。","mode":"walk","n":4,"file":{"day":"校园图集/晴昼/04-走进校园.jpg","blue":"校园图集/暮蓝/04-走进校园.jpg","rain":"校园图集/雨后/04-走进校园.jpg"}},{"id":"name","title":"校名墙","area":"丰北路","note":"九个金属字按照片校正透视后描摹。旁边的球形路障为实景可见细节。","mode":"walk","n":5,"file":{"day":"校园图集/晴昼/05-校名墙.jpg","gold":"校园图集/斜阳/05-校名墙.jpg","blue":"校园图集/暮蓝/05-校名墙.jpg","rain":"校园图集/雨后/05-校名墙.jpg"}},{"id":"wall","title":"校名与门廊","area":"丰北路","note":"校名墙和悬臂挑檐的低机位视角，按北门近照估计。","mode":"fly","n":6,"file":{"day":"校园图集/晴昼/06-校名与门廊.jpg","gold":"校园图集/斜阳/06-校名与门廊.jpg","blue":"校园图集/暮蓝/06-校名与门廊.jpg","rain":"校园图集/雨后/06-校名与门廊.jpg"}},{"id":"bridge","title":"连桥上","area":"三层连廊","note":"沿桥走到两端，可以进入教学区或厚德楼。","mode":"walk","n":7,"file":{"day":"校园图集/晴昼/07-连桥上.jpg","gold":"校园图集/斜阳/07-连桥上.jpg","blue":"校园图集/暮蓝/07-连桥上.jpg","rain":"校园图集/雨后/07-连桥上.jpg"}},{"id":"axis","title":"桥下树影","area":"校园中轴","note":"架空层和两层连桥围合出三段树荫步道。沿中间石带向前可到生活区。","mode":"walk","n":8,"file":{"day":"校园图集/晴昼/08-桥下树影.jpg","gold":"校园图集/斜阳/08-桥下树影.jpg","blue":"校园图集/暮蓝/08-桥下树影.jpg","rain":"校园图集/雨后/08-桥下树影.jpg"}},{"id":"aerial_axis","title":"三组连桥","area":"中轴上方","note":"实景照片能看清三组双层连廊、两侧绿化带和教学组团。","mode":"fly","n":9,"file":{"day":"校园图集/晴昼/09-三组连桥.jpg","gold":"校园图集/斜阳/09-三组连桥.jpg","blue":"校园图集/暮蓝/09-三组连桥.jpg","rain":"校园图集/雨后/09-三组连桥.jpg"}},{"id":"motto","title":"厚德求真  向善臻美","area":"迎宾广场","note":"倾斜的白面立体字、铜色校名和后方办学理念墙分别来自不同角度的照片。","mode":"walk","n":10,"file":{"day":"校园图集/晴昼/10-厚德求真向善臻美.jpg","gold":"校园图集/斜阳/10-厚德求真向善臻美.jpg","blue":"校园图集/暮蓝/10-厚德求真向善臻美.jpg","rain":"校园图集/雨后/10-厚德求真向善臻美.jpg"}},{"id":"returning","title":"从南向北","area":"生活区上空","note":"沿运动场和生活区望向教学楼。周边村落、绿地和住宅楼只表示大致分布。","mode":"fly","n":11,"file":{"day":"校园图集/晴昼/11-从南向北.jpg","gold":"校园图集/斜阳/11-从南向北.jpg","blue":"校园图集/暮蓝/11-从南向北.jpg"}},{"id":"overall","title":"校园鸟瞰","area":"全校","note":"北门在左侧，教学区、资源中心、生活区和运动场依次展开。建筑尺寸按公开资料估算。","mode":"fly","n":12,"file":{"day":"校园图集/晴昼/12-校园鸟瞰.jpg","gold":"校园图集/斜阳/12-校园鸟瞰.jpg","blue":"校园图集/暮蓝/12-校园鸟瞰.jpg"}},{"id":"roofs","title":"丰李校区","area":"北门上空","note":"屋面、庭院和两层相连的步行平台按开学时的高位照片重建。","mode":"fly","n":13,"file":{"day":"校园图集/晴昼/13-丰李校区.jpg","gold":"校园图集/斜阳/13-丰李校区.jpg","blue":"校园图集/暮蓝/13-丰李校区.jpg"}},{"id":"teach_open","title":"求真楼 · 架空层","area":"求真楼","note":"底层架空和圆柱见开学航拍。座凳、自习桌和展板按交流用途布置。","mode":"walk","n":14,"file":{"day":"校园图集/晴昼/14-求真楼架空层.jpg","gold":"校园图集/斜阳/14-求真楼架空层.jpg","blue":"校园图集/暮蓝/14-求真楼架空层.jpg","rain":"校园图集/雨后/14-求真楼架空层.jpg"}},{"id":"class_front","title":"求真楼 · 教室后排","area":"求真楼","note":"双侧黑板、中央大屏与成排吊灯参照开学时的教室实拍。书本和板书为场景设计。","mode":"walk","n":15,"file":{"day":"校园图集/晴昼/15-求真楼教室后排.jpg","gold":"校园图集/斜阳/15-求真楼教室后排.jpg","blue":"校园图集/暮蓝/15-求真楼教室后排.jpg"}},{"id":"class_desk","title":"求真楼 · 课桌旁","area":"求真楼","note":"从过道看书斗、灰色包边、吊杆灯和窗侧采光。","mode":"walk","n":16,"file":{"day":"校园图集/晴昼/16-求真楼课桌旁.jpg","gold":"校园图集/斜阳/16-求真楼课桌旁.jpg"}},{"id":"class_notes","title":"求真楼 · 桌上笔记","area":"求真楼","note":"纸张和课本封面是原创的课堂示意，笔记内容和这节物理课的板书对应。","mode":"walk","n":17,"file":{"day":"校园图集/晴昼/17-求真楼桌上笔记.jpg","gold":"校园图集/斜阳/17-求真楼桌上笔记.jpg"}},{"id":"class_teacher","title":"求真楼 · 讲台","area":"求真楼","note":"回望课桌与后墙，班级展示内容参考校方公开的生涯规划主题。","mode":"walk","n":18,"file":{"day":"校园图集/晴昼/18-求真楼讲台.jpg","gold":"校园图集/斜阳/18-求真楼讲台.jpg","blue":"校园图集/暮蓝/18-求真楼讲台.jpg","rain":"校园图集/雨后/18-求真楼讲台.jpg"}},{"id":"class_window","title":"求真楼 · 窗边","area":"求真楼","note":"开学照片中的三段滑窗、空调和升降桌椅。","mode":"walk","n":19,"file":{"day":"校园图集/晴昼/19-求真楼窗边.jpg","gold":"校园图集/斜阳/19-求真楼窗边.jpg","rain":"校园图集/雨后/19-求真楼窗边.jpg"}},{"id":"teach_corridor","title":"求真楼 · 三层内廊","area":"求真楼","note":"从露天连廊走进三层内廊，沿途有电子班牌和教室前后门。三栋教学楼铺设卷材见 2024 年成交公示。三层的铺设范围和颜色为推测。","mode":"walk","n":20,"file":{"day":"校园图集/晴昼/20-求真楼三层内廊.jpg","gold":"校园图集/斜阳/20-求真楼三层内廊.jpg","blue":"校园图集/暮蓝/20-求真楼三层内廊.jpg","rain":"校园图集/雨后/20-求真楼三层内廊.jpg"}},{"id":"teach_steps","title":"求真楼 · 折返楼梯","area":"求真楼","note":"每层在室外平台折返，白色外挡板顺着台阶起伏。","mode":"walk","n":21,"file":{"day":"校园图集/晴昼/21-求真楼折返楼梯.jpg"}},{"id":"teach_loggia","title":"向善楼 · 二层连廊","area":"向善楼","note":"架空层上留出贯通的步行通道，朝南可见庭院。","mode":"walk","n":22,"file":{"day":"校园图集/晴昼/22-向善楼二层连廊.jpg","gold":"校园图集/斜阳/22-向善楼二层连廊.jpg","rain":"校园图集/雨后/22-向善楼二层连廊.jpg"}},{"id":"class_south","title":"臻美楼 · 南窗","area":"臻美楼","note":"从高层教室向南看宿舍组团。","mode":"walk","n":23,"file":{"day":"校园图集/晴昼/23-臻美楼南窗.jpg","gold":"校园图集/斜阳/23-臻美楼南窗.jpg","blue":"校园图集/暮蓝/23-臻美楼南窗.jpg","rain":"校园图集/雨后/23-臻美楼南窗.jpg"}},{"id":"prep","title":"第三备课室","area":"教师发展中心","note":"前墙大屏、备课三思墙饰和长桌参考 2026 年 9 月 21 日政治组教研实景。房间设在厚德楼二层，具体楼层和窗边布置为推测。","mode":"walk","n":24,"file":{"day":"校园图集/晴昼/24-第三备课室.jpg"}},{"id":"purpose","title":"办学理念墙","area":"求真楼入口","note":"校名下方的办学宗旨、办学理念和管理理念依照正面照片重绘。云纹、书页和星形取自墙上的装饰。","mode":"walk","n":25,"file":{"day":"校园图集/晴昼/25-办学理念墙.jpg"}},{"id":"teach_match","title":"教学楼 · 南侧实景视角","area":"连廊上空","note":"从南侧看三栋教学楼，观察纵深方向上重复的窗带、挑檐与露台。机位按校方实景估计。","mode":"fly","n":26,"file":{"day":"校园图集/晴昼/26-教学楼南侧实景视角.jpg","gold":"校园图集/斜阳/26-教学楼南侧实景视角.jpg","blue":"校园图集/暮蓝/26-教学楼南侧实景视角.jpg","rain":"校园图集/雨后/26-教学楼南侧实景视角.jpg"}},{"id":"teach_bridge","title":"教学楼 · 三层平台","area":"求真楼与向善楼之间","note":"架空圆柱、连续窗带、窗侧百叶和金属栏杆均参考校方实景。","mode":"walk","n":27,"file":{"day":"校园图集/晴昼/27-教学楼三层平台.jpg","gold":"校园图集/斜阳/27-教学楼三层平台.jpg","blue":"校园图集/暮蓝/27-教学楼三层平台.jpg","rain":"校园图集/雨后/27-教学楼三层平台.jpg"}},{"id":"teach_terrace","title":"三层露台 · 课间","area":"求真楼","note":"蓝底楼号、折返梯和走台接在同一组横向和纵向连廊上。","mode":"walk","n":28,"file":{"day":"校园图集/晴昼/28-三层露台课间.jpg"}},{"id":"teach_ground","title":"求真楼 · 入口","area":"教学区","note":"首层可以穿行，西侧上方两条连廊接入校园主轴。","mode":"walk","n":29,"file":{"day":"校园图集/晴昼/29-求真楼入口.jpg"}},{"id":"teach_court","title":"向善楼 · 庭院","area":"向善楼与臻美楼之间","note":"教学楼南立面按横向窗带和深挑檐复原。院内绿化根据公开资料估计。","mode":"walk","n":30,"file":{"day":"校园图集/晴昼/30-向善楼庭院.jpg"}},{"id":"teach_oblique","title":"三栋教学楼","area":"教学区上空","note":"从南侧回看臻美、向善、求真三栋教学楼，左前方接校园中轴。","mode":"fly","n":31,"file":{"day":"校园图集/晴昼/31-三栋教学楼.jpg","gold":"校园图集/斜阳/31-三栋教学楼.jpg","blue":"校园图集/暮蓝/31-三栋教学楼.jpg","rain":"校园图集/雨后/31-三栋教学楼.jpg"}},{"id":"houde","title":"厚德楼门厅","area":"厚德楼","note":"北立面、绿色楼梯间和楼名见校园照片。高窗、木地板和蓝字参考 2026 年校际交流实景，门厅位置与其他陈设为推定。","mode":"walk","n":32,"file":{"day":"校园图集/晴昼/32-厚德楼门厅.jpg"}},{"id":"meeting","title":"三层会议室","area":"厚德楼","note":"大屏、麦克风、顶灯参照 2026 年交流实拍。桌椅和茶水柜按丰李学校大会议室采购规格绘制，楼层与摆法为推测。","mode":"walk","n":33,"file":{"day":"校园图集/晴昼/33-三层会议室.jpg"}},{"id":"gallery","title":"二楼星空回廊","area":"陈冬科技馆","note":"二层金属细栏、通高空间和悬挂天体见于参观照片，采光顶轮廓参考建成航拍。","mode":"walk","n":34,"file":{"day":"校园图集/晴昼/34-二楼星空回廊.jpg"}},{"id":"lab_entry","title":"科技馆内院","area":"资源中心","note":"门头、四级台阶、金属字与浅色窗带取自校园活动实景。","mode":"walk","n":35,"file":{"day":"校园图集/晴昼/35-科技馆内院.jpg","gold":"校园图集/斜阳/35-科技馆内院.jpg","blue":"校园图集/暮蓝/35-科技馆内院.jpg","rain":"校园图集/雨后/35-科技馆内院.jpg"}},{"id":"maker","title":"卫星创客教室","area":"陈冬科技馆","note":"蓝色墙板、条形吊顶、白蓝火箭模型、卫星套装和桌面实验按 2024、2026 年参观照片搭建。","mode":"walk","n":36,"file":{"day":"校园图集/晴昼/36-卫星创客教室.jpg"}},{"id":"cradle","title":"牛顿摆","area":"陈冬科技馆","note":"学校报道提及力学实验。这里用六球牛顿摆演示碰撞和动量传递，装置形制按用途设计。","mode":"walk","n":37,"file":{"day":"校园图集/晴昼/37-牛顿摆.jpg"}},{"id":"globe","title":"地球仪","area":"陈冬科技馆","note":"地球仪按航天展陈用途补建。海岸线依据 Natural Earth，转轴倾斜约 23.44°。","mode":"walk","n":38,"file":{"day":"校园图集/晴昼/38-地球仪.jpg","gold":"校园图集/斜阳/38-地球仪.jpg","blue":"校园图集/暮蓝/38-地球仪.jpg"}},{"id":"museum","title":"陈冬科技馆中庭","area":"陈冬科技馆","note":"展墙、悬吊行星、卫星与展柜参考校方参观照片。空间站模型、展品间距和部分装饰为推测。","mode":"walk","n":39,"file":{"day":"校园图集/晴昼/39-陈冬科技馆中庭.jpg","gold":"校园图集/斜阳/39-陈冬科技馆中庭.jpg","blue":"校园图集/暮蓝/39-陈冬科技馆中庭.jpg"}},{"id":"vitrines","title":"航天足迹展","area":"陈冬科技馆","note":"蓝色立体字、四栏展板和橙色底座依据公开实景，柜中藏品按航天主题设计。","mode":"walk","n":40,"file":{"day":"校园图集/晴昼/40-航天足迹展.jpg"}},{"id":"orbit","title":"天和与群星","area":"陈冬科技馆","note":"借悬吊模型俯看卫星与天体。模型采用展示比例。","mode":"walk","n":41,"file":{"day":"校园图集/晴昼/41-天和与群星.jpg"}},{"id":"reading","title":"读书会","area":"资源中心","note":"藤编椅、书架上的团扇和紫花、银色圆柱、木格屏风与窗边盆栽见校方活动照。房间位置、书名及装饰图案为推定。","mode":"walk","n":42,"file":{"day":"校园图集/晴昼/42-读书会.jpg","gold":"校园图集/斜阳/42-读书会.jpg","blue":"校园图集/暮蓝/42-读书会.jpg"}},{"id":"art_court","title":"资源中心内院","area":"资源中心","note":"由建筑设计鸟瞰和校园平面推定内院、外廊与阅览空间。","mode":"walk","n":43,"file":{"day":"校园图集/晴昼/43-资源中心内院.jpg","gold":"校园图集/斜阳/43-资源中心内院.jpg"}},{"id":"music","title":"音乐教室","area":"艺术楼","note":"音乐教室按艺术教学用途设置。可从两侧踏上木台、坐上琴凳或弹琴。房间位置与陈设按空间推测。","mode":"walk","n":44,"file":{"day":"校园图集/晴昼/44-音乐教室.jpg","gold":"校园图集/斜阳/44-音乐教室.jpg","blue":"校园图集/暮蓝/44-音乐教室.jpg"}},{"id":"laboratory","title":"物理实验室","area":"资源中心","note":"黑色陶瓷台面、四脚圆凳和吊装电源依照丰李学校采购文件。房间位置、仪表和电路教具按教学用途设计。","mode":"walk","n":45,"file":{"day":"校园图集/晴昼/45-物理实验室.jpg","gold":"校园图集/斜阳/45-物理实验室.jpg"}},{"id":"stacks","title":"阅览室书库","area":"资源中心","note":"白橡木长桌、白圆桌、黑白椅、书柜和带坐垫的阅读台阶依据丰李学校采购文件。房间位置与摆法为推测。","mode":"walk","n":46,"file":{"day":"校园图集/晴昼/46-阅览室书库.jpg","gold":"校园图集/斜阳/46-阅览室书库.jpg"}},{"id":"sancai","title":"三彩陶艺","area":"艺术楼","note":"省教育厅公示与校际交流报道均提到三彩陶艺社团。小口瓶、花纹罐和花口盘为原创造型，展柜设在三层画室，位置与作品按社团活动推测。","mode":"walk","n":47,"file":{"day":"校园图集/晴昼/47-三彩陶艺.jpg","gold":"校园图集/斜阳/47-三彩陶艺.jpg"}},{"id":"atelier","title":"天窗下的画室","area":"艺术楼","note":"连续天窗与院落参考航拍。画架、石膏摆台和习作为按用途补绘的陈设。","mode":"walk","n":48,"file":{"day":"校园图集/晴昼/48-天窗下的画室.jpg"}},{"id":"lectern","title":"讲台视角","area":"二号报告厅","note":"讲台、深色会议长桌和浅灰阶梯桌参照校内集体备课实景。","mode":"walk","n":49,"file":{"day":"校园图集/晴昼/49-讲台视角.jpg"}},{"id":"lecture","title":"二号报告厅","area":"二号报告厅","note":"校内教研照片可见大屏、挂图、红木色会议桌和阶梯桌椅。展板内容为重绘，位置和排数按建筑体量估算。","mode":"walk","n":50,"file":{"day":"校园图集/晴昼/50-二号报告厅.jpg","gold":"校园图集/斜阳/50-二号报告厅.jpg"}},{"id":"lecture_one","title":"一号报告厅","area":"一号报告厅","note":"校园附图可辨报告厅位置。室内参考同校二号报告厅，排布按体量推测。","mode":"walk","n":51,"file":{"day":"校园图集/晴昼/51-一号报告厅.jpg","gold":"校园图集/斜阳/51-一号报告厅.jpg"}},{"id":"growth","title":"学生成长中心","area":"学生成长中心","note":"生涯展板和左手书架上的两本心理调适手册取自教育报刊的文字记录。封面、展架和中庭布局按用途设计。","mode":"walk","n":52,"file":{"day":"校园图集/晴昼/52-学生成长中心.jpg","blue":"校园图集/暮蓝/52-学生成长中心.jpg"}},{"id":"pingpong","title":"乒乓球台","area":"体育馆二层","note":"高窗厅和球台位置按空间补建。靠近球桌按 E 开始对打。","mode":"walk","n":53,"file":{"day":"校园图集/晴昼/53-乒乓球台.jpg"}},{"id":"gym_high","title":"悬挑窗厅","area":"体育馆","note":"整面悬挑高窗来自体育馆竣工照片。上层活动区与球桌位置按空间补建。","mode":"walk","n":54,"file":{"day":"校园图集/晴昼/54-悬挑窗厅.jpg","gold":"校园图集/斜阳/54-悬挑窗厅.jpg","blue":"校园图集/暮蓝/54-悬挑窗厅.jpg"}},{"id":"gym","title":"体育馆","area":"体育馆外","note":"北端横向玻璃窗悬挑出墙面，外侧门廊落在清水圆柱上。","mode":"walk","n":55,"file":{"day":"校园图集/晴昼/55-体育馆.jpg","blue":"校园图集/暮蓝/55-体育馆.jpg","rain":"校园图集/雨后/55-体育馆.jpg"}},{"id":"gym_door","title":"体育馆入口","area":"体育馆","note":"照片中能辨认外挑平台、金色馆名与深窗洞。门后可进球场。","mode":"walk","n":56,"file":{"day":"校园图集/晴昼/56-体育馆入口.jpg"}},{"id":"hoops","title":"室内球场","area":"体育馆","note":"脚边的篮球可以拿起。对准篮筐定点投篮，或自行蓄力出手。","mode":"walk","n":57,"file":{"day":"校园图集/晴昼/57-室内球场.jpg","gold":"校园图集/斜阳/57-室内球场.jpg","blue":"校园图集/暮蓝/57-室内球场.jpg"}},{"id":"arena","title":"看向主席台","area":"体育馆","note":"篮球与羽毛球标线分别按常用规则绘制。舞台和球场的相对距离为估计。","mode":"walk","n":58,"file":{"day":"校园图集/晴昼/58-看向主席台.jpg","blue":"校园图集/暮蓝/58-看向主席台.jpg"}},{"id":"love","title":"洛阳二高","area":"体育馆前","note":"红色爱心、手书“洛阳二高”和两组年份按校园相册描摹。白边、末笔边缘、朝向与尺寸按照片估计。","mode":"walk","n":59,"file":{"day":"校园图集/晴昼/59-洛阳二高.jpg"}},{"id":"dining","title":"学生餐厅外廊","area":"餐厅外","note":"两层通长玻璃窗、圆柱和沿立面上升的外楼梯取自招生资料。","mode":"walk","n":60,"file":{"day":"校园图集/晴昼/60-学生餐厅外廊.jpg","blue":"校园图集/暮蓝/60-学生餐厅外廊.jpg","rain":"校园图集/雨后/60-学生餐厅外廊.jpg"}},{"id":"food","title":"餐厅窗口","area":"学生餐厅","note":"白桌、黄橙长凳和蓝底编号按照片绘制。保温台、四门碗柜和餐车参考七校采购清单，排布、菜单和窗口数为示意。","mode":"walk","n":61,"file":{"day":"校园图集/晴昼/61-餐厅窗口.jpg"}},{"id":"dine","title":"长桌与吊扇","area":"学生餐厅","note":"人民网用餐照片可见成组长桌、圆柱、网格吊顶、风扇和悬挂屏幕。桌数、窗口菜名与用餐物品按场景推测。","mode":"walk","n":62,"file":{"day":"校园图集/晴昼/62-长桌与吊扇.jpg","gold":"校园图集/斜阳/62-长桌与吊扇.jpg"}},{"id":"upstairs","title":"餐厅二层","area":"餐厅外廊","note":"外廊和玻璃开间有实景参考。二层就餐区沿用首层的餐桌和窗口，间距按楼面估算。","mode":"walk","n":63,"file":{"day":"校园图集/晴昼/63-餐厅二层.jpg"}},{"id":"dorm_room","title":"六人间样板","area":"学生公寓","note":"床面按新生须知取 1.90 × 0.90 米。双连床、步梯柜和鞋架参考采购图，六人间位置与摆法为推测。","mode":"walk","n":64,"file":{"day":"校园图集/晴昼/64-六人间样板.jpg","gold":"校园图集/斜阳/64-六人间样板.jpg"}},{"id":"dorm_wash","title":"双台盆盥洗区","area":"学生公寓","note":"双台盆、镜面、挂衣架、粉色布帘和置盆架参考新校区启用时的报道照片。","mode":"walk","n":65,"file":{"day":"校园图集/晴昼/65-双台盆盥洗区.jpg","blue":"校园图集/暮蓝/65-双台盆盥洗区.jpg"}},{"id":"dorm","title":"致远楼与题字石","area":"学生公寓","note":"浅色山墙、金色楼名和“真善美 精气神”题字见校园照片。位置按图估算。","mode":"walk","n":66,"file":{"day":"校园图集/晴昼/66-致远楼与题字石.jpg","blue":"校园图集/暮蓝/66-致远楼与题字石.jpg","rain":"校园图集/雨后/66-致远楼与题字石.jpg"}},{"id":"yaxian","title":"雅娴楼转角","area":"学生公寓","note":"参考金字山墙、灰色遮阳百叶与架空柱廊的实景。其余外墙参照同组建筑补全。","mode":"walk","n":67,"file":{"day":"校园图集/晴昼/67-雅娴楼转角.jpg"}},{"id":"track","title":"蓝色跑道","area":"运动区","note":"看台临体育馆，蓝色跑道和深浅相间的人造草坪参考校园实景。","mode":"walk","n":68,"file":{"day":"校园图集/晴昼/68-蓝色跑道.jpg","gold":"校园图集/斜阳/68-蓝色跑道.jpg","blue":"校园图集/暮蓝/68-蓝色跑道.jpg","rain":"校园图集/雨后/68-蓝色跑道.jpg"}},{"id":"football","title":"足球场","area":"运动区","note":"在足球旁面向球门即可起脚。球门和标线按场地比例估算。","mode":"walk","n":69,"file":{"day":"校园图集/晴昼/69-足球场.jpg"}},{"id":"field_wide","title":"主看台眺望","area":"运动区","note":"站在主看台，远处是低看台与球场。草皮分色、球门和投掷圈参考操场实景。","mode":"walk","n":70,"file":{"day":"校园图集/晴昼/70-主看台眺望.jpg","blue":"校园图集/暮蓝/70-主看台眺望.jpg","rain":"校园图集/雨后/70-主看台眺望.jpg"}},{"id":"field_match","title":"从餐厅望向操场","area":"运动区","note":"参考操场高位照片对齐近角球区、罚球区和中圈。远处土坡和三座塔吊按拍摄时的轮廓估计。","mode":"fly","n":71,"file":{"day":"校园图集/晴昼/71-从餐厅望向操场.jpg","gold":"校园图集/斜阳/71-从餐厅望向操场.jpg","blue":"校园图集/暮蓝/71-从餐厅望向操场.jpg","rain":"校园图集/雨后/71-从餐厅望向操场.jpg"}},{"id":"basket","title":"北区篮球场","area":"运动区","note":"沿罚球线拿起篮球，抬头看篮筐。场地数量与颜色参考设计院鸟瞰图。","mode":"walk","n":72,"file":{"day":"校园图集/晴昼/72-北区篮球场.jpg","blue":"校园图集/暮蓝/72-北区篮球场.jpg","rain":"校园图集/雨后/72-北区篮球场.jpg"}},{"id":"bike","title":"校园自行车","area":"迎宾广场","note":"车头朝向中轴，靠近车身即可骑行。校门外的红色轿车和电动车参照开学时的照片布置。","mode":"walk","n":73,"file":{"day":"校园图集/晴昼/73-校园自行车.jpg","gold":"校园图集/斜阳/73-校园自行车.jpg","rain":"校园图集/雨后/73-校园自行车.jpg"}},{"id":"lesson_book","title":"手边的课本","area":"求真楼 · 三层","note":"抬起桌上的书，放到旁边的桌子上。书名、封面和课文为场景创作。","mode":"walk","n":74,"file":{"day":"校园图集/晴昼/74-手边的课本.jpg","gold":"校园图集/斜阳/74-手边的课本.jpg"}},{"id":"lesson_light","title":"门旁开关","area":"求真楼 · 三层","note":"按开关，再转身看教室照明。暮蓝时分的变化最明显。","mode":"walk","n":75,"file":{"day":"校园图集/晴昼/75-门旁开关.jpg"}},{"id":"lesson","title":"互动大屏","area":"求真楼 · 三层","note":"点亮大屏后可继续换页。课件以高中课程为主题制作。","mode":"walk","n":76,"file":{"day":"校园图集/晴昼/76-互动大屏.jpg"}},{"id":"class_review","title":"课间复习","area":"求真楼 · 三层","note":"从最后一排看摊开的物理课本和练习。桌椅参照课堂实拍，学习资料为创作。","mode":"walk","n":77,"file":{"day":"校园图集/晴昼/77-课间复习.jpg","gold":"校园图集/斜阳/77-课间复习.jpg"}},{"id":"class_podium","title":"讲台教案","area":"求真楼 · 三层","note":"讲台上的教案、文具及电脑以公开课室照片为基础补绘。","mode":"walk","n":78,"file":{"day":"校园图集/晴昼/78-讲台教案.jpg"}},{"id":"spring","title":"喷泉池畔","area":"迎宾广场","note":"北门航拍里能看到方池与水柱。对准喷头可以切换水流。","mode":"walk","n":79,"file":{"day":"校园图集/晴昼/79-喷泉池畔.jpg","gold":"校园图集/斜阳/79-喷泉池畔.jpg","blue":"校园图集/暮蓝/79-喷泉池畔.jpg","rain":"校园图集/雨后/79-喷泉池畔.jpg"}},{"id":"assembly","title":"毕业典礼","area":"体育馆","note":"舞台大屏与讲台参考 2025 年毕业典礼照片绘制。地板和球架保留在日常训练状态。","mode":"walk","n":80,"file":{"day":"校园图集/晴昼/80-毕业典礼.jpg"}},{"id":"chalk","title":"黑板写字","area":"求真楼 · 三层","note":"组合黑板的分区取自课堂照片。板书为原创的物理课示例。自由漫游里可以在左右两块板上写字、擦除和拍照。","mode":"walk","n":81,"file":{"day":"校园图集/晴昼/81-黑板写字.jpg","blue":"校园图集/暮蓝/81-黑板写字.jpg"}},{"id":"computer","title":"计算机教室","area":"资源中心","note":"电脑长桌、方凳、窗帘、吊灯和前墙依照洛阳二高 2025 年秋季活动照片重建。电脑数量参考采购清单，楼层与入口按空间估计。","mode":"walk","n":82,"file":{"day":"校园图集/晴昼/82-计算机教室.jpg","gold":"校园图集/斜阳/82-计算机教室.jpg"}},{"id":"chemistry","title":"化学实验室","area":"资源中心","note":"按丰李学校采购文件补绘万向吸风罩、水槽柜、白色悬臂和黑陶瓷实验台。房间、器材摆法和颜色按空间推测。","mode":"walk","n":83,"file":{"day":"校园图集/晴昼/83-化学实验室.jpg","blue":"校园图集/暮蓝/83-化学实验室.jpg"}},{"id":"biology","title":"生物实验室","area":"资源中心","note":"吊装设备、实验台、标本柜按丰李学校采购要求绘制。房间位置、显微镜和标本陈列按教学用途设计。","mode":"walk","n":84,"file":{"day":"校园图集/晴昼/84-生物实验室.jpg","gold":"校园图集/斜阳/84-生物实验室.jpg"}},{"id":"stackstair","title":"阶梯阅读区","area":"资源中心","note":"阅读台阶的嵌书格和绿色方垫按采购示意图绘制，阶梯进深、靠窗位置和期刊架排布按空间估计。","mode":"walk","n":85,"file":{"day":"校园图集/晴昼/85-阶梯阅读区.jpg","gold":"校园图集/斜阳/85-阶梯阅读区.jpg"}},{"id":"stackcafe","title":"窗边圆桌","area":"资源中心","note":"白色圆桌直径 80 厘米，搭配黑白阅读椅。窗户、圆桌和书柜的位置关系为推测。","mode":"walk","n":86,"file":{"day":"校园图集/晴昼/86-窗边圆桌.jpg","gold":"校园图集/斜阳/86-窗边圆桌.jpg"}},{"id":"sash","title":"推开教室窗","area":"求真楼 · 三层","note":"窗框分格参考实景，开启方向按滑轨模拟。自由漫游里能推开中间的玻璃窗，听见窗外的风声。","mode":"walk","n":87,"file":{"day":"校园图集/晴昼/87-推开教室窗.jpg","gold":"校园图集/斜阳/87-推开教室窗.jpg"}},{"id":"workshop","title":"科学教室","area":"陈冬科技馆 · 二层","note":"科学桌与上机桌在同一间长教室里。桌面设备参考采购规格，房间位置和摆法按二层空间推测。","mode":"walk","n":88,"file":{"day":"校园图集/晴昼/88-科学教室.jpg","gold":"校园图集/斜阳/88-科学教室.jpg"}},{"id":"circuit","title":"串联电路","area":"物理实验室 · 一层","note":"合上刀闸，观察两盏灯和电流表。电路按教学原理设计，灯泡按额定电阻 10 Ω 计算，桌面布置为推测。","mode":"walk","n":89,"file":{"day":"校园图集/晴昼/89-串联电路.jpg","blue":"校园图集/暮蓝/89-串联电路.jpg"}},{"id":"seminar","title":"小会议室","area":"厚德楼 · 二层","note":"五米长桌、十八把黑椅和 86 英寸会议屏依据丰李学校采购清单。房间位置、桌椅摆法和屏幕内容为推测与创作。","mode":"walk","n":90,"file":{"day":"校园图集/晴昼/90-小会议室.jpg"}},{"id":"recording","title":"录播教室","area":"教学区 · 一层","note":"每间教室设教师和学生镜头各一台、两根麦克风吊杆。设备按采购清单配置，教室位置和座位排列按空间推测。","mode":"walk","n":91,"file":{"day":"校园图集/晴昼/91-录播教室.jpg"}},{"id":"director","title":"观摩室","area":"教学区 · 一层","note":"左屏看讲台，右屏看全班。在自由漫游里对准小屏按 E 切换预览。屏幕显示三维场景中两个教学镜头的画面。","mode":"walk","n":92,"file":{"day":"校园图集/晴昼/92-观摩室.jpg"}},{"id":"scope","title":"显微观察","area":"生物实验室 · 一层","note":"在门边的学生实验台观察“二高”印刷字与织物。显微镜参考通用教学仪器，标本和目镜图像由程序绘制。","mode":"walk","n":93,"file":{"day":"校园图集/晴昼/93-显微观察.jpg"}},{"id":"commencement","title":"毕业演讲台","area":"体育馆 · 主席台","note":"讲台弧面、校名、双话筒与幕边小屏参考 2025 年毕业典礼照片。校徽按可见轮廓重绘，工作台和走线按用途补建。","mode":"walk","n":94,"file":{"day":"校园图集/晴昼/94-毕业演讲台.jpg"}},{"id":"staff_room","title":"教工公寓双人间","area":"教工公寓 · 一层","note":"床、床头柜和衣柜依据丰李学校所在标段的家具规格及示意图。双人间与楼梯的位置、开间和陈设按建筑体量推定。","mode":"walk","n":95,"file":{"day":"校园图集/晴昼/95-教工公寓双人间.jpg","gold":"校园图集/斜阳/95-教工公寓双人间.jpg"}},{"id":"gear","title":"内摆线齿轮","area":"陈冬科技馆 · 中庭","note":"橙色齿轮、透明罩和蓝色轨迹参照研学照片。模型采用 90 齿内圈和 30 齿小轮，传动比与尺寸为推测。","mode":"walk","n":96,"file":{"day":"校园图集/晴昼/96-内摆线齿轮.jpg"}},{"id":"magnet","title":"磁力钢球","area":"陈冬科技馆 · 中庭","note":"钢球、橙色转盘和半球罩依据现场照片。内部磁铁的位置、强度和滚动阻力采用简化模型。","mode":"walk","n":97,"file":{"day":"校园图集/晴昼/97-磁力钢球.jpg"}},{"id":"affairs","title":"臻美楼 · 教务处","area":"臻美楼 · 一层","note":"2024 年招生公告把新校区咨询点列在臻美楼一楼教务处。桌椅和文件柜参考采购图，具体门位和室内摆放按空间推测。","mode":"walk","n":98,"file":{"day":"校园图集/晴昼/98-臻美楼教务处.jpg"}},{"id":"classcard","title":"求真楼 · 电子班牌","area":"求真楼 · 三层","note":"房号取自考场图，电子班牌见丰李学校采购清单。屏幕和课表为示例，走廊墙报按报道中的主题绘制。","mode":"walk","n":99,"file":{"day":"校园图集/晴昼/99-求真楼电子班牌.jpg"}},{"id":"faculty","title":"厚德楼 · 教研室","area":"厚德楼 · 三层","note":"成对的教研桌带侧书格，后墙布置钢制文件柜。家具参考采购图，房间位置、教研席位和物品摆放按空间推测。","mode":"walk","n":100,"file":{"day":"校园图集/晴昼/100-厚德楼教研室.jpg"}},{"id":"vinyl","title":"向善楼 · 四层走廊","area":"向善楼 · 四层","note":"两份成交公告提到教学楼走廊铺设 2 米宽卷材，门口用 4 厘米宽压条。向善楼、臻美楼四五层另有维修项目，颜色和铺设方向按现场空间推测。","mode":"walk","n":101,"file":{"day":"校园图集/晴昼/101-向善楼四层走廊.jpg"}},{"id":"admin","title":"综合办公室","area":"厚德楼 · 二层","note":"单人办公桌、黑椅和白色文件柜参考学校家具清单。席位、楼层和摆法按空间推测。","mode":"walk","n":102,"file":{"day":"校园图集/晴昼/102-综合办公室.jpg"}},{"id":"commons","title":"开放阅览区","area":"厚德楼 · 一层","note":"八张阅览桌、三十二把椅子和两种高度的书架依据清单布置，房间位置和书架朝向按通行需要安排。","mode":"walk","n":103,"file":{"day":"校园图集/晴昼/103-开放阅览区.jpg"}},{"id":"satellite","title":"卫星课堂","area":"陈冬科技馆 · 创客教室","note":"手电、六片电池板、天线、木尾翼和套装箱参考参访照片。不同课堂的设备合并陈列，受光后带动电机为模拟演示。","mode":"walk","n":104,"file":{"day":"校园图集/晴昼/104-卫星课堂.jpg"}},{"id":"tea","title":"教师发展中心 · 水吧","area":"厚德楼 · 一层","note":"可开关龙头、拿起书，也可到对面切换电视课件。水吧、木台阶与电视墙见建设公告，楼内位置与陈设为推测。","mode":"walk","n":105,"file":{"day":"校园图集/晴昼/105-教师发展中心水吧.jpg","gold":"校园图集/斜阳/105-教师发展中心水吧.jpg","blue":"校园图集/暮蓝/105-教师发展中心水吧.jpg"}},{"id":"piano","title":"琴台 · 三角钢琴","area":"艺术楼 · 一层","note":"对准琴键进入演奏。琴台和背景墙参考校方采购项目，公告地址与新校区有出入。房间、琴型和陈设按用途推测。","mode":"walk","n":106,"file":{"day":"校园图集/晴昼/106-琴台三角钢琴.jpg","gold":"校园图集/斜阳/106-琴台三角钢琴.jpg","blue":"校园图集/暮蓝/106-琴台三角钢琴.jpg"}},{"id":"stand_match","title":"跑道与主看台","area":"运动区","note":"沿直跑道望向旗台，显示屏、挑檐和第一排立柱对照主看台照片。","mode":"walk","n":107,"file":{"day":"校园图集/晴昼/107-跑道与主看台.jpg","gold":"校园图集/斜阳/107-跑道与主看台.jpg"}},{"id":"houde_plaza","title":"厚德楼前","area":"厚德楼","note":"红金字、石书与银色卷纹按公开实拍建模。石书刻字根据采购公告推测。立牌和展板文字为示意。","mode":"walk","n":108,"file":{"day":"校园图集/晴昼/108-厚德楼前.jpg","gold":"校园图集/斜阳/108-厚德楼前.jpg","blue":"校园图集/暮蓝/108-厚德楼前.jpg","rain":"校园图集/雨后/108-厚德楼前.jpg"}},{"id":"sandplay","title":"沙盘室","area":"学生成长中心 · 二层","note":"《中国教师报》提到沙盘室。木盘和陈列柜参照河南同类高中的器材尺寸，村落、水道与房间布局为示意。","mode":"walk","n":109,"file":{"day":"校园图集/晴昼/109-沙盘室.jpg"}},{"id":"relax","title":"音乐放松室","area":"学生成长中心 · 二层","note":"房间名称见校访报道。米白躺椅和小屏按同类高中设备尺寸补建，可选择座位坐下。这里保留室内环境声。","mode":"walk","n":110,"file":{"day":"校园图集/晴昼/110-音乐放松室.jpg","gold":"校园图集/斜阳/110-音乐放松室.jpg"}},{"id":"lab_taps","title":"三联水嘴","area":"化学实验室 · 二层","note":"水槽和三联水嘴参考丰李学校采购规格。瞄准三个彩色手柄或对应的水嘴，可分别开关。阀门颜色、位置和流量按演示需要设定。","mode":"walk","n":111,"file":{"day":"校园图集/晴昼/111-三联水嘴.jpg"}}],"spheres":{"gate":["day","gold","blue","rain"],"gate_drone":["day","gold","blue","rain"],"gate_wide":["day","gold","blue","rain"],"arrival":["day","gold","blue","rain"],"name":["day","gold","blue","rain"],"wall":["day","gold","blue","rain"],"bridge":["day","gold","blue","rain"],"axis":["day","gold","blue","rain"],"aerial_axis":["day","gold","blue","rain"],"motto":["day","gold","blue","rain"],"returning":["day","gold","blue","rain"],"overall":["day","gold","blue","rain"],"roofs":["day","gold","blue","rain"],"teach_open":["day","gold","blue","rain"],"class_front":["day","gold","blue","rain"],"class_desk":["day","gold","blue","rain"],"class_notes":["day","gold","blue","rain"],"class_teacher":["day","gold","blue","rain"],"class_window":["day","gold","blue","rain"],"teach_corridor":["day","gold","blue","rain"],"teach_steps":["day","gold","blue","rain"],"teach_loggia":["day","gold","blue","rain"],"class_south":["day","gold","blue","rain"],"prep":["day","gold","blue","rain"],"purpose":["day","gold","blue","rain"],"teach_match":["day","gold","blue","rain"],"teach_bridge":["day","gold","blue","rain"],"teach_terrace":["day","gold","blue","rain"],"teach_ground":["day","gold","blue","rain"],"teach_court":["day","gold","blue","rain"],"teach_oblique":["day","gold","blue","rain"],"houde":["day","gold","blue","rain"],"meeting":["day","gold","blue","rain"],"gallery":["day","gold","blue","rain"],"lab_entry":["day","gold","blue","rain"],"maker":["day","gold","blue","rain"],"cradle":["day","gold","blue","rain"],"globe":["day","gold","blue","rain"],"museum":["day","gold","blue","rain"],"vitrines":["day","gold","blue","rain"],"orbit":["day","gold","blue","rain"],"reading":["day","gold","blue","rain"],"art_court":["day","gold","blue","rain"],"music":["day","gold","blue","rain"],"laboratory":["day","gold","blue","rain"],"stacks":["day","gold","blue","rain"],"sancai":["day","gold","blue","rain"],"atelier":["day","gold","blue","rain"],"lectern":["day","gold","blue","rain"],"lecture":["day","gold","blue","rain"],"lecture_one":["day","gold","blue","rain"],"growth":["day","gold","blue","rain"],"pingpong":["day","gold","blue","rain"],"gym_high":["day","gold","blue","rain"],"gym":["day","gold","blue","rain"],"gym_door":["day","gold","blue","rain"],"hoops":["day","gold","blue","rain"],"arena":["day","gold","blue","rain"],"love":["day","gold","blue","rain"],"dining":["day","gold","blue","rain"],"food":["day","gold","blue","rain"],"dine":["day","gold","blue","rain"],"upstairs":["day","gold","blue","rain"],"dorm_room":["day","gold","blue","rain"],"dorm_wash":["day","gold","blue","rain"],"dorm":["day","gold","blue","rain"],"yaxian":["day","gold","blue","rain"],"track":["day","gold","blue","rain"],"football":["day","gold","blue","rain"],"field_wide":["day","gold","blue","rain"],"field_match":["day","gold","blue","rain"],"basket":["day","gold","blue","rain"],"bike":["day","gold","blue","rain"],"lesson_book":["day","gold","blue","rain"],"lesson_light":["day","gold","blue","rain"],"lesson":["day","gold","blue","rain"],"class_review":["day","gold","blue","rain"],"class_podium":["day","gold","blue","rain"],"spring":["day","gold","blue","rain"],"assembly":["day","gold","blue","rain"],"chalk":["day","gold","blue","rain"],"computer":["day","gold","blue","rain"],"chemistry":["day","gold","blue","rain"],"biology":["day","gold","blue","rain"],"stackstair":["day","gold","blue","rain"],"stackcafe":["day","gold","blue","rain"],"sash":["day","gold","blue","rain"],"workshop":["day","gold","blue","rain"],"circuit":["day","gold","blue","rain"],"seminar":["day","gold","blue","rain"],"recording":["day","gold","blue","rain"],"director":["day","gold","blue","rain"],"scope":["day","gold","blue","rain"],"commencement":["day","gold","blue","rain"],"staff_room":["day","gold","blue","rain"],"gear":["day","gold","blue","rain"],"magnet":["day","gold","blue","rain"],"affairs":["day","gold","blue","rain"],"classcard":["day","gold","blue","rain"],"faculty":["day","gold","blue","rain"],"vinyl":["day","gold","blue","rain"],"admin":["day","gold","blue","rain"],"commons":["day","gold","blue","rain"],"satellite":["day","gold","blue","rain"],"tea":["day","gold","blue","rain"],"piano":["day","gold","blue","rain"],"stand_match":["day","gold","blue","rain"],"houde_plaza":["day","gold","blue","rain"],"sandplay":["day","gold","blue","rain"],"relax":["day","gold","blue","rain"],"lab_taps":["day","gold","blue","rain"]},"moments":[["after","雨霁","spring","gold",3,45,"喷泉池畔","沿着水池走，观察水柱落下时的反光和波纹。"],["mist","晨雾","aerial_axis","gold",1,315,"连桥上空","沿中轴向南飞，看看远处的楼顶如何从雾里浮现。"],["clear","晴朗","class_window","day",2,135,"求真楼窗边","转过身看桌面，按 U 把日照从清晨拖到傍晚。"],["broken","多云","field_match","day",3,225,"操场上空","越过看台和跑道，观察草场和云层的明暗。"],["grey","阴天","houde_plaza","day",3,90,"厚德楼前","从雕塑走到连桥下，比较两处的风速。"],["drizzle","细雨","sash","day",2,45,"教室的窗","对准窗扇按 E 推开。把窗合上，等几滴雨珠汇到一起。"],["shower","阵雨","teach_open","rain",4,0,"求真楼架空层","沿柱廊走到雨里，再退到屋檐下。"],["heavy","大雨","motto","day",5,225,"校训花坛","顺着地面的倒影看向水池，观察斜穿过广场的雨。"],["storm","暴雨","teach_bridge","day",7,270,"三层平台","在平台上听雨，按 Y 调整风向。"],["flurry","小雪","wall","gold",2,315,"校名墙","沿围墙走到门前，看看飘雪落在哪里。"],["snow","大雪","track","day",3,0,"蓝色跑道","踏上积雪，转身看身后的足迹。"],["blizzard","风雪","axis","blue",7,315,"中轴连桥","在暮色里走过桥下，转身看灯光里的雪。"]],"total":111,"nwalk":101,"n":241,"lights":{"day":"晴昼","gold":"斜阳","blue":"暮蓝","rain":"雨后"},"cuts":[{"name":"丰李校区","time":0.0},{"name":"北门","time":13.5},{"name":"校训与水景","time":34.5},{"name":"教学楼","time":53.0},{"name":"录播与教研","time":82.0},{"name":"科技馆","time":96.0},{"name":"实验与阅读","time":108.5},{"name":"艺术与阅读","time":130.0},{"name":"日常起居","time":155.75},{"name":"雨后","time":173.75},{"name":"体育馆","time":184.5},{"name":"田径场","time":204.5},{"name":"暮色","time":224.0}],"partial":false,"flow":{"maps":true,"count":72,"rate":96,"start":192},"dropSections":true,"sunCalendar":true,"shots":[[0,204,"overall","校园鸟瞰","gold",200],[204,324,"roofs","丰李校区","gold",201],[324,492,"gate_drone","正门与中轴","gold",0],[492,588,"wall","校名与门廊","day",1],[588,720,"arrival","走进校园","day",2],[720,828,"motto","厚德求真  向善臻美","day",3],[828,912,"spring","喷泉池畔","day",4],[912,984,"spring","喷泉池畔","day",202],[984,1068,"bike","校园自行车","day",100],[1068,1152,"houde_plaza","厚德楼前","day",203],[1152,1272,"axis","桥下树影","day",5],[1272,1392,"teach_match","教学楼 · 南侧实景视角","day",6],[1392,1488,"teach_bridge","教学楼 · 三层平台","day",204],[1488,1584,"teach_corridor","求真楼 · 三层内廊","day",7],[1584,1644,"classcard","求真楼 · 电子班牌","day",205],[1644,1764,"class_front","求真楼 · 教室后排","day",8],[1764,1860,"class_notes","求真楼 · 桌上笔记","day",9],[1860,1968,"class_teacher","求真楼 · 讲台","day",10],[1968,2052,"director","观摩室","day",206],[2052,2160,"bridge","连桥上","day",11],[2160,2244,"prep","第三备课室","day",12],[2244,2304,"tea","教师发展中心 · 水吧","day",207],[2304,2412,"museum","陈冬科技馆中庭","day",13],[2412,2520,"globe","地球仪","day",14],[2520,2604,"cradle","牛顿摆","day",15],[2604,2688,"laboratory","物理实验室","day",16],[2688,2760,"lab_taps","三联水嘴","day",208],[2760,2868,"circuit","串联电路","day",108],[2868,2940,"biology","生物实验室","day",101],[2940,3036,"computer","计算机教室","day",102],[3036,3120,"sancai","三彩陶艺","day",17],[3120,3204,"piano","琴台 · 三角钢琴","day",209],[3204,3300,"reading","读书会","day",18],[3300,3396,"stackstair","阶梯阅读区","day",103],[3396,3492,"lecture","二号报告厅","day",19],[3492,3576,"growth","学生成长中心","day",210],[3576,3642,"sandplay","沙盘室","day",211],[3642,3738,"love","洛阳二高","day",20],[3738,3822,"dorm","致远楼与题字石","day",21],[3822,3918,"dorm_room","六人间样板","day",104],[3918,3990,"dorm_wash","双台盆盥洗区","day",105],[3990,4074,"dining","学生餐厅外廊","day",22],[4074,4170,"food","餐厅窗口","day",23],[4170,4266,"teach_open","求真楼 · 架空层","rain",106],[4266,4344,"sash","推开教室窗","rain",212],[4344,4428,"basket","北区篮球场","rain",107],[4428,4524,"gym","体育馆","gold",24],[4524,4632,"gym_high","悬挑窗厅","gold",25],[4632,4728,"arena","看向主席台","gold",26],[4728,4812,"commencement","毕业演讲台","gold",213],[4812,4908,"hoops","室内球场","gold",27],[4908,5016,"track","蓝色跑道","gold",28],[5016,5100,"stand_match","跑道与主看台","gold",214],[5100,5232,"field_match","从餐厅望向操场","gold",29],[5232,5376,"returning","从南向北","gold",30],[5376,5484,"class_south","臻美楼 · 南窗","blue",31],[5484,5652,"aerial_axis","三组连桥","blue",32],[5652,5760,"overall","校园鸟瞰","blue",215]],"anemos":[["spring","喷泉池畔",3.48,11.45],["axis","桥下树影",2.68,19.3],["teach_open","求真楼 · 架空层",-45.224,36.059],["basket","北区篮球场",100.7,94.27],["dining","学生餐厅外廊",7.75,253.53],["track","蓝色跑道",84.704,151.21],["houde_plaza","厚德楼前",12.58,11.12],["arrival","走进校园",-1.62,-7.7]]};
+'use strict';
+const $=id=>document.getElementById(id), $$=s=>[...document.querySelectorAll(s)], enc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const paths={
+ walk:'M14.6 4.2a1.7 1.7 0 1 1-3.4 0 1.7 1.7 0 1 1 3.4 0M6 12l1-3 5-2 3 4 4 1M12 7l-2 7 4 2 1 5M10 14l-2 4-3 3',
+ play:'M6 3.7v16.6L20 12Z',tour:'M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3ZM9 3v15M15 6v15',
+ pano:'M3 7c4 3 14 3 18 0v10c-4 3-14 3-18 0ZM3 7c0-4 18-4 18 0M9 14l3-2 3 2M12 12v9',
+ day:'M17 12a5 5 0 1 0-10 0 5 5 0 0 0 10 0M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6L19 19M5 19l1.4-1.4M17.6 6.4L19 5',
+ gold:'M7 15a5 5 0 0 1 10 0M2 15h20M5 19h14M12 3v3M4 7l2 2M20 7l-2 2',
+ blue:'M20 16A9 9 0 0 1 8 4a9 9 0 1 0 12 12ZM17 3v6M14 6h6',
+ rain:'M6 15a4 4 0 0 1 1-8 6 6 0 0 1 11 1 3.5 3.5 0 0 1 0 7H6M8 18l-1 3M13 18l-1 3M18 18l-1 3',
+ down:'M5 9l7 7 7-7',up:'M12 20V4m-7 7 7-7 7 7',prev:'M14.5 5 7.5 12l7 7',next:'M5 12h14m-7-7 7 7-7 7',out:'M5 19 19 5M6 5h13v13',save:'M12 3v12M6 9l6 6 6-6M3 16v4h18v-4',
+ close:'M5 5l14 14M19 5 5 19',zoom:'M17 10.5a6.5 6.5 0 1 1-13 0 6.5 6.5 0 1 1 13 0M15 15l6 6M10.5 7.5v6M7.5 10.5h6',
+ search:'M16.5 10a6.5 6.5 0 1 1-13 0 6.5 6.5 0 1 1 13 0M15 15l6 6'
+};
+const icon=k=>'<svg viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" fill="'+(k==='play'?'currentColor':'none')+'"><path d="'+paths[k]+'"/></svg>';
+$$('[data-icon]').forEach(b=>b.innerHTML=icon(b.dataset.icon));
+const land=$('scenery'), viewById=new Map(C.views.map(v=>[v.id,v])),lights=Object.keys(C.lights);
+const pano=(id,k)=>{const list=C.spheres[id]||[];return list.length?'全景校园/全景校园.html#'+id+'/'+(list.includes(k)?k:list[0]):'全景校园/全景校园.html'};
+const play=(id,k)=>'自由漫游.html?go='+id+'&mode='+k;
+const thumb=(v,k,big=false)=>'校园图集/预览/'+(big?'cover-':'')+v.id+'-'+k+'.webp';
+const fallback=C.views[0], gate=viewById.get('gate_wide')||fallback;
+const defaultLight=v=>v.file.day?'day':Object.keys(v.file)[0];
+function switcher(box,available,current,change){
+    box.replaceChildren();
+    for(let k of lights)if(available[k]){
+        const b=document.createElement('button');b.type='button';b.dataset.k=k;
+        b.innerHTML='<span data-icon="'+k+'">'+icon(k)+'</span><span>'+C.lights[k]+'</span>';
+        b.setAttribute('aria-pressed',String(current===k));b.onclick=()=>change(k);box.append(b);
+    }
+    box.hidden=box.id==='vLights'&&box.children.length===1;
+}
+function press(box,k){for(let b of box.children)b.setAttribute('aria-pressed',String(k===b.dataset.k));}
+let choice,queued=0;
+function light(k){
+    choice=k;press($('period'),k);$('enter360').href=pano(gate.id,k);
+    const tick=++queued;let im=land.querySelector('[data-scene="'+k+'"]');
+    const show=()=>{if(tick===queued)for(const a of land.children)a.classList.toggle('lit',a===im)};
+    if(!im){im=new Image();im.alt='';im.dataset.scene=k;im.decoding='async';im.onload=show;im.fetchPriority='high';im.src=thumb(gate,k,true);land.append(im)}
+    if(im.complete)show();
+}
+choice=gate.file.gold?'gold':defaultLight(gate);switcher($('period'),gate.file,choice,light);light(choice);
+const movie=$('movie'),poster=viewById.get('aerial_axis')||gate;
+movie.poster=thumb(poster,poster.file.blue?'blue':defaultLight(poster),true);
+function watch(at){
+    if(at!==undefined){if(movie.readyState>=1)movie.currentTime=at;else movie.addEventListener('loadedmetadata',()=>{movie.currentTime=at},{once:true})}
+    movie.play().catch(()=>{$('start').hidden=true;$('clock').textContent='请用下方的「下载 4K 原片」播放'});
+}
+const timing=x=>String(Math.floor(x/60)).padStart(2,'0')+':'+String(Math.floor(x%60)).padStart(2,'0');
+for(const c of C.cuts){let b=document.createElement('button');b.innerHTML='<small>'+timing(c.time)+'</small>'+enc(c.name);b.onclick=()=>watch(c.time);$('cuts').append(b)}
+$('start').onclick=()=>watch();
+if(C.shots?.length){
+    const spots=C.shots,pan=$('panHere'),walk=$('walkHere');
+    let activeShot=-1;
+    function follow(){
+        const frame=Math.max(0,Math.min(spots[spots.length-1][1]-1,Math.floor(movie.currentTime*24+1e-5)));
+        const j=spots.findIndex(s=>s[1]>frame);
+        const [a,b,id,label,day,take]=spots[j];
+        if(j!==activeShot){
+            activeShot=j;
+            $('inFrame').textContent=String(j+1).padStart(2,'0')+' / '+spots.length;
+            $('placeTitle').textContent=label;
+            $('filmLight').textContent=C.lights[day];
+            pan.href=pano(id,day);pan.hidden=!C.spheres[id]?.length;
+            walk.href=play(id,day);
+        }
+        if(take===10){
+            const minutes=Math.round(590+343*(frame-a)/(b-a-1));
+            $('filmLight').textContent='冬日 '+timing(minutes);
+            walk.href=play(id,day)+'&weather=clear&date=2026-12-22&minute='+minutes+'&q=2';
+        }
+    }
+    for(const kind of ['timeupdate','seeked','pause','play','loadedmetadata'])movie.addEventListener(kind,follow);
+    for(const link of [walk,pan])link.addEventListener('click',()=>{movie.pause();follow()});
+    $('onLocation').hidden=false;follow();
+}
+movie.addEventListener('play',()=>{$('start').hidden=true;$('clock').hidden=true});
+movie.addEventListener('ended',()=>{$('start').hidden=false;$('clock').hidden=false});
+movie.addEventListener('timeupdate',()=>C.cuts.forEach((c,i)=>$('cuts').children[i].setAttribute('aria-current',String(movie.currentTime>=c.time&&(!C.cuts[i+1]||movie.currentTime<C.cuts[i+1].time)))));
+const activities=[
+ ['spring','spring','迎宾广场','到池边调风看水花','day'],['lab_taps','lab_taps','实验室','试试三路水流','day'],['sandplay','sandplay','学生成长中心','布置沙盘','day'],
+ ['chalk','chalk','求真楼 · 三层','在黑板写字','day'],['cradle','cradle','陈冬科技馆','放开牛顿摆','day'],['bike','bike','迎宾广场','骑车穿过桥下','gold'],
+ ['lesson_book','lesson_book','求真楼 · 三层','翻开物理课本','day'],['circuit','circuit','物理实验室','接通串联电路','day'],['dorm_wash','dorm_wash','公寓 · 样板间','打开水龙头','day'],
+ ['scope','scope','生物实验室','调焦看织物纤维','day'],['director','director','录播观摩室','切换教学镜头','day'],['sash','sash','求真楼 · 窗边','推开一扇窗','day'],
+ ['satellite','satellite','卫星课堂','用手电带动风扇','day'],['gear','gear','陈冬科技馆','摇动齿轮画曲线','day'],['classcard','classcard','求真楼 · 走廊','查看示例课表','day'],
+ ['piano','piano','艺术楼','坐到钢琴前','day'],['magnet','magnet','陈冬科技馆','带动钢球','day'],['tea','tea','教师发展中心','去水吧翻本书','day'],
+ ['hoops','hoops','体育馆','投一次篮','gold'],['pingpong','pingpong','体育馆 · 二层','打乒乓球','day'],['track','track','田径场','跑一百米','day']];
+for(let [id,key,room,text,k] of activities){
+    const im=viewById.get(key)||viewById.get(({lab_taps:'chemistry',spring:'motto',sandplay:'growth',magnet:'museum',gear:'museum',lesson_book:'class_notes',cradle:'museum',satellite:'museum',classcard:'teach_corridor',tea:'staff_room',dorm_wash:'dorm',scope:'biology',director:'recording',pingpong:'hoops',piano:'art_room',bike:'axis'})[key])||fallback;if(!im.file[k])k=defaultLight(im);
+    const a=document.createElement('a');a.className='tile';a.href=play(id,k);
+    a.innerHTML='<img loading="lazy" decoding="async" alt="" src="'+thumb(im,k)+'"><div class="caption"><div><small>'+room+'</small><strong>'+text+'</strong></div><span data-icon="out">'+icon('out')+'</span></div>';
+    $('activities').append(a);
+}
+const areas=[
+ ['校门','gate_drone gate_wide wall gate arrival name motto spring houde_plaza bike axis bridge'],
+ ['教学','teach_match teach_oblique purpose teach_ground teach_corridor teach_open teach_steps teach_bridge teach_terrace teach_loggia teach_court class_front class_notes class_window sash class_podium class_review lesson lesson_light lesson_book class_desk class_teacher chalk class_south recording director classcard vinyl affairs'],
+ ['科技','houde meeting seminar prep faculty admin commons tea museum lab_entry gallery globe cradle gear magnet satellite vitrines orbit maker computer workshop laboratory circuit chemistry biology scope'],
+ ['人文','art_court atelier music piano sancai reading stacks stackstair stackcafe lecture lecture_one lectern growth sandplay relax'],
+ ['运动','gym gym_door gym_high arena assembly commencement hoops pingpong love track field_match stand_match field_wide football basket'],
+ ['生活','dining food dine upstairs dorm dorm_room dorm_wash yaxian staff_room'],
+ ['航拍','aerial_axis roofs overall returning']];
+const areaOf=new Map(),sequence=[];
+for(const [area,ids] of areas)for(const id of ids.split(' ')){areaOf.set(id,area);sequence.push(id)}
+const rank=id=>sequence.includes(id)?sequence.indexOf(id):1000;
+const all=C.views.slice().sort((a,b)=>rank(a.id)-rank(b.id)).flatMap(v=>lights.filter(k=>v.file[k]).map(k=>({v,k})));
+let chosen='全部',entries=[],shown,idx,ready=false;
+for(let name of ['全部',...areas.map(r=>r[0])]){
+    let b=document.createElement('button');b.textContent=name;b.setAttribute('aria-pressed',String(chosen===name));b.onclick=()=>{chosen=name;for(const a of $('areas').children)a.setAttribute('aria-pressed',String(a===b));b.scrollIntoView({block:'nearest',inline:'nearest'});filter()};$('areas').append(b);
+}
+for(let k of lights){let op=document.createElement('option');op.value=k;op.textContent=C.lights[k];$('selectLight').append(op)}
+function normalized(s){return s.toLowerCase().replace(/[\s，·。]/g,'')}
+function filter(){
+    let k=$('selectLight').value,term=normalized($('search').value);
+    entries=all.filter(({v,k:t})=>(chosen==='全部'||areaOf.get(v.id)===chosen)&&(k==='all'||k===t)&&normalized(v.title+v.area+v.note+v.id+C.lights[t]).includes(term));
+    const fr=document.createDocumentFragment();
+    entries.forEach(({v,k},i)=>{
+        const b=document.createElement('button');b.className='print';b.dataset.id=v.id;b.dataset.k=k;
+        b.innerHTML='<span class="imageBox"><img loading="lazy" decoding="async" src="'+thumb(v,k)+'" alt=""></span><span class="meta"><b>'+enc(v.title)+'</b><small>'+C.lights[k]+'</small></span>';
+        b.onclick=()=>open(i);fr.append(b);
+    });
+    if(!entries.length){let p=document.createElement('p');p.textContent='没有匹配的图。换个关键词，或选择全部区域和天色。';p.className='empty';fr.append(p)}
+    $('matches').textContent=new Set(entries.map(e=>e.v.id)).size+' 个视角　·　'+entries.length+' 张';
+    $('photos').replaceChildren(fr);
+}
+$('selectLight').onchange=filter;$('search').oninput=filter;filter();
+const dialog=$('viewer'),stage=$('stage'),im=$('full');
+let scale=1,x=0,y=0,modalSerial=0;
+const clamp=(x,l,h)=>Math.max(l,Math.min(h,x));
+function paint(){
+    const r=stage.getBoundingClientRect(),w=r.width,h=r.height,s=Math.min(w/3,h/2)*scale;
+    const mx=Math.max(0,(s*3-w)/2),my=Math.max(0,(s*2-h)/2);
+    x=clamp(x,-mx,mx);y=clamp(y,-my,my);
+    im.style.transform='translate3d('+x+'px,'+y+'px,0) scale('+scale+')';stage.classList.toggle('zoomed',scale>1);
+    $('zoom').title=scale>1?'还原':'放大';
+}
+function zoom(t,px,py){const r=stage.getBoundingClientRect(),a=(px??r.x+r.width/2)-r.x-r.width/2,b=(py??r.y+r.height/2)-r.y-r.height/2;
+    const old=scale;scale=clamp(t,1,8);x=a+(x-a)*scale/old;y=b+(y-b)*scale/old;paint()}
+function show(v,k,keep=false){
+    shown={v,k};const token=++modalSerial;
+    const exact=entries.findIndex(e=>e.v===v&&e.k===k);
+    if(exact>=0)idx=exact;
+    $('num').textContent=String(idx+1).padStart(2,'0')+' / '+entries.length;
+    if(keep)press($('vLights'),k);else switcher($('vLights'),v.file,k,t=>show(v,t,true));
+    $('name').textContent=v.title+'　·　'+C.lights[k];$('note').textContent=v.note;
+    $('raw').href=v.file[k];$('vGo').href=play(v.id,k);$('vSphere').href=pano(v.id,k);$('vSphere').hidden=!C.spheres[v.id]?.length;
+    $('vSource').href='建模依据.html#'+v.id;
+    im.alt=v.title+'　'+C.lights[k];im.src=thumb(v,k);stage.classList.add('waiting');
+    if(!keep){scale=1;x=y=0;paint()}
+    let hero=new Image();hero.onload=()=>{if(token===modalSerial){im.src=v.file[k];stage.classList.remove('waiting')}};hero.src=v.file[k];
+    hero.onerror=()=>{if(token===modalSerial){stage.classList.remove('waiting');$('note').textContent='原图暂时无法读取。请把校园图集和本页一起保留。'}};
+    $('prev').hidden=$('next').hidden=entries.length<2;
+}
+function open(i){if(!entries.length)return;
+    idx=(i+entries.length)%entries.length;
+    if(!dialog.open){movie.pause();dialog.showModal();document.body.classList.add('lock')}
+    const {v,k}=entries[idx];show(v,k);
+}
+$('close').onclick=()=>dialog.close();$('next').onclick=()=>open(idx+1);$('prev').onclick=()=>open(idx-1);
+dialog.addEventListener('close',()=>{document.body.classList.remove('lock');modalSerial++;im.removeAttribute('src');hands.clear()});
+$('zoom').onclick=()=>zoom(scale>1?1:2.5);
+document.addEventListener('keydown',e=>{
+    if(!dialog.open||e.ctrlKey||e.metaKey)return;
+    if(e.key==='ArrowLeft')open(idx-1);else if(e.key==='ArrowRight')open(idx+1);
+    else if(e.key==='+'||e.key==='=')zoom(scale*1.45);
+    else if(e.key==='-')zoom(scale/1.45);
+    else if(e.key==='0')zoom(1);
+    else if(/^[1-4]$/.test(e.key)&&shown.v.file[lights[+e.key-1]])show(shown.v,lights[+e.key-1],true);
+    else return;e.preventDefault();
+});
+stage.onwheel=e=>{e.preventDefault();zoom(scale*Math.exp(-clamp(e.deltaY,-130,130)*.0028),e.clientX,e.clientY)};
+stage.ondblclick=e=>zoom(scale>1?1:2.5,e.clientX,e.clientY);
+window.addEventListener('resize',()=>{if(dialog.open)paint()});
+const hands=new Map();let first,pinch=0,multi=false;
+function span(){const [a,b]=hands.values();return Math.hypot(a.x-b.x,a.y-b.y)}
+stage.onpointerdown=e=>{
+    stage.setPointerCapture(e.pointerId);
+    const p={x:e.clientX,y:e.clientY};hands.set(e.pointerId,p);
+    if(hands.size===1){first=p;multi=false}
+    if(hands.size===2){pinch=span();multi=true}
+};
+stage.onpointermove=e=>{
+    const p=hands.get(e.pointerId);if(!p)return;
+    hands.set(e.pointerId,{x:e.clientX,y:e.clientY});
+    if(hands.size===2){const [a,b]=hands.values(),s=span();if(pinch>0)zoom(scale*s/pinch,(a.x+b.x)/2,(a.y+b.y)/2);pinch=s}
+    else if(hands.size===1&&scale>1){x+=e.clientX-p.x;y+=e.clientY-p.y;paint()}
+};
+stage.onpointercancel=e=>hands.delete(e.pointerId);
+stage.onpointerup=e=>{
+    hands.delete(e.pointerId);if(!hands.size&&first&&!multi&&scale===1){
+        const dx=e.clientX-first.x,dy=e.clientY-first.y;
+        if(Math.abs(dx)>55&&Math.abs(dx)>1.8*Math.abs(dy))open(idx+(dx<0?1:-1))
+    }
+};
+function deepLink(){
+    const m=/^#view\/([\w-]+)(?:\/([\w-]+))?$/.exec(location.hash);
+    if(!m)return;
+    const i=entries.findIndex(e=>e.v.id===m[1]&&(!m[2]||e.k===m[2]));
+    if(i!==-1){$('album').scrollIntoView({behavior:'instant'});open(i)}
+}
+window.addEventListener('hashchange',deepLink);deepLink();
+
+if(C.moments?.length){
+ let moment=0,serial=0;
+ function linkWeather(){
+    const [sky,label,id,mode]=C.moments[moment],wind=+$('wxSpeed').value,dir=+$('wxFrom').value;
+    $('wxReading').textContent=wind+' 级';
+    $('wxFrom').disabled=!wind;
+    $('wxEnter').href='自由漫游.html?'+new URLSearchParams({go:id,mode,weather:sky,wind,dir});
+ }
+ function pickWeather(i){
+   const [sky,label,id,mode,wind,bearing,where,txt]=C.moments[i],token=++serial;
+   moment=i;
+   for(const n of $('wxScenarios').children)n.setAttribute('aria-pressed',String(+n.dataset.n===i));
+   $('wxSpeed').value=wind;$('wxFrom').value=bearing;linkWeather();
+   const u=new Image();u.decoding='async';
+   u.onload=()=>{if(serial===token){
+       $('weatherImage').src=u.src;$('weatherImage').alt=where+' · '+label;
+       $('wxPlace').textContent=where;$('wxText').textContent=txt;
+   }};
+   u.src='校园图集/预览/weather-'+sky+'.webp';
+ }
+ C.moments.forEach(([sky,label],idx)=>{const n=document.createElement('button');n.textContent=label;n.type='button';n.dataset.n=idx;n.onclick=()=>pickWeather(idx);$('wxScenarios').appendChild(n)});
+ $('restoreWx').onclick=()=>pickWeather(moment);
+ $('wxFrom').onchange=linkWeather;$('wxSpeed').oninput=linkWeather;pickWeather(0);
+}else if($('weatherDesk')){$('weatherDesk').hidden=true}
+if(C.sunCalendar){
+ const bar=$('natureSwitch'),range=$('civilMinute'),run=$('sunAnim'),deck=$('daylight'),views=$$('#sunViews button');
+ let shot='class_teacher',generation=0,clock=0,timer;
+ const hours=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0');
+ const panels=[[$('seasonSummer'),$('toSummer'),'2026-06-21'],[$('seasonWinter'),$('toWinter'),'2026-12-22']];
+ const src=(d,t)=>'校园图集/日照/'+shot+'-'+d.slice(5,7)+'-'+t+'.webp';
+ function stop(){
+   clock=0;clearTimeout(timer);run.setAttribute('aria-pressed','false');run.textContent='播放';
+ }
+ async function pair(){
+   const t=+range.value,active=++generation;
+   const shots=panels.map(([,a,d])=>{const im=new Image();im.src=src(d,t);return im});
+   try{await Promise.all(shots.map(img=>img.decode()))}catch(exc){if(active===generation)stop();return}
+   if(active!==generation)return;
+   $('hourMark').textContent=hours(t);range.setAttribute('aria-valuetext',hours(t));
+   panels.forEach(([im,a,date],n)=>{
+      im.src=shots[n].src;
+      a.href='自由漫游.html?'+new URLSearchParams({go:shot,mode:'day',weather:'clear',date,minute:t,q:2});
+   });
+   if(clock){
+     if(t>=1020){stop();return}
+     timer=setTimeout(()=>{if(clock){range.value=t+15;pair()}},325);
+   }
+ }
+ function tab(solar){
+   $('winds').hidden=true;$('airPage').setAttribute('aria-pressed','false');
+   stop();deck.hidden=!solar;$('weatherDesk').hidden=solar;
+   $('rainPage').setAttribute('aria-pressed',String(!solar));$('sunPage').setAttribute('aria-pressed',String(solar));
+   if(solar)pair();
+ }
+ bar.hidden=false;
+ $('sunPage').onclick=()=>tab(true);$('rainPage').onclick=()=>tab(false);
+ views.forEach(b=>b.onclick=()=>{
+    stop();shot=b.dataset.slot;views.forEach(v=>v.setAttribute('aria-pressed',String(v===b)));pair();
+ });
+ range.oninput=()=>{stop();pair()};
+ run.onclick=()=>{
+    if(clock){stop();return}
+    if(+range.value>=1020)range.value=480;
+    clock=1;run.setAttribute('aria-pressed','true');run.textContent='暂停';pair();
+ };
+ function anchor(){if(location.hash==='#daylight'){tab(true);bar.scrollIntoView({block:'start'})}}
+ window.addEventListener('hashchange',anchor);
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});anchor();
+}
+
+if (C.anemos?.length) (() => {
+  // Campus coordinates, SI units. Wind direction is the bearing the air arrives from.
+// GB/T 28591-2012, reference at 10 m above open, flat land. Exact calm at 0.
+const WINDS=[0,.9,2.5,4.4,6.7,9.4,12.3,15.5,19,22.6,26.5,30.6,34.8,39.2,43.8,48.6,53.5,57.5];
+const WNAME='无风 软风 轻风 微风 和风 清劲风 强风 疾风 大风 烈风 狂风 暴风 飓风 13级风 14级风 15级风 16级风 17级风'.split(' ');
+const ROSE='北 北东北 东北 东东北 东 东东南 东南 南东南 南 南西南 西南 西西南 西 西西北 西北 北西北'.split(' ');
+const {hypot,sin,cos,PI,floor,min,max,log1p,sqrt}=Math;
+const clamp=(u,a,b)=>min(b,max(a,u));
+const axis=151.7;
+function airVector(bearing){const a=(bearing+180-axis)*PI/180;return [sin(a),cos(a)];}
+function windBearing(x,y){return (Math.atan2(-x,-y)*180/PI+axis+360)%360;}
+function compass(value){return ROSE[Math.round((value+360)/22.5)%16];}
+function fallSpeed(mm){return max(.32,9.65-10.3*Math.exp(-.6*clamp(mm,.1,7.0)));}
+function drops(rain){
+    // A discrete Marshall–Palmer spectrum. Normalise water volume flux to the
+    // requested rate; sample by impact cross-section for visible particles.
+    const count=64,d=new Float32Array(count),flux=new Float32Array(count),area=new Float32Array(count);
+    const lambda=4.1*Math.pow(max(.015,rain),-.21);
+    let q=0,a=0,total=0;
+    for(let i=0;i<count;i++){
+        const size=d[i]=.15+.085*i,n=8000*Math.exp(-lambda*size)*.085;
+        a+=n*size*size;area[i]=a;
+        const hits=n*fallSpeed(size);total+=hits;
+        q+=hits*PI/6*size*size*size*.0036;flux[i]=q;
+    }
+    for(let i=0;i<count;i++){area[i]/=a;flux[i]/=q;}
+    return {d,area,flux,lambda,n:total*rain/q,
+        sample(t,volume=false){
+            const c=volume?flux:area;
+            let k=0;while(k<count-1&&t>c[k])k++;
+            return d[k];}};
+}
+class AirField{
+    constructor(data){
+        this.mean=new Float32Array(4);this.direction=NaN;
+        this.dx=1;this.height=[0,1];this.x0=0;this.y0=0;
+        if(!data){this.x=this.y=this.z=2;this.n=0;this.texels=new Uint8Array(32).fill(128);this.set(0);return;}
+        const dv=new DataView(data.buffer,data.byteOffset,data.byteLength);
+        const int=i=>dv.getInt32(i*4,true),flt=i=>dv.getFloat32(i*4,true);
+        this.x=int(0);this.y=int(1);this.z=int(2);this.n=int(3);
+        this.dx=flt(4);this.x0=flt(5);this.y0=flt(6);this.q=flt(7);this.variance=flt(8);
+        this.height=Array.from({length:this.z},(_,i)=>flt(9+i));
+        const l=this.x*this.y*this.z;
+        this.texels=new Uint8Array(l*4);
+        this.volume=new Int8Array(this.n*l*4);
+        if(data.length!==(this.z+9+this.n*l)*4||this.z!==9)throw Error('风场数据不完整');
+        let p=(this.z+9)*4;
+        for(let k=0;k<this.n;k++)for(let c=0;c<4;c++){
+            let a=4*l*k+c;
+            for(let r=0;r<this.y*this.z;r++){
+                let last=0;
+                for(let i=0;i<this.x;i++){last+=data[p++];this.volume[a]=last;a+=4;}
+            }
+        }
+        this.set(0);
+    }
+    set(a){
+        a=(a%360+360)%360;
+        if(a===this.direction)return false;
+        this.direction=a;
+        [this.ex,this.ey]=airVector(a);
+        if(!this.n){
+            this.q=68;this.variance=192;
+            for(let i=0;i<this.texels.length;i+=4){
+                this.texels[i]=128+this.ex*50;this.texels[i+1]=128+this.ey*50;this.texels[i+2]=128;this.texels[i+3]=138;
+            }
+            return true;
+        }
+        const u=a*this.n/360,k=floor(u),alpha=u-k,N=this.texels.length;
+        const v=this.volume,lo=k*N,hi=(k+1)%this.n*N;
+        // Interpolate vectors rather than angles so crossing north is continuous.
+        for(let i=0;i<N;i++)this.texels[i]=128.5+v[lo+i]*(1-alpha)+v[hi+i]*alpha;
+        return true;
+    }
+    lookup(x,y,z){
+        const {dx,x0,y0,height:h,texels:t,mean:m}=this;
+        const fx=(x-x0)/dx,fy=(y-y0)/dx;
+        const exterior=clamp(max(-fx,-fy,fx-this.x+1,fy-this.y+1,(z-h[h.length-1])*.5)*.18,0,1);
+        if(exterior>=1||!this.n){
+            let v=log1p(max(.05,z)/.12)/log1p(10/.12);
+            m[0]=v*this.ex;m[1]=v*this.ey;m[2]=0;m[3]=.06;return m;
+        }
+        const xx=clamp(fx,0,this.x-1),yy=clamp(fy,0,this.y-1);
+        let i=min(this.x-2,floor(xx)),j=min(this.y-2,floor(yy)),k=0;
+        while(k<this.z-2&&h[k+1]<z)k++;
+        const a=xx-i,b=yy-j,c=clamp((z-h[k])/(h[k+1]-h[k]),0,1);
+        const row=this.x*4,slice=this.y*row,p=4*i+row*j+slice*k;
+        for(let l=0;l<4;l++){
+            const u=p+l,v=p+slice+l;
+            const bot=(t[u]*(1-a)+t[u+4]*a)*(1-b)+(t[u+row]*(1-a)+t[u+row+4]*a)*b;
+            const top=(t[v]*(1-a)+t[v+4]*a)*(1-b)+(t[v+row]*(1-a)+t[v+row+4]*a)*b;
+            m[l]=(bot*(1-c)+top*c-128)/(l===3?this.variance:this.q);
+        }
+        if(z<h[0]){
+            const gain=log1p(max(.02,z)/.026)/log1p(h[0]/.026);
+            m[0]*=gain;m[1]*=gain;m[2]*=gain;m[3]*=gain;
+        }
+        if(exterior>0){
+            let v=log1p(max(.05,z)/.12)/log1p(10/.12);
+            m[0]+=exterior*(v*this.ex-m[0]);m[1]+=exterior*(v*this.ey-m[1]);m[2]*=1-exterior;m[3]+=(.06-m[3])*exterior;
+        }
+        return m;
+    }
+    sample(out,x,y,z,t,ref,gust){
+        if(ref===0)return out.set(0,0,0);
+        const [u,v,w,rms]=this.lookup(x,y,z);
+        const m=Math.sqrt(u*u+v*v+w*w);
+        if(!gust||m<.001)return out.set(ref*u,ref*v,ref*w);
+        const tau=t*(.70+.026*ref),along=x*this.ex+y*this.ey;
+        const p=.071*along-.477*tau,s=.147*x-.109*y+.23*z+.913*tau;
+        const pulse=.51*sin(p)+.27*sin(s+1.78)+.18*sin(s*1.64+2.65*tau)+.08*cos(5.18*tau+p);
+        const spread=min(.58,rms/max(.14,m));
+        const g=ref*(1+gust*(1+.81*spread)*pulse);
+        const cross=(.18+.88*spread)*gust*sin(1.27*tau+.067*y-.212*z)*ref;
+        return out.set(g*u-cross*v,g*v+cross*u,g*w+min(m*.17,rms)*gust*ref*cos(s+tau*.73));
+    }
+}
+
+  const page=$('airPage'),deck=$('winds'),level=$('airGrade'),angle=$('airFrom'),layer=$('airFloor');
+  const map=$('airTrace'),ctx=map.getContext('2d'),places=C.anemos;
+  const motion=$('airMotion');
+  let running=!matchMedia('(prefers-reduced-motion: reduce)').matches, visible=false,loading=false,field;
+  let x=0,y=0,site=0,ref=0,altitude=1.6,dirs=[],request=0,previous=0,phase=0;
+  const nameAliases={spring:'喷泉池畔',axis:'连桥下',teach_open:'架空层',basket:'篮球场',dining:'餐厅前',track:'蓝色跑道',houde_plaza:'厚德楼前',arrival:'北门前'};
+  const title=i=>nameAliases[places[i][0]]||places[i][1];
+  const buttons=places.map(([id,txt],i)=>{
+    const n=document.createElement('button');n.type='button';n.textContent=title(i);
+    n.appendChild(document.createElement('small'));
+    n.addEventListener('click',()=>choose(i));$('airSpots').appendChild(n);
+    return n;
+  });
+  function horizontal(X,Y){
+    const vec=field.lookup(X,Y,altitude);
+    return Math.hypot(vec[0],vec[1])*ref
+  }
+  function meters(m){return m.toFixed(1)+' m/s'}
+  function read(){
+    const named=site>=0;
+    let nearest=site;
+    if(!named){
+      let best=Infinity;
+      places.forEach((p,i)=>{const d=(p[2]-x)**2+(p[3]-y)**2;if(d<best){best=d;nearest=i}});
+    }
+    $('airStation').textContent=named?title(site):'图上选点';
+    $('airPin').hidden=false;
+    $('airPin').style.left=((142+x)/360*100)+'%';
+    $('airPin').style.top=((390-y)/428*100)+'%';
+    if(field){
+      const speed=horizontal(x,y),v=field.mean;
+      $('airLocal').textContent=ref>0&&speed<.08?'近静风或遮挡':meters(speed);
+      $('airLocal').title=speed>.15?'局部来风为'+compass(windBearing(v[0],v[1]))+'风':'';
+    }
+    const a=$('airVisit'),u=new URL($('wxEnter').href);
+    u.searchParams.set('go',places[nearest][0]);
+    u.searchParams.set('wind',level.value);u.searchParams.set('dir',angle.value);
+    a.href=u.href;a.textContent=(named?'去':'就近去')+title(nearest)+' ↗';
+    const weather=C.moments.find(m=>m[0]===u.searchParams.get('weather'));
+    $('airWeather').textContent=(weather?weather[1]+' · ':'')+'带着当前风向和风力进入漫游。';
+    buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===site)));
+  }
+  function choose(i){
+    site=i;x=places[i][2];y=places[i][3];read()
+  }
+  function custom(u,v){
+    site=-1;x=clamp(u,-135.6,207.6);y=clamp(v,-27.6,392.4);read();
+  }
+  map.onpointerdown=e=>{
+    const box=map.getBoundingClientRect();
+    custom((e.clientX-box.left)*360/box.width-142,390-(e.clientY-box.top)*428/box.height)
+  };
+  map.onkeydown=e=>{
+    const vec={ArrowLeft:[-2.4,0],ArrowRight:[2.4,0],ArrowUp:[0,2.4],ArrowDown:[0,-2.4]}[e.key];
+    if(vec){e.preventDefault();custom(x+vec[0],y+vec[1])}
+  };
+  function readControls(){
+    ref=WINDS[+level.value];altitude=+layer.value;
+    $('airGradeMark').textContent=level.value+' 级';
+    $('airFromMark').textContent=ref?compass(+angle.value)+'风 '+angle.value+'°':'静风';
+    angle.disabled=!ref;
+    $('airReference').textContent=meters(ref);
+    if(!field)return;
+    field.set(+angle.value);
+    places.forEach((p,i)=>{
+      const m=horizontal(p[2],p[3]);buttons[i].lastChild.textContent=m.toFixed(1);
+      buttons[i].title=title(i)+' · '+meters(m);
+    });
+    read();trace();present();toggle();
+  }
+  // Integrate average horizontal streamlines at the selected elevation.
+  // Only the animation speed and visible length are rescaled for legibility.
+  function trace(){
+    dirs=[];if(!ref)return;
+    let state=163;
+    function noise(){state=(1664525*state+1013904223)>>>0;return state/4294967296}
+    for(let j=0;j<42;j++)for(let i=0;i<34;i++){
+      let u=-135.6+10.1*(i+.1+.8*noise()),v=-27.6+(j+.1+.8*noise())*10;
+      let path=[],init=0;
+      for(let l=0;l<23;l++){
+        const g=field.lookup(u,v,altitude);
+        const m=hypot(g[0],g[1]);
+        if(m<.038||u>207.6||v>392.4||u< -135.6||v< -27.6)break;
+        if(l===0)init=m;
+        const a=field.lookup(u+.38*g[0]/m,v+.38*g[1]/m,altitude);
+        const speed=hypot(a[0],a[1]);
+        if(speed<.025)break;
+        path.push(142+u,390-v);u+=a[0]*.76/speed;v+=a[1]*.76/speed;
+      }
+      if(path.length>=16){
+        dirs.push({p:path,offset:noise(),v:(.29+.53*Math.sqrt(ref/5))*init,
+         tint:init<.4?'#205d75':init<.77?'#00747a':init<1.02?'#aa5629':'#a13825'});
+      }
+    }
+  }
+  ctx.setTransform(3,0,0,3,0,0);ctx.lineJoin='round';ctx.lineCap='round';
+  function present(){
+    ctx.clearRect(0,0,360,428);
+    for(const {p,offset,v,tint} of dirs){
+      const n=p.length/2,f=(phase*v+offset)%1;
+      const end=clamp(Math.floor(f*(n-1))+1,1,n-1);
+      const start=max(0,end-8);
+      ctx.beginPath();ctx.moveTo(p[start*2],p[start*2+1]);
+      for(let k=start+1;k<=end;k++)ctx.lineTo(p[k*2],p[k*2+1]);
+      ctx.strokeStyle=tint;ctx.lineWidth=.76;ctx.globalAlpha=.76*min(1,5*(1-f),6*f);ctx.stroke();
+      const a=p[end*2],b=p[end*2+1];
+      ctx.fillStyle=tint;ctx.beginPath();ctx.arc(a,b,.87,0,2*PI);ctx.fill();
+      if(!running&&end>=3){
+        const dx=a-p[end*2-2],dy=b-p[end*2-1];
+        ctx.beginPath();ctx.moveTo(a-2.6*dx-dy*1.35,b-2.6*dy+dx*1.35);ctx.lineTo(a,b);ctx.lineTo(a-2.6*dx+dy*1.35,b-2.6*dy-dx*1.35);ctx.stroke();
+      }
+    }
+    ctx.globalAlpha=1;
+  }
+  function active(){return running&&field&&ref&&visible&&!document.hidden&&!deck.hidden}
+  function frame(t){
+    request=0;if(!active())return;
+    if(t-previous>=32){
+      phase+=min(.07,(t-previous)/1000);previous=t;present()
+    }
+    request=requestAnimationFrame(frame);
+  }
+  function toggle(){
+    if(request)cancelAnimationFrame(request);
+    request=0;previous=performance.now();motion.disabled=!ref;
+    motion.textContent=!ref?'静风':running?'暂停流线':'播放流线';
+    motion.setAttribute('aria-pressed',String(!!(running&&ref)));
+    if(active())request=requestAnimationFrame(frame)
+  }
+  motion.onclick=()=>{running=!running;present();toggle()};
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;toggle()}).observe(map)
+  }else visible=true;
+  document.addEventListener('visibilitychange',toggle);
+  function data(){
+    if(loading||field)return;
+    loading=true;
+    const s=document.createElement('script');
+    function fail(){loading=false;s.remove();$('airLocal').textContent='风场加载失败';$('airHow').textContent='请用新版 Chrome 或 Safari 打开完整的校园目录。'}
+    s.src='校园图集/预览/风场.js';
+    s.decodeBreeze=async txt=>{
+      try{
+        const bytes=atob(txt),compressed=new Uint8Array(bytes.length);
+        for(let i=0;i<bytes.length;i++)compressed[i]=bytes.charCodeAt(i);
+        const stream=new Blob([compressed]).stream().pipeThrough(new DecompressionStream('gzip'));
+        field=new AirField(new Uint8Array(await new Response(stream).arrayBuffer()));
+        loading=false;s.remove();readControls();deck.dataset.ready='1';
+      }catch(e){fail()}
+    };
+    s.onerror=fail;document.body.append(s)
+  }
+  page.hidden=false;
+  // Keep the weather card and the map on the same exact wind bearing.
+  function share(){
+    $('wxSpeed').value=level.value;
+    const menu=$('wxFrom');
+    let other=menu.querySelector('[data-custom]');
+    if(other)other.remove();
+    if(![...menu.options].some(o=>o.value===angle.value)){
+      other=new Option(compass(+angle.value)+' '+angle.value+'°',angle.value);other.dataset.custom='1';menu.add(other)
+    }
+    menu.value=angle.value;menu.dispatchEvent(new Event('change'));readControls();
+  }
+  level.oninput=angle.oninput=share;layer.onchange=readControls;
+  page.onclick=()=>{
+    $('rainPage').click();$('weatherDesk').hidden=true;
+    $('rainPage').setAttribute('aria-pressed','false');page.setAttribute('aria-pressed','true');deck.hidden=false;
+    if(!$('airBack').hasAttribute('src'))$('airBack').src='校园图集/预览/校园平面.svg';
+    angle.value=$('wxFrom').value;level.value=$('wxSpeed').value;
+    if(site>=0)choose(site);
+    readControls();data();
+  };
+  function open(){if(location.hash==='#winds'){page.click();$('natureSwitch').scrollIntoView({block:'start'})}}
+  window.addEventListener('hashchange',open);open();
+})();
+</script>
+</body></html>
